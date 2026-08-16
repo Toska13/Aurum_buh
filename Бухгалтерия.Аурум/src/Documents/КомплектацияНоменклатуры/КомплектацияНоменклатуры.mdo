@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="e8f5dc2e-1d37-42d9-87c8-c033f34d2f94" extendedConfigurationObject="2e10e5eb-ff73-4f62-ab9d-d571bb26b587">
+  <producedTypes>
+    <objectType typeId="e54ff861-5d9e-45da-8431-d4adf44cc2c9" valueTypeId="312fca95-e6ae-46f0-823a-cad96f7a907f"/>
+    <refType typeId="a31b7403-2a9c-45f3-864b-b69aa708e437" valueTypeId="a7abad62-c4d8-4200-abeb-a49d2dc62ad2"/>
+    <selectionType typeId="a0a45132-af79-45fe-892f-5f34551408b1" valueTypeId="938534aa-340a-457f-95c1-c300477cf78b"/>
+    <listType typeId="04fc78b7-7012-4d59-afd5-1354a6f52a1c" valueTypeId="475e5cc6-bb24-432b-acad-b2055f1ac129"/>
+    <managerType typeId="cff4b536-2e47-47dc-833b-a1d5589377fd" valueTypeId="368ec2d9-d225-4c16-a5b3-17eac87ea77f"/>
+  </producedTypes>
+  <name>КомплектацияНоменклатуры</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+  </extension>
+  <forms uuid="79d0a54b-9dfd-4a3e-aab8-f8443e0de281" extendedConfigurationObject="a5732cbf-75b9-4eb3-8bcd-003f924f6ffa">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>

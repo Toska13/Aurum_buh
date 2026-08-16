@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="8be90bec-2313-40f6-b3e1-f9f108728b0b" extendedConfigurationObject="0b13cad5-91ae-4cd1-a620-9a315ae8024c">
+  <producedTypes>
+    <selectionType typeId="24f21747-f33a-4b62-8d6d-6c5d3effb082" valueTypeId="e127185f-f80b-457f-9df6-e894738a368b"/>
+    <listType typeId="fbf42a5a-a17f-476a-aeb8-cee7f084425d" valueTypeId="ee45999f-705b-49da-9528-86b633ec2fec"/>
+    <managerType typeId="a2daf1af-f0d8-4754-a98c-5bfba4edac55" valueTypeId="427062b1-a2d2-40c3-9eb0-255465470e72"/>
+    <recordSetType typeId="bcc1ff9c-89fd-471c-afd4-0d43d7e2950b" valueTypeId="4f74009b-a8bb-409d-beb0-6911f2a89876"/>
+    <recordKeyType typeId="2e2b08dc-c597-4759-a0c0-9ffce4f262ea" valueTypeId="760ff199-9834-418c-9e66-90a69f7ccf3a"/>
+    <recordType typeId="e6b03230-89bc-4fed-a19e-72adef3c27ee" valueTypeId="b56a40e1-e31a-4d3f-8353-4efa6e56ee52"/>
+    <recordManagerType typeId="6a46dc08-60dc-4c72-9cdf-0410de4c93ac" valueTypeId="79119fa6-34c8-40db-8fa9-1ffd907340a4"/>
+  </producedTypes>
+  <name>ВерсииОбъектов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:InformationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <informationRegisterPeriodicity>Checked</informationRegisterPeriodicity>
+    <writeMode>Checked</writeMode>
+  </extension>
+  <forms uuid="8ccb3717-4270-439d-b594-40ca271c1b85" extendedConfigurationObject="fa7a11cc-7ee0-4550-8d0d-9c7464d57a37">
+    <name>ВыборХранимыхВерсий</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:InformationRegister>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1b9d67c3-0a53-4aaa-91d9-aa68c05e5fe4">
+  <producedTypes>
+    <refType typeId="80ae9e55-4186-44aa-8ded-98eac37f9332" valueTypeId="1eacab0f-57a6-4629-a71b-46ca50f9521e"/>
+    <listType typeId="5d468230-dd74-4388-92d3-da37d5983457" valueTypeId="fb4a06f6-ec57-4336-85ba-0215298e22bd"/>
+    <managerType typeId="65e528b2-846b-4b63-9e7b-a13698f0dcf2" valueTypeId="51b88e54-56e7-4446-9e7d-d632cf0249b5"/>
+  </producedTypes>
+  <name>РеквизитыСопоставленияНоменклатурыБизнесСеть</name>
+  <synonym>
+    <key>ru</key>
+    <value>Реквизиты сопоставления номенклатуры 1С:Бизнес-сеть</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="83894f1b-f71a-4189-be76-a00202bcd16e">
+    <name>Артикул</name>
+    <synonym>
+      <key>ru</key>
+      <value>Артикул</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

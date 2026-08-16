@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonCommand xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5f185f93-dc20-4ae3-aa52-dbb73b78f210">
+  <name>ОткрытьФорму1СОтчетностьНаСервисахПростойИнтерфейс</name>
+  <synonym>
+    <key>ru</key>
+    <value>Личные кабинеты</value>
+  </synonym>
+  <group>NavigationPanelOrdinary</group>
+  <representation>Auto</representation>
+</mdclass:CommonCommand>

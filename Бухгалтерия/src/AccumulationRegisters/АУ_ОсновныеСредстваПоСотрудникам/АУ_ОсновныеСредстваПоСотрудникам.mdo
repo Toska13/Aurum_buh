@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c8924b0c-522e-48b3-8cf2-54204dcc4711">
+  <producedTypes>
+    <selectionType typeId="fbf6af7a-8644-4ac8-9f5b-3c9cc1f609d6" valueTypeId="de0a9504-40f8-4580-b14c-ef905a98b651"/>
+    <listType typeId="097ea6e4-7170-4773-a344-6347ed3db997" valueTypeId="22b2ffbb-f55f-4149-938f-e33a192ba22c"/>
+    <managerType typeId="09635440-afa5-4909-8b1c-43d2d6fbbc8a" valueTypeId="a3184f17-8224-49b5-99a9-af4b748f4145"/>
+    <recordSetType typeId="8719c225-6ac3-4ee0-bd28-f00454d39b24" valueTypeId="b0f963ba-1ea0-483f-a723-67dd87e5ad3d"/>
+    <recordKeyType typeId="4e258823-b8f4-4918-9d02-19721ba41bb1" valueTypeId="539001ef-176a-45d0-a4f0-2e08c25403fd"/>
+    <recordType typeId="722d9dd6-de7e-4490-8d77-e647a0ed4216" valueTypeId="4966d983-360e-4d1d-996a-51209cb15da4"/>
+  </producedTypes>
+  <name>АУ_ОсновныеСредстваПоСотрудникам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Основные средства по сотрудникам</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="54e4e148-796b-4df5-b8a6-49cdbca4c7c2">
+    <name>Количество</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="9e8cd157-10a5-463b-9fc2-2dea2e651325">
+    <name>Сотрудник</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="cacad946-e767-495f-a4bb-c529b83b8604">
+    <name>ОсновноеСредство</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основное средство</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.АУ_ОсновныеСредстваИТ</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

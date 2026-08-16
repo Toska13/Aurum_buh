@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="38b3cb46-84f2-494f-a3b2-272270d482b7">
+  <name>АУ_Аурум</name>
+  <synonym>
+    <key>ru</key>
+    <value>Аурум</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.АУ_Аурум</picture>
+  </picture>
+  <content>Catalog.АУ_ВидыДеятельности</content>
+  <content>Catalog.АУ_Объекты</content>
+  <content>Document.АУ_ПередачаОсновногоСредстваСотруднику</content>
+  <content>Catalog.АУ_ОсновныеСредстваИТ</content>
+  <content>AccumulationRegister.АУ_ОсновныеСредстваПоСотрудникам</content>
+  <content>Report.АУ_ОтчетПоОсновнымСредствамУСотрудников</content>
+  <content>DataProcessor.ФБ_РаспределениеСчета68041ПоПодразделениям</content>
+  <content>ChartOfCharacteristicTypes.АУ_Настройки</content>
+  <content>InformationRegister.АУ_ПерегруженныеОбъектыПоДатам</content>
+  <content>Report.АУ_ОбъектыПерегруженныеИзУТ</content>
+  <content>CommonModule.АУ_ОбщиеПроцедурыИФункцииВызовСервера</content>
+  <content>Report.АУ_ОстаткиОсновныхСредствПоБУиПоУПР</content>
+  <content>AccumulationRegister.АУ_ПереданныеМатериалыПоСкладам</content>
+  <content>Constant.АУ_ИмяФайлаОбменаЗагрузкиИзЗУП</content>
+  <content>Report.АУ_СравнениеОстатковНаСкладеМеждуБухИУТ</content>
+  <content>DataProcessor.АУ_СохранениеПрикрепленныхФайлов</content>
+  <content>DataProcessor.АУ_ФормированиеИРассылкаАктовСверки</content>
+</mdclass:Subsystem>

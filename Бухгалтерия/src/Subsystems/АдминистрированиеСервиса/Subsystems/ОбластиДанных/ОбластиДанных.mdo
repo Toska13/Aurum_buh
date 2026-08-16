@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="672d0c3c-04c0-4572-8ed2-ac8bed8c005c">
+  <name>ОбластиДанных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Области данных</value>
+  </synonym>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>InformationRegister.РейтингАктивностиОбластейДанных</content>
+  <content>InformationRegister.ОбластиДанных</content>
+  <content>InformationRegister.СостоянияВыгрузкиЗагрузкиОбластейДанных</content>
+  <content>InformationRegister.ПотокиВыгрузкиЗагрузкиДанных</content>
+  <parentSubsystem>Subsystem.АдминистрированиеСервиса</parentSubsystem>
+</mdclass:Subsystem>

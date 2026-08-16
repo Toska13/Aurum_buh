@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2d8b1e5c-47a0-495d-b863-3d0faa9420f1">
+  <producedTypes>
+    <objectType typeId="44a6c25b-6bc8-4feb-8659-0ad0522d6907" valueTypeId="94c97923-ede8-4f00-afdc-dae04bc11a7f"/>
+    <managerType typeId="aea6131e-f9b6-42b5-a399-0c9f249c0ec6" valueTypeId="9fa8dcab-7b3c-4817-859f-ac4ad7b73fec"/>
+  </producedTypes>
+  <name>РегламентированноеУведомлениеЛьготаТранспортЗемляФЛ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Заявление о предоставлении льготы по транспортному и (или) земельному налогу</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>CommonForm.ИнформацияОНевозможностиОткрытияУведомления</defaultForm>
+  <forms uuid="2a4dc07f-458d-4c7e-94e4-c0238f92119b">
+    <name>Форма2026_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заявление о предоставлении льготы по транспортному/земельному налогу физлиц</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="d96f4a88-f8e1-447f-843f-f1d5004ea82d">
+    <name>Печать_Форма2026_1_Титульная</name>
+    <synonym>
+      <key>ru</key>
+      <value>Печатный бланк</value>
+    </synonym>
+  </templates>
+  <templates uuid="462ec5ee-838c-4a51-9440-e9d3a0a14067">
+    <name>Печать_Форма2026_1_СведТС</name>
+    <synonym>
+      <key>ru</key>
+      <value>Печатный бланк</value>
+    </synonym>
+  </templates>
+  <templates uuid="7003cd26-3a0d-406f-bc62-cc59fcbed165">
+    <name>Печать_Форма2026_1_СведЗемУч</name>
+    <synonym>
+      <key>ru</key>
+      <value>Печатный бланк</value>
+    </synonym>
+  </templates>
+  <templates uuid="e318dd69-9e5a-48e6-b587-24c69b514930">
+    <name>Печать_Форма2026_1_СведОН</name>
+    <synonym>
+      <key>ru</key>
+      <value>Печатный бланк</value>
+    </synonym>
+  </templates>
+  <templates uuid="58031041-b6af-4f12-b3a4-5209200b8760">
+    <name>СхемаВыгрузкиФорма2026_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>схема выгрузки</value>
+    </synonym>
+  </templates>
+  <templates uuid="8dd2c95a-7187-4fe6-a86f-19d180f1f9d4">
+    <name>TIFF_2026_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>1150063_5.02000_02.tif</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+  <templates uuid="f803b76a-3981-45f2-a98f-33e342bac7e7">
+    <name>СпискиВыбора2026_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>списки выбора</value>
+    </synonym>
+  </templates>
+  <templates uuid="946109bd-6a43-4d97-a39d-ec8755dc4cc6">
+    <name>Титульная_2026</name>
+    <synonym>
+      <key>ru</key>
+      <value>экранная форма</value>
+    </synonym>
+  </templates>
+  <templates uuid="56b5da8b-b359-4175-919f-fa20c584a17c">
+    <name>СведТС_2026</name>
+    <synonym>
+      <key>ru</key>
+      <value>экранная форма</value>
+    </synonym>
+  </templates>
+  <templates uuid="0ef25bbe-d758-4582-9aad-18bfd28766b8">
+    <name>СведЗемУч_2026</name>
+    <synonym>
+      <key>ru</key>
+      <value>экранная форма</value>
+    </synonym>
+  </templates>
+  <templates uuid="9801f19f-fa93-4cbe-90f0-b2abbe8c28fd">
+    <name>СведОН_2026</name>
+    <synonym>
+      <key>ru</key>
+      <value>экранная форма</value>
+    </synonym>
+  </templates>
+</mdclass:Report>

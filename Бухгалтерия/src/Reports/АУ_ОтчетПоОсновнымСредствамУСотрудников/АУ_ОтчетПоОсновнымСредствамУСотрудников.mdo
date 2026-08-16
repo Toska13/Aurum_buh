@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="27ee5aa9-6d6e-4b2c-b9bc-367b27c96f8a">
+  <producedTypes>
+    <objectType typeId="b19c6c89-9ed3-4ffd-8af9-28db47444ee2" valueTypeId="e3c74849-79c5-4123-863a-125d368f2b57"/>
+    <managerType typeId="79237822-18ab-41ef-93be-bce146f62d9d" valueTypeId="c284d13e-9e5b-4957-b8b5-f37a05e3b3bd"/>
+  </producedTypes>
+  <name>АУ_ОтчетПоОсновнымСредствамУСотрудников</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отчет по основным средствам у сотрудников</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.АУ_ОтчетПоОсновнымСредствамУСотрудников.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <variantsStorage>SettingsStorage.ХранилищеВариантовОтчетов</variantsStorage>
+  <templates uuid="6813f286-3939-497f-835c-97b63905df8a">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

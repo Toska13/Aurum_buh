@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="dbeaa85c-1e1d-4e08-abad-b5c41e194a97" extendedConfigurationObject="44cd5e63-890f-431d-84d4-bce00898135a">
+  <producedTypes>
+    <objectType typeId="92ae281c-be40-4d67-9b85-dc485fe8edf2" valueTypeId="15d5456e-2f15-40ff-bcf9-fbae5be843b4"/>
+    <managerType typeId="1e2fb408-3421-43e5-890f-7650fcfe37db" valueTypeId="c5dd040a-976d-4ba3-927b-d32436332a93"/>
+  </producedTypes>
+  <name>ЭкспрессПроверкаВеденияУчета</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:ReportExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+</mdclass:Report>

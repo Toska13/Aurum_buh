@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="74adcd60-9beb-41cb-86a9-7ab0e501aacf">
+  <name>ТорговыеПредложенияБП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Торговая площадка</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>CommonCommand.ОткрытьПомощникПубликации</content>
+  <content>CommonCommand.ОтчетПубликуемыеТорговыеПредложения</content>
+  <content>Catalog.ТорговыеПредложения</content>
+  <content>CommonCommand.ПоступившиеЗаказы</content>
+  <content>CommonCommand.ТорговыеПредложения</content>
+  <content>Constant.ИспользоватьТорговыеПредложения</content>
+  <content>DataProcessor.ЗагрузкаДанныхИзВнешнихФайлов</content>
+  <content>Role.ДобавлениеИзменениеТорговыеПредложения</content>
+  <content>Role.ЧтениеТорговыеПредложения</content>
+  <content>InformationRegister.ИзображенияТорговойПлощадки</content>
+  <parentSubsystem>Subsystem.Продажи</parentSubsystem>
+</mdclass:Subsystem>

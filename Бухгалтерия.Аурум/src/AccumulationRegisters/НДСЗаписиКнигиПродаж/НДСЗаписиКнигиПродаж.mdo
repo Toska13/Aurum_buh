@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="34664de9-7192-47d3-880f-479139ad229d" extendedConfigurationObject="32b77da9-151d-422f-9b6a-27d2f517f210">
+  <producedTypes>
+    <selectionType typeId="2e4b1a52-9046-4176-9b0c-37fe2793a009" valueTypeId="4aef1939-f3d1-4586-add5-2b4ec39a4ce2"/>
+    <listType typeId="86bd4a5e-bdbf-4acd-8cc4-96b55f711ab5" valueTypeId="c4973c45-b5ef-4137-b0e3-8637f6ad4592"/>
+    <managerType typeId="ba2996e3-aacc-4ed8-8736-92b87bb89d6f" valueTypeId="c89d747b-a904-49ff-9f8d-90386345c088"/>
+    <recordSetType typeId="0e6a2dc0-c393-4320-bc20-26a76758798a" valueTypeId="7338c80f-72df-4af3-be5b-cd5e5f538d01"/>
+    <recordKeyType typeId="25ae6985-ffea-495e-a2cb-ff9f1f674024" valueTypeId="696db38f-425a-489d-9275-7425cf884846"/>
+    <recordType typeId="4f6a6497-ad19-47e0-ae2e-6a82cf75914e" valueTypeId="a1e208b7-8fcc-45ad-a94b-a051cf0affed"/>
+  </producedTypes>
+  <name>НДСЗаписиКнигиПродаж</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:AccumulationRegisterExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <registerType>Checked</registerType>
+    <recordSetModule>Extended</recordSetModule>
+  </extension>
+  <registerType>Turnovers</registerType>
+</mdclass:AccumulationRegister>

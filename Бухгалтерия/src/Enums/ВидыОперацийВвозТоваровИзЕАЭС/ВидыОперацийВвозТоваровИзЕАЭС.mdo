@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8078628d-b18f-4e4c-a406-04ae1a60c8c4">
+  <producedTypes>
+    <refType typeId="9b83b774-04d1-4783-b448-e43a7052ca5a" valueTypeId="ad3039a4-ee8c-4153-9a59-0cc226319d79"/>
+    <listType typeId="a84c209c-3848-4268-840b-e452964b9f10" valueTypeId="61fa790d-7a21-40e4-ab22-79147e9539ec"/>
+    <managerType typeId="3a479ae7-fe59-400f-b2c0-fa7d33c516e0" valueTypeId="1f3627ca-b267-4802-8c10-f368773a0bd2"/>
+  </producedTypes>
+  <name>ВидыОперацийВвозТоваровИзЕАЭС</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды операций ввоз товаров из ЕАЭС</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="991fde1f-f446-4fb7-8e1c-d2486912a8a4">
+    <name>ДОПП</name>
+    <synonym>
+      <key>ru</key>
+      <value>Предстоящая поставка (ДОПП)</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="686bb5dd-bae5-455b-8f14-5ff3f4fbb9ad">
+    <name>ЗаявлениеОВвозе</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заявление о ввозе товаров</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

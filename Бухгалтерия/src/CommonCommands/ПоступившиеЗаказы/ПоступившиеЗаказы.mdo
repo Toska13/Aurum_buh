@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonCommand xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1904c6c7-58dc-48e5-9184-2752c4191102">
+  <name>ПоступившиеЗаказы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Поступившие заказы</value>
+  </synonym>
+  <group>NavigationPanelOrdinary</group>
+  <representation>Auto</representation>
+</mdclass:CommonCommand>

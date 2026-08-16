@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="b7f249b8-e4a4-4702-9793-71098a237497" extendedConfigurationObject="fcaee2cb-0d08-4617-98c7-044bf5d3c3bd">
+  <producedTypes>
+    <objectType typeId="e3d86484-15c6-45aa-9d6b-59b76aa6e957" valueTypeId="3579a626-0afe-4113-a99a-e8293fb1dea5"/>
+    <refType typeId="83edce2e-6a2b-4fbf-96f3-7426e37aad98" valueTypeId="72ee916b-1af7-4fff-9b87-a7ccaed7c5e0"/>
+    <selectionType typeId="7410760d-6934-4f5d-b3c7-7b5b62d61f6f" valueTypeId="51ba0bc9-bf75-4268-adc3-2cc6524ce0f7"/>
+    <listType typeId="12effcc6-de51-4b3b-af8e-15d6484271c9" valueTypeId="138e5937-3413-45c6-ba80-8649a1f41205"/>
+    <managerType typeId="d8550ea7-0dc8-4134-8932-63e717cf83d8" valueTypeId="a9476f70-b8fa-4ed5-a7f8-d57df236feed"/>
+  </producedTypes>
+  <name>АвансовыйОтчет</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <templates uuid="466d768f-3c17-4de9-adef-19b440d0d288" extendedConfigurationObject="82c8dbdb-465b-41ed-84b3-bf66dbfbd82e">
+    <name>ПФ_MXL_АвансовыйОтчет</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicTemplateExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <template>Extended</template>
+    </extension>
+  </templates>
+</mdclass:Document>

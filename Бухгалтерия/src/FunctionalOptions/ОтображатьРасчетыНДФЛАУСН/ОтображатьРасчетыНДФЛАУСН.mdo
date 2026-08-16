@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f7e36125-f588-4bf2-a3fd-83f8b8edea87">
+  <name>ОтображатьРасчетыНДФЛАУСН</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать расчеты НДФЛ АУСН</value>
+  </synonym>
+  <comment>Применяется для расчетов НДФЛ АУСН в полном интерфейсе</comment>
+  <location>Constant.ОтображатьРасчетыНДФЛАУСН</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>CommonCommand.РасчетыНДФЛАУСН</content>
+</mdclass:FunctionalOption>

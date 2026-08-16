@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="3d6de32c-9b38-417f-9157-c0b899a9e1ca" extendedConfigurationObject="c35904cf-4954-434e-96fd-5ca537a88c66">
+  <producedTypes>
+    <refType typeId="cc7b5b34-dc84-4213-a20a-eca8beb8c506" valueTypeId="622ca3cd-ff10-4f38-a562-d13f28f29774"/>
+    <listType typeId="96092bf5-3d5d-4d0c-8c7e-4f2d2fb96db8" valueTypeId="d71b9187-123b-463c-a3a0-3a9d3a80e550"/>
+    <managerType typeId="050ee7a5-2e38-4b86-a2ed-c0930f400746" valueTypeId="2f7c9c8b-3c42-443a-85d2-151c9a708348"/>
+  </producedTypes>
+  <name>ПолФизическогоЛица</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="74f164bb-01a2-4804-a7bb-c76309a42a44" extendedConfigurationObject="5545798f-72dc-4630-a5ba-88039f4bfe3c">
+    <name>Мужской</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="5b8a44fe-8ae5-4f80-928a-1253b3ce1065" extendedConfigurationObject="f293ac4b-91ed-4c97-90b3-bfe98c983a0f">
+    <name>Женский</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

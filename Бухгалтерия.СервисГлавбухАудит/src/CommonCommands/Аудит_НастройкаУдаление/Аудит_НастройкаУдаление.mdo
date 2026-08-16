@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonCommand xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c810de17-b3ff-4307-a3de-dfb3347d57bd">
+  <name>Аудит_НастройкаУдаление</name>
+  <synonym>
+    <key>ru</key>
+    <value>Настройка сервиса</value>
+  </synonym>
+  <group>CommandGroup.Аудит_ГлавбухАудит</group>
+  <representation>Auto</representation>
+</mdclass:CommonCommand>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="21f37729-3a32-4259-9b69-22f29f206851">
+  <name>ПоставляемыеДанные</name>
+  <synonym>
+    <key>ru</key>
+    <value>Поставляемые данные</value>
+  </synonym>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <content>Catalog.ПоставляемыеДанные</content>
+  <content>Catalog.ПоставляемыеДополнительныеОтчетыИОбработки</content>
+  <content>InformationRegister.ПоставляемыеДанныеТребующиеОбработки</content>
+  <content>Catalog.ПоставляемыеРасширения</content>
+  <content>InformationRegister.ПоставляемыеДанныеТребующиеОбработкиВОбластях</content>
+  <content>Catalog.ВерсииПоставляемыхРасширений</content>
+  <parentSubsystem>Subsystem.АдминистрированиеСервиса</parentSubsystem>
+</mdclass:Subsystem>

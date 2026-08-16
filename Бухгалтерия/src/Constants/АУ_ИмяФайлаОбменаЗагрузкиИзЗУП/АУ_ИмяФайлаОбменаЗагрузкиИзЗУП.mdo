@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6685b726-85cc-40c7-b3ef-b12565d3decd">
+  <producedTypes>
+    <managerType typeId="da537800-1bb4-496f-bb65-088774a68332" valueTypeId="791366b6-9152-4a96-b317-edbee90e677b"/>
+    <valueManagerType typeId="538af2f6-7052-4003-bbc0-3981ffde9fb9" valueTypeId="f52c8edd-cd8e-4ee0-88b7-e0786d3022eb"/>
+    <valueKeyType typeId="237d69cc-ce8a-43f7-bb17-19d168d7c52c" valueTypeId="93496e35-c386-43cd-ba0b-bd8e765fc191"/>
+  </producedTypes>
+  <name>АУ_ИмяФайлаОбменаЗагрузкиИзЗУП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Имя файла обмена загрузки из ЗУП</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers/>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

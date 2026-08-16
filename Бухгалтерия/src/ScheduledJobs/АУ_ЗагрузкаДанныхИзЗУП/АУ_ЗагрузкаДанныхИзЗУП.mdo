@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ScheduledJob xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dcbc1610-0967-48b1-96e9-75e9f0fc63ba">
+  <name>АУ_ЗагрузкаДанныхИзЗУП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Загрузка данных из ЗУП (Аурум)</value>
+  </synonym>
+  <methodName>CommonModule.АУ_ОбщиеПроцедурыИФункцииВызовСервера.АУ_ЗагрузкаДанныхИзЗУП</methodName>
+  <description>Загрузка данных из ЗУП (Аурум)</description>
+  <key>АУ_ЗагрузкаДанныхИзЗУП</key>
+  <use>true</use>
+  <predefined>true</predefined>
+  <restartCountOnFailure>3</restartCountOnFailure>
+  <restartIntervalOnFailure>10</restartIntervalOnFailure>
+</mdclass:ScheduledJob>

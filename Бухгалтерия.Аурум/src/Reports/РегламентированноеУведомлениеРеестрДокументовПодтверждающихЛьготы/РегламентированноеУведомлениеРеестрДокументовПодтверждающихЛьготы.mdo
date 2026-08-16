@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="6e59e41e-1bdc-4d36-b352-732749c7a003" extendedConfigurationObject="e5b40543-27e3-4e67-bab4-f1eafa21c060">
+  <producedTypes>
+    <objectType typeId="d398c955-b4f7-4c49-8ec2-74a2c716a1eb" valueTypeId="3ef8ad8c-8229-43a8-8bf3-8238699ff520"/>
+    <managerType typeId="0d4b4c8f-f615-4cf8-b02a-c2e3600d9a9f" valueTypeId="bc609f73-8ec8-4cef-8a9f-e6b13feeb65b"/>
+  </producedTypes>
+  <name>РегламентированноеУведомлениеРеестрДокументовПодтверждающихЛьготы</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:ReportExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <forms uuid="2a5971ae-7c93-432f-ac40-5971418ddd64" extendedConfigurationObject="a04fe148-fa49-4044-ac69-f897db7748a2">
+    <name>Форма2021_1</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Report>

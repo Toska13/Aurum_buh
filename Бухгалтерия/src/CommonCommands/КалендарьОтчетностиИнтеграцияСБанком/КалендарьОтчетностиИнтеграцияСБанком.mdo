@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonCommand xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bb4fcf86-9570-47a7-99c1-ef8eff5709b7">
+  <name>КалендарьОтчетностиИнтеграцияСБанком</name>
+  <synonym>
+    <key>ru</key>
+    <value>Календарь отчетности</value>
+  </synonym>
+  <group>FormNavigationPanelImportant</group>
+  <representation>Auto</representation>
+</mdclass:CommonCommand>

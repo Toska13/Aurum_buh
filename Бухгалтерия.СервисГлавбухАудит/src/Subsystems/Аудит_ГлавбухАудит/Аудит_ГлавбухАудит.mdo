@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6dcf620c-db12-4352-a81a-e4741ebeca25">
+  <name>Аудит_ГлавбухАудит</name>
+  <synonym>
+    <key>ru</key>
+    <value>Главбух Аудит</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <picture xsi:type="core:PictureRef">
+    <picture>CommonPicture.Аудит_Аудит</picture>
+  </picture>
+  <content>DataProcessor.Аудит_ГлавбухАудит</content>
+  <content>CommandGroup.Аудит_ГлавбухАудит</content>
+  <content>CommonCommand.Аудит_НастройкаУдаление</content>
+  <content>CommonCommand.Аудит_Осервисе</content>
+  <content>CommonPicture.Аудит_Аудит</content>
+  <content>CommonCommand.Аудит_Описание</content>
+</mdclass:Subsystem>

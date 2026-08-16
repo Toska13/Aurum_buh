@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="2abd9c15-f6c9-4762-b8d8-f6b99c4491d2" extendedConfigurationObject="8f3cdcba-77fd-4c11-9269-2e132059392f">
+  <producedTypes>
+    <objectType typeId="8caef566-a3c0-47ec-a8af-450b0f04f5b2" valueTypeId="f588e76b-3f4e-4dfc-a2d3-3ec1ee15f8c9"/>
+    <refType typeId="ede37b16-f1df-4cca-910f-0bd112070fac" valueTypeId="ffb1826e-5edd-400a-81f3-230cfeef3e64"/>
+    <selectionType typeId="646faf88-b912-4141-a258-73f2fc5dea96" valueTypeId="69ea08ad-8d17-47d8-9262-35765e320cb6"/>
+    <listType typeId="513a1384-625d-4c64-928a-a91d9af8c850" valueTypeId="8cdee830-b20c-4b57-813e-7e44be3b479f"/>
+    <managerType typeId="014ebd65-40ba-4a53-8cb6-6ba7b5a0f5f4" valueTypeId="506b93d9-84a8-4607-a94f-3fd6925e1c5b"/>
+  </producedTypes>
+  <name>АУ_ПередачаОсновногоСредстваСотруднику</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+</mdclass:Document>

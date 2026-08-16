@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f9d81a54-af86-47c5-be6a-fa34d5501f65">
+  <name>ВестиУчетЗернаИПродуктовПереработкиЗЕРНОБП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вести учет зерна и продуктов переработки ЗЕРНО (БП)</value>
+  </synonym>
+  <location>Constant.ВестиУчетЗернаИПродуктовПереработкиЗЕРНО</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>DataProcessor.ПанелиПростойИнтерфейс.Command.ТоварыОбменСФГИС</content>
+</mdclass:FunctionalOption>

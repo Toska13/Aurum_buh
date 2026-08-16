@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="944d3f40-0fb0-4e90-b7eb-86432e0da418">
+  <producedTypes>
+    <objectType typeId="4acafae2-fc3e-4e27-8570-8e1c1c804a34" valueTypeId="aa298e7e-46f2-4f37-a2b0-2dc732444540"/>
+    <managerType typeId="be6ece15-f3ef-47b4-8b77-6510a268fbf9" valueTypeId="b795c890-8a19-4541-a2f6-c54a22822599"/>
+  </producedTypes>
+  <name>РегламентированныйОтчетГОЗФорма7</name>
+  <synonym>
+    <key>ru</key>
+    <value>Форма 7 &quot;Расшифровка затрат на оплату работ и услуг сторонних организаций производственного характера&quot;</value>
+  </synonym>
+  <defaultForm>Report.РегламентированныйОтчетГОЗФорма7.Form.ОсновнаяФорма</defaultForm>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <forms uuid="c33b911a-477e-4950-aaa4-061d7e731594">
+    <name>ОсновнаяФорма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма 7</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="ef16937f-ee28-4d14-987f-36fac7e1874d">
+    <name>ФормаОтчета2025Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма 7</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="19216404-2f8f-4b41-92b5-6e18e7d39024">
+    <name>ФормаОтчета2025Кв1_ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2025 кв1 форма отчета</value>
+    </synonym>
+  </templates>
+  <templates uuid="99cddf62-80a1-45f9-a49c-83ab814723ee">
+    <name>СоставПоказателей2025Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав показателей2025 кв1</value>
+    </synonym>
+  </templates>
+</mdclass:Report>

@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ba8235b2-228d-4343-8703-11085bd27533">
+  <producedTypes>
+    <selectionType typeId="5dbf351f-bfe6-4c86-9e47-bcdb9521eac3" valueTypeId="df5691f6-73ca-4487-af36-5f535e9853e2"/>
+    <listType typeId="076623ef-0cd1-440a-ba90-9687da544c77" valueTypeId="c8225b90-dfb2-42f0-b6f1-52779b2d1fd9"/>
+    <managerType typeId="b8f989a2-c06f-4a3d-9fdb-e56a83ac534f" valueTypeId="a785cb8d-8d8f-49fa-b9bc-17c846e6016c"/>
+    <recordSetType typeId="913c84ae-d96c-48cf-94e8-ffa945907b3d" valueTypeId="af0326ed-042e-40b0-a237-6439cdf0cd5a"/>
+    <recordKeyType typeId="c60e0a39-aac1-4c65-97db-dffa33e0ce3c" valueTypeId="9b70349a-3c06-45c3-96a9-ffde5b2701e8"/>
+    <recordType typeId="0af3f032-08ac-4a89-8722-b4f54f0f544b" valueTypeId="2293c530-734c-402a-b382-77ec1af6db44"/>
+  </producedTypes>
+  <name>АУ_ПереданныеМатериалыПоСкладам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Переданные материалы по складам</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="8e0063e6-d9f2-44c0-8126-b2025b0d140a">
+    <name>Количество</name>
+    <synonym>
+      <key>ru</key>
+      <value>Количество</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>3</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <resources uuid="c8e80e8b-3b48-4bcf-81c2-2902996c946c">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>3</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="7a9ab2e4-b4b1-4d02-bdc2-82d06e2b04ea">
+    <name>Номенклатура</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номенклатура</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="0b3b2b9a-b774-44b6-b7b1-cb7e06f93388">
+    <name>Контрагент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Контрагент</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Контрагенты</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="3c144913-b841-4dd3-b198-17b69779c2ae">
+    <name>Склад</name>
+    <synonym>
+      <key>ru</key>
+      <value>Склад</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Склады</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+  <dimensions uuid="1a739036-fe61-464e-bbe2-e3236093a219">
+    <name>Партия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Партия</value>
+    </synonym>
+    <type>
+      <types>DocumentRef</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>

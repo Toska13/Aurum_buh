@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="8f3cdcba-77fd-4c11-9269-2e132059392f">
+  <producedTypes>
+    <objectType typeId="1f0b86fb-ad6a-4455-8f4f-8e98789b86b2" valueTypeId="7c30d3f5-cc53-4569-a76d-ee1f617ca2a8"/>
+    <refType typeId="062c6af8-d952-4cb8-adfc-eb0a9d4403e5" valueTypeId="6c729082-68f0-434a-8d45-8785c04c9501"/>
+    <selectionType typeId="84db36fe-c67e-4d02-8cfc-77039a123381" valueTypeId="39a27c2c-fc82-47b0-9c85-64be33e00a0d"/>
+    <listType typeId="e46bfa9e-9b5c-4f79-9424-fa7964daef70" valueTypeId="06f362c3-273e-4ff3-bd0b-9536650c8429"/>
+    <managerType typeId="efe60406-49ee-4127-aa0c-f10b904b5f15" valueTypeId="0d4a18b1-ef6d-4d47-954c-d4425ad74cc6"/>
+  </producedTypes>
+  <name>АУ_ПередачаОсновногоСредстваСотруднику</name>
+  <synonym>
+    <key>ru</key>
+    <value>Передача основного средства сотруднику</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.АУ_ПередачаОсновногоСредстваСотруднику.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.АУ_ПередачаОсновногоСредстваСотруднику.Form.ФормаДокумента</defaultObjectForm>
+  <defaultListForm>Document.АУ_ПередачаОсновногоСредстваСотруднику.Form.ФормаСписка</defaultListForm>
+  <registerRecords>AccumulationRegister.АУ_ОсновныеСредстваПоСотрудникам</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="95d38db6-00b9-4e66-a712-0ec6d378db24">
+    <name>СотрудникОтКого</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник от кого</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="9982a1e9-8f86-4834-aead-5958f7dc9d80">
+    <name>СотрудникКому</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудник кому</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ФизическиеЛица</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="eb5cff99-c51d-4507-a7fe-a5ac1c44c8d2">
+    <name>Ответственный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ответственный</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="c338bda3-bdb4-40e3-b555-8c382eab1200">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="5273e868-a328-46e1-801d-37c7ff1603a1">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="62759427-91a7-467f-a2d3-0efd67c2d953">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="dcecf4e2-0c0f-4220-8f38-920c70886c45">
+    <producedTypes>
+      <objectType typeId="f3a83a08-d8d3-49d0-bf60-2bc5a2868ae1" valueTypeId="4f7f326c-8e1b-4d9e-9ab7-30611688194d"/>
+      <rowType typeId="1bb2dd9d-879f-4178-9d10-f7a3a0850799" valueTypeId="bad2087b-cfe8-43b8-a011-b8efd41c1a09"/>
+    </producedTypes>
+    <name>ОсновныеСредства</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основные средства</value>
+    </synonym>
+    <attributes uuid="4e352184-7649-446e-8bae-89ab35ffb287">
+      <name>ОсновноеСредство</name>
+      <synonym>
+        <key>ru</key>
+        <value>Основное средство</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.АУ_ОсновныеСредстваИТ</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="2a5127bd-a3cf-4c05-8fdf-88a7a3a37460">
+      <name>Штрихкод</name>
+      <synonym>
+        <key>ru</key>
+        <value>Штрихкод</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>13</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="2761ffa7-7ee0-4e40-a942-9b54d4ef9d3f">
+      <name>Номенклатура</name>
+      <synonym>
+        <key>ru</key>
+        <value>Номенклатура</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.ОсновныеСредства</types>
+        <types>CatalogRef.Номенклатура</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <templates uuid="65687307-561e-489f-a5ec-a8aa4127162b">
+    <name>Этикетка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Этикетка</value>
+    </synonym>
+  </templates>
+</mdclass:Document>

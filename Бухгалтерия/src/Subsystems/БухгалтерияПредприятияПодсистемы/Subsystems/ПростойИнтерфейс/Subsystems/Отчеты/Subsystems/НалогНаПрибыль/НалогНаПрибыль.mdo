@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1e7612c4-9656-4fb9-b986-5ceeb35c91bf">
+  <name>НалогНаПрибыль</name>
+  <synonym>
+    <key>ru</key>
+    <value>Налог на прибыль</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <includeInCommandInterface>true</includeInCommandInterface>
+  <parentSubsystem>Subsystem.БухгалтерияПредприятияПодсистемы.Subsystem.ПростойИнтерфейс.Subsystem.Отчеты</parentSubsystem>
+</mdclass:Subsystem>

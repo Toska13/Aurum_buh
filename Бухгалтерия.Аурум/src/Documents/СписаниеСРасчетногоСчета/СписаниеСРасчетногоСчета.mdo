@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="e7d46cfe-28f2-4dae-8c10-e5a2abac98e7" extendedConfigurationObject="31abe434-0545-476d-a656-dc1df7c9de81">
+  <producedTypes>
+    <objectType typeId="0ad70cfe-bac1-49dc-91ea-a5e5f61d4940" valueTypeId="7c7f3153-10bc-4f0e-aeea-0890aee28527"/>
+    <refType typeId="3975f499-c807-45cb-a50b-aff914bae0fb" valueTypeId="afdcca34-be9c-4c2f-a1fc-01a0b5b03ce0"/>
+    <selectionType typeId="427d3bb9-8468-4334-876b-178bb040a648" valueTypeId="cc4def9d-695f-426c-bb46-ff9eaea79a04"/>
+    <listType typeId="7f1502d9-a4d7-4211-9206-eed78ad8dfe7" valueTypeId="64654742-92ac-40cd-99c7-7ab5d214bd48"/>
+    <managerType typeId="bac4d195-0204-419b-bf5f-dfa5bba71255" valueTypeId="9ea558c2-6607-4b37-ac5a-8d48ef814679"/>
+  </producedTypes>
+  <name>СписаниеСРасчетногоСчета</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+  </extension>
+</mdclass:Document>

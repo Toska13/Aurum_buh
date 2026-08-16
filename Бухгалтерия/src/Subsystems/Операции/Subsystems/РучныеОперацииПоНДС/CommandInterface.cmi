@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cmi:CommandInterface xmlns:cmi="http://g5.1c.ru/v8/dt/cmi">
+  <commandsVisibility>
+    <visibilityFragments>
+      <command>Document.ОтражениеНачисленияНДС.Command.ОтражениеНачисленияНДСПростойИнтерфейс</command>
+      <visible/>
+    </visibilityFragments>
+    <visibilityFragments>
+      <command>Document.ОтражениеНДСКВычету.Command.ОтражениеНДСКВычетуПростойИнтерфейс</command>
+      <visible/>
+    </visibilityFragments>
+  </commandsVisibility>
+  <commandsOrder>
+    <orderFragments>
+      <group>NavigationPanelOrdinary</group>
+      <commands>Document.ОтражениеНачисленияНДС.StandardCommand.OpenList</commands>
+      <commands>Document.ОтражениеНДСКВычету.StandardCommand.OpenList</commands>
+      <commands>Document.ОтражениеНачисленияНДС.Command.ОтражениеНачисленияНДСПростойИнтерфейс</commands>
+      <commands>Document.ОтражениеНДСКВычету.Command.ОтражениеНДСКВычетуПростойИнтерфейс</commands>
+    </orderFragments>
+  </commandsOrder>
+</cmi:CommandInterface>

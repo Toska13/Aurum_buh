@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="2f57940c-b93e-4e38-9374-bee26c8f42f4" extendedConfigurationObject="9bfeba25-b7f2-47d2-a092-b9ea51bc3cf7">
+  <producedTypes>
+    <refType typeId="c1913f9e-365f-410c-9c58-0f9d47cc1abf" valueTypeId="12550b58-1a90-4a2f-8104-539ddf7fbc31"/>
+    <listType typeId="0ebf17a7-385c-4e33-89c8-8f43c0e7e800" valueTypeId="7722fb1f-1a3a-47ac-aab6-4cbf1c8adf02"/>
+    <managerType typeId="f996bf22-a0e4-404a-b851-1d703990b916" valueTypeId="4668fd00-e304-4b38-ac0d-6d898c5af010"/>
+  </producedTypes>
+  <name>ПорядокРегистрацииСчетовФактурНаАванс</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="30f0fdcc-e696-44d2-88a8-d3457269aba0" extendedConfigurationObject="6a220803-44e2-40f5-89b5-22f07995ccf8">
+    <name>НаВсеАвансы</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="19209787-bda2-4a56-b8ca-d3ad7ec40113" extendedConfigurationObject="ec2b57ad-eb7e-4fd6-bafc-a57189de75dd">
+    <name>КромеЗачтенныхВТечениеПятиДней</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="7f167fb2-4aba-4c17-bb0d-a6ffd579fc3a" extendedConfigurationObject="f15e4c54-0c5d-48b7-9e0c-55ad58c1d56f">
+    <name>КромеЗачтенныхВТечениеМесяца</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="f1155716-a81c-41c4-9ed4-c064360e796a" extendedConfigurationObject="4f89457f-3b27-4cd8-aedf-630d575f203b">
+    <name>КромеЗачтенныхВТечениеНалоговогоПериода</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="fe038e29-7146-447c-afdc-fa8c35a84b3b" extendedConfigurationObject="e2481f1c-3e01-4a41-b65a-0eaad56cb444">
+    <name>НеРегистрироватьСчетаФактурыНаАвансы</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

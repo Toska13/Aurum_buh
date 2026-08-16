@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3a93a7b3-2093-4ef3-bd59-7c3afeecc010">
+  <producedTypes>
+    <objectType typeId="77f07b3f-4958-4cc1-98ec-34fb34c73565" valueTypeId="3f9dff44-dacb-4849-b272-7d47c577af95"/>
+    <managerType typeId="5dcdd36b-fcfb-44d3-a764-387ad8d89af5" valueTypeId="55075d04-87f0-4071-9e10-1344c6525c06"/>
+  </producedTypes>
+  <name>ФБ_РаспределениеСчета68041ПоПодразделениям</name>
+  <synonym>
+    <key>ru</key>
+    <value>Распределение счета 68.04.1 по подразделениям</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ФБ_РаспределениеСчета68041ПоПодразделениям.Form.Форма</defaultForm>
+  <forms uuid="982b0c3b-a3ea-4e74-946d-ab4972330224">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

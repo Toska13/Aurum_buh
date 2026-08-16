@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f0deaa5b-80c6-4163-b145-46968d7a517c">
+  <producedTypes>
+    <objectType typeId="1950851b-9614-44f1-8d78-abe4b4747d48" valueTypeId="a614cf56-00c8-4dc3-b5d0-e47c025005a9"/>
+    <managerType typeId="1d07b98b-4a8d-40d4-b5c9-463ffb17d58c" valueTypeId="e1335190-468a-4847-a51c-3d3739bf3008"/>
+  </producedTypes>
+  <name>РегламентированныйОтчетГОЗФорма4</name>
+  <synonym>
+    <key>ru</key>
+    <value>Форма 4 &quot;Расшифровка затрат на приобретение сырья, материалов и вспомогательных материалов&quot;</value>
+  </synonym>
+  <defaultForm>Report.РегламентированныйОтчетГОЗФорма4.Form.ОсновнаяФорма</defaultForm>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <forms uuid="408b4298-f0ef-4cf5-ae2c-f415ed0f6b80">
+    <name>ОсновнаяФорма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма 4</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="c3a66494-0fc0-467d-b08e-18dc1bf0f7d2">
+    <name>ФормаОтчета2025Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма 4</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="302ccc42-9d5f-4e3d-8727-c954dafc300d">
+    <name>ФормаОтчета2025Кв1_ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2025 кв1 форма отчета</value>
+    </synonym>
+  </templates>
+  <templates uuid="9fc19ed7-7312-4713-b8ff-1d3ad1d9457a">
+    <name>СоставПоказателей2025Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав показателей2025 кв1</value>
+    </synonym>
+  </templates>
+</mdclass:Report>

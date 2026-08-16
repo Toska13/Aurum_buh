@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="9f01ab4c-5e4a-4146-95fe-dd35864c4b65" extendedConfigurationObject="51b9a2d4-bd53-4f40-824e-e3b4e323279e">
+  <producedTypes>
+    <objectType typeId="3026f016-834d-4618-a933-ae1cb39eb783" valueTypeId="ef002adb-05e0-4d55-98e7-8b78da42fa65"/>
+    <refType typeId="01917601-5c56-49a6-a4e3-e2d0207e95e1" valueTypeId="ac949ba8-cd59-49b4-9f92-593f825ff11c"/>
+    <selectionType typeId="4ab22c18-c2d0-40b6-8c50-b144d9c3b409" valueTypeId="c4da339f-6426-4333-9270-c7d26e228c0c"/>
+    <listType typeId="d7f9a56e-acd1-4455-a0bd-94d5a95f4eae" valueTypeId="13612ca4-251d-4ece-b19f-675097d6e158"/>
+    <managerType typeId="6b1df6d3-8876-438c-8e37-61320ea04467" valueTypeId="7a44c7ac-acc2-4d48-896c-64adf77a2d62"/>
+  </producedTypes>
+  <name>Контрагенты</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <forms uuid="94f61193-4a15-43f0-a3ff-98d18511a538" extendedConfigurationObject="41083788-dfa5-4e2f-92d2-cac6bf94997c">
+    <name>ФормаЭлемента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Catalog>

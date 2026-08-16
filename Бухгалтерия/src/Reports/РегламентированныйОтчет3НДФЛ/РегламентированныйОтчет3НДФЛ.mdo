@@ -1,0 +1,4072 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7f87c48a-350a-4dcd-8462-c17c4fefcb59">
+  <producedTypes>
+    <objectType typeId="0e98f69d-3fa9-403b-a7c7-24d5a2ea2efa" valueTypeId="9655c784-7853-4e53-bef9-60c231d94970"/>
+    <managerType typeId="00133f33-45b0-4ea6-8be1-64d95b30ad32" valueTypeId="d2118674-16b3-4434-b416-2b45784e7c38"/>
+  </producedTypes>
+  <name>РегламентированныйОтчет3НДФЛ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Декларация 3-НДФЛ</value>
+  </synonym>
+  <defaultForm>Report.РегламентированныйОтчет3НДФЛ.Form.ОсновнаяФорма</defaultForm>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <forms uuid="ce1c7836-4e5f-4d7b-b850-af6542b4755a">
+    <name>ОсновнаяФорма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Декларация 3-НДФЛ</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="a796fdef-b9b9-457f-b346-693c5bbb0648">
+    <name>ФормаОтчета2011кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Декларация 3-НДФЛ</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="4457fb49-0764-4bb7-9409-708a2f9f5e7b">
+    <name>ФормаОтчета2014кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Декларация 3-НДФЛ</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="8e430c65-8040-49d9-bca5-0a42363c45a8">
+    <name>ФормаОтчета2015кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Декларация 3-НДФЛ</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="f509f2af-e674-45ca-8a15-a7794984dbaa">
+    <name>ФормаОтчета2016кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Декларация 3-НДФЛ</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="77e8ce72-3e82-4c8d-b094-364f397a7989">
+    <name>ФормаОтчета2017кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Декларация 3-НДФЛ</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="291201a3-50de-4da2-a0df-594701188de9">
+    <name>ФормаОтчета2018кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Декларация 3-НДФЛ</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="a55a7db2-e470-4a76-9274-951428e12fa4">
+    <name>ФормаОтчета2019кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Декларация 3-НДФЛ</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="78afe69a-0de1-448f-b098-f4557ec0deaa">
+    <name>ФормаОтчета2020кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Декларация 3-НДФЛ</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="c3e3ef58-3dcc-4869-a6a6-6da519b9ed51">
+    <name>ФормаОтчета2021кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Декларация 3-НДФЛ</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="869f6bc8-4047-4f2c-9a91-4ead20ce4550">
+    <name>ФормаОтчета2022кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Декларация 3-НДФЛ</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="e554eb00-1377-4cf5-9b74-e15c187f037a">
+    <name>ФормаОтчета2023кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Декларация 3-НДФЛ</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="d3018f39-5437-4153-84cc-7116da981e40">
+    <name>ФормаОтчета2024кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Декларация 3-НДФЛ</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="10feb78b-ccc9-40f6-9432-a4426870f4e7">
+    <name>ФормаОтчета2025кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Декларация 3-НДФЛ</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="630de77f-7bf9-4639-befc-7c14913b9e63">
+    <name>КодыДоходовИВычетов2014кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Коды доходов и вычетов 2014 кв 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="5c2adb7f-f464-4e93-a5aa-594486ffdb43">
+    <name>КодыДоходовИВычетов2015кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Коды доходов и вычетов 2015 кв 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="19bf72f7-2ec0-402d-8782-3f34b969997c">
+    <name>МБ_1151020_5_07000_10_tif</name>
+    <synonym>
+      <key>ru</key>
+      <value>1151020_5.07000_10.tif</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+  <templates uuid="857ebb02-cf6c-4fd1-887f-a294fe931ce5">
+    <name>МБ_1151020_5_08000_10_tif</name>
+    <synonym>
+      <key>ru</key>
+      <value>1151020_5.08000_10.tif</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+  <templates uuid="4e6ddd68-2bb4-462f-bb7f-27d89e81ab4e">
+    <name>МБ_1151020_5_08000_11_tif</name>
+    <synonym>
+      <key>ru</key>
+      <value>1151020_5.08000_11.tif</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+  <templates uuid="d7647bd7-2bee-46cb-8fc8-387d8c449730">
+    <name>МБ_1151020_5_09000_12_tif</name>
+    <synonym>
+      <key>ru</key>
+      <value>1151020_5.09000_12.tif</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+  <templates uuid="f1275758-e95a-4fbd-9a84-cbc39429c429">
+    <name>МЧБ_2011_01_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2011 01 Титульный</value>
+    </synonym>
+  </templates>
+  <templates uuid="4c2cebf7-a30f-4a35-96db-17f1d2542423">
+    <name>МЧБ_2011_02_Титул_002</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2011 02 Титульный 002</value>
+    </synonym>
+  </templates>
+  <templates uuid="e942dce9-799a-43d6-a699-c2bb6482f840">
+    <name>МЧБ_2011_03_Раздел_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2011 03 Раздел 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="3562dcbd-d4ce-4fcc-9ecd-f7451ce3ec67">
+    <name>МЧБ_2011_04_Раздел_2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2011 04 Раздел 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="588a1a61-30b6-47fe-b0b0-0c444a3eb9d8">
+    <name>МЧБ_2011_05_Раздел_3</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2011 05 Раздел 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="66d88981-1a20-46ba-a83b-559341bc897d">
+    <name>МЧБ_2011_06_Раздел_4</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2011 06 Раздел 4</value>
+    </synonym>
+  </templates>
+  <templates uuid="cb26dbce-0b70-476b-bcaf-109a47682824">
+    <name>МЧБ_2011_07_Раздел_5</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2011 07 Раздел 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="a5660f7b-0bea-4398-8442-62f3a0c3c5b4">
+    <name>МЧБ_2011_08_Раздел_6</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2011 08 Раздел 6</value>
+    </synonym>
+  </templates>
+  <templates uuid="7a45bc15-4b6d-4795-b714-461eafc6bcf7">
+    <name>МЧБ_2011_09_Лист_А</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2011 09 Лист А</value>
+    </synonym>
+  </templates>
+  <templates uuid="2ee26de5-a7b4-4b28-8b29-7a8a09ba86a2">
+    <name>МЧБ_2011_10_Лист_Б</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2011 10 Лист Б</value>
+    </synonym>
+  </templates>
+  <templates uuid="087cef34-2342-4673-a491-e2b95825ce38">
+    <name>МЧБ_2011_11_Лист_В</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2011 11 Лист В</value>
+    </synonym>
+  </templates>
+  <templates uuid="404a35e8-69ac-4d20-a24a-f6b556ad86c5">
+    <name>МЧБ_2011_12_Лист_Г1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2011 12 Лист Г1</value>
+    </synonym>
+  </templates>
+  <templates uuid="38714abc-e49c-4df8-86bb-770b916f66d8">
+    <name>МЧБ_2011_13_Лист_Г2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2011 13 Лист Г2</value>
+    </synonym>
+  </templates>
+  <templates uuid="6a00c411-58f3-4bdf-849a-c3942a3be886">
+    <name>МЧБ_2011_14_Лист_Д</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2011 14 Лист Д</value>
+    </synonym>
+  </templates>
+  <templates uuid="dee16cea-1e41-4c76-8476-041db7675981">
+    <name>МЧБ_2011_15_Лист_Е</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2011 15 Лист Е</value>
+    </synonym>
+  </templates>
+  <templates uuid="ace38893-e2ca-43aa-b747-b19414238820">
+    <name>МЧБ_2011_16_Лист_Ж1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2011 16 Лист Ж1</value>
+    </synonym>
+  </templates>
+  <templates uuid="7663f4b7-257d-4159-b17b-82e1eadd421d">
+    <name>МЧБ_2011_17_Лист_Ж2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2011 17 Лист Ж2</value>
+    </synonym>
+  </templates>
+  <templates uuid="e13a1913-2693-452e-9d8b-f8be90f756cb">
+    <name>МЧБ_2011_18_Лист_Ж3</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2011 18 Лист Ж3</value>
+    </synonym>
+  </templates>
+  <templates uuid="53f50e89-c3ea-4c5d-80cd-3c01d98c06cd">
+    <name>МЧБ_2011_21_Лист_З</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2011 21 лист З</value>
+    </synonym>
+  </templates>
+  <templates uuid="2c89c26c-c32f-45f1-a2ab-8fe253c49939">
+    <name>МЧБ_2011_22_Лист_З_Продолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2011 22 Лист З Продолжение</value>
+    </synonym>
+  </templates>
+  <templates uuid="74a92f51-98c2-4161-8168-519441b3eb45">
+    <name>МЧБ_2011_24_Лист_И</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2011 24 Лист И</value>
+    </synonym>
+  </templates>
+  <templates uuid="9c51cffb-a5ae-400a-9cb5-9b93ea82bf7b">
+    <name>МЧБ_2011_27_Лист_Г1_Продолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2011 27 Лист Г1 (продолжение)</value>
+    </synonym>
+  </templates>
+  <templates uuid="3e777e01-0845-4ea0-ab7b-48d30f802f1b">
+    <name>МЧБ_2011_28_Лист_Г3</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2011 28 Лист Г3</value>
+    </synonym>
+  </templates>
+  <templates uuid="9f8ddfe5-1a8d-4f97-b599-6eb1102c5bde">
+    <name>МЧБ_2014_01_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2014 01 Титульный</value>
+    </synonym>
+  </templates>
+  <templates uuid="cd7c0d38-5a13-49ed-8a31-6690ecdbc302">
+    <name>МЧБ_2014_02_Титул_002</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2014 02 Титульный 002</value>
+    </synonym>
+  </templates>
+  <templates uuid="ade35e69-504e-4205-953e-feb5c60d66a8">
+    <name>МЧБ_2014_03_Раздел_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2014 03 Раздел 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="260de71c-c0ee-47e7-bd2c-09b47fc937f1">
+    <name>МЧБ_2014_04_Раздел_2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2011 04 Раздел 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="49aec399-9faf-4981-92db-a5f9c3ceeb11">
+    <name>МЧБ_2014_05_Раздел_3</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2014 05 Раздел 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="562f0b35-f3d1-4cab-b1c7-64253443e621">
+    <name>МЧБ_2014_06_Раздел_4</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2014 06 Раздел 4</value>
+    </synonym>
+  </templates>
+  <templates uuid="31a02d02-1161-4eae-a379-653fe0cedbc5">
+    <name>МЧБ_2014_07_Раздел_5</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2014 07 Раздел 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="0ea574f1-2103-4934-b4a4-ca5436d718e8">
+    <name>МЧБ_2014_08_Раздел_6</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2014 08 Раздел 6</value>
+    </synonym>
+  </templates>
+  <templates uuid="c5c11121-c907-4075-83c2-216d813145b6">
+    <name>МЧБ_2014_09_Лист_А</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2014 09 Лист А</value>
+    </synonym>
+  </templates>
+  <templates uuid="3d46d95e-7293-4c78-8d0b-86f59f0e68a6">
+    <name>МЧБ_2014_10_Лист_Б</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2014 10 Лист Б</value>
+    </synonym>
+  </templates>
+  <templates uuid="648659d4-c426-4a95-83ea-abc26ed48888">
+    <name>МЧБ_2014_11_Лист_В</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2014 11 Лист В</value>
+    </synonym>
+  </templates>
+  <templates uuid="d9dd636b-9a30-49c9-bbcd-f4afbd61c35a">
+    <name>МЧБ_2014_12_Лист_Г1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2014 12 Лист Г1</value>
+    </synonym>
+  </templates>
+  <templates uuid="80f50af3-e392-4383-8826-2cc08386ff0b">
+    <name>МЧБ_2014_13_Лист_Г2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2014 13 Лист Г2</value>
+    </synonym>
+  </templates>
+  <templates uuid="c1e900b7-ad32-4097-b0b8-efc22d66dfec">
+    <name>МЧБ_2014_14_Лист_Д</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2014 14 Лист Д</value>
+    </synonym>
+  </templates>
+  <templates uuid="8e7f6360-7847-4905-9421-6324eb130b1f">
+    <name>МЧБ_2014_15_Лист_Е</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2014 15 Лист Е</value>
+    </synonym>
+  </templates>
+  <templates uuid="992e7f04-83d6-4982-8338-6a6be5bfd68d">
+    <name>МЧБ_2014_16_Лист_Ж1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2014 16 Лист Ж1</value>
+    </synonym>
+  </templates>
+  <templates uuid="85900c08-f327-4975-8a51-2e36cd2b9821">
+    <name>МЧБ_2014_17_Лист_Ж2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2014 17 Лист Ж2</value>
+    </synonym>
+  </templates>
+  <templates uuid="0b3611d7-07e8-46de-928a-51116435bd22">
+    <name>МЧБ_2014_18_Лист_Ж3</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2014 18 Лист Ж3</value>
+    </synonym>
+  </templates>
+  <templates uuid="578255ae-f6a4-4d77-8aa8-037cb194a516">
+    <name>МЧБ_2014_21_Лист_З</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2014 21 лист З</value>
+    </synonym>
+  </templates>
+  <templates uuid="309810d1-f50d-4a58-bcbc-84e18a5c6f5f">
+    <name>МЧБ_2014_22_Лист_З_Продолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2014 22 Лист З Продолжение</value>
+    </synonym>
+  </templates>
+  <templates uuid="663e2350-3759-4d86-9573-ef8b6ff0fd90">
+    <name>МЧБ_2014_24_Лист_И</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2014 24 Лист И</value>
+    </synonym>
+  </templates>
+  <templates uuid="d87e8215-fcec-405a-b64d-002d698d7bf2">
+    <name>МЧБ_2014_27_Лист_Г1_Продолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2014 27 Лист Г1 (продолжение)</value>
+    </synonym>
+  </templates>
+  <templates uuid="32c8ba0e-c164-4c7d-ae74-7ca775343943">
+    <name>МЧБ_2014_28_Лист_Г3</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2014 28 Лист Г3</value>
+    </synonym>
+  </templates>
+  <templates uuid="cf24ea61-c0ee-4ea1-b95e-31fe9509101f">
+    <name>МЧБ_2015Кв1_01_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв1 01 титульный</value>
+    </synonym>
+  </templates>
+  <templates uuid="b58ac071-6eb5-4db8-aae0-6603b3fc56b2">
+    <name>МЧБ_2015Кв1_02_Раздел1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв1 02 раздел1</value>
+    </synonym>
+  </templates>
+  <templates uuid="06b2e590-b9e0-4b78-97aa-cc7da7d106c2">
+    <name>МЧБ_2015Кв1_03_Раздел2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв1 03 раздел 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="18a4cea5-4f3c-44a1-8b90-494881c434f7">
+    <name>МЧБ_2015Кв1_04_ЛистА</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв1 04 лист А</value>
+    </synonym>
+  </templates>
+  <templates uuid="74ead8e3-fa2b-432b-b02d-81d5b5e05a1b">
+    <name>МЧБ_2015Кв1_05_ЛистБ</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв1 05 лист Б</value>
+    </synonym>
+  </templates>
+  <templates uuid="a2e8d020-63e0-457c-8298-4c0cada1d635">
+    <name>МЧБ_2015Кв1_06_ЛистВ</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв1 06 лист В</value>
+    </synonym>
+  </templates>
+  <templates uuid="abcc9c73-df0f-4e8d-9257-e79ab1f4b475">
+    <name>МЧБ_2015Кв1_07_ЛистГ</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв1 07 лист Г</value>
+    </synonym>
+  </templates>
+  <templates uuid="1418f99e-db60-4c82-b345-3e28a7bbb00c">
+    <name>МЧБ_2015Кв1_08_ЛистД1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв1 08 лист Д1</value>
+    </synonym>
+  </templates>
+  <templates uuid="ee463f26-ae98-403c-b1d7-ac0566e1f29f">
+    <name>МЧБ_2015Кв1_09_ЛистД2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв1 09 лист Д2</value>
+    </synonym>
+  </templates>
+  <templates uuid="5f4e7506-efb7-40fa-8832-b493221b5041">
+    <name>МЧБ_2015Кв1_10_ЛистЕ1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв1 10 лист Е1</value>
+    </synonym>
+  </templates>
+  <templates uuid="40ebcc83-44af-4bbe-9734-c5279e2eb8f8">
+    <name>МЧБ_2015Кв1_11_ЛистЕ2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв1 11 лист Е2</value>
+    </synonym>
+  </templates>
+  <templates uuid="e05b4781-2e10-46cd-afea-351d5305e10f">
+    <name>МЧБ_2015Кв1_12_ЛистЖ</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв1 12 лист Ж</value>
+    </synonym>
+  </templates>
+  <templates uuid="32527564-0b8e-4f23-98ef-384a23b64925">
+    <name>МЧБ_2015Кв1_13_ЛистЗ</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв1 13 лист З</value>
+    </synonym>
+  </templates>
+  <templates uuid="b772e451-ccfd-4dae-9dbc-edf40dad9ff6">
+    <name>МЧБ_2015Кв1_14_ЛистЗПродолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв1 14 лист З продолжение</value>
+    </synonym>
+  </templates>
+  <templates uuid="a772f810-3832-4883-9537-ba20c3a72ef3">
+    <name>МЧБ_2015Кв1_15_ЛистЗПродолжение2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв1 15 лист З Продолжение 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="ad51433e-d312-4696-a6ee-992b438360fa">
+    <name>МЧБ_2015Кв1_17_ЛистЗПродолжение3</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв1 17 лист З продолжение 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="3ad9f7e4-8032-45c8-86fd-346717d2b20e">
+    <name>МЧБ_2015Кв1_17_ЛистЗПродолжение4</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв1 17 лист З Продолжение 4</value>
+    </synonym>
+  </templates>
+  <templates uuid="fb7f9851-547a-493a-b737-92e60d91ec1a">
+    <name>МЧБ_2015Кв1_18_ЛистИ</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв1 18 лист И</value>
+    </synonym>
+  </templates>
+  <templates uuid="5eb63e08-d626-493e-8bd4-cf592ba73a3b">
+    <name>МЧБ_2015Кв1_19_ЛистИПродолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв1 19 лист И продолжение</value>
+    </synonym>
+  </templates>
+  <templates uuid="0f0e8422-c786-4578-a4a9-28a63da3ac67">
+    <name>СоставПоказателей2011кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав показателей</value>
+    </synonym>
+    <comment>Состав показателей Расчета</comment>
+  </templates>
+  <templates uuid="774531a7-d457-40ab-9c1c-c3f26ef9a9ca">
+    <name>СоставПоказателей2014кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав показателей</value>
+    </synonym>
+    <comment>Состав показателей Расчета</comment>
+  </templates>
+  <templates uuid="d960ff14-e18d-44da-b052-b2bd115582b8">
+    <name>СоставПоказателей2015кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав показателей</value>
+    </synonym>
+    <comment>Состав показателей Расчета</comment>
+  </templates>
+  <templates uuid="6cd42778-2259-4db0-afe0-1d13807ecc69">
+    <name>Списки2011кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Списки 2011 кв 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="d7a2b35c-68e1-47c3-b6f5-bbf8c1e79a9e">
+    <name>Списки2014кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Списки 2014 кв 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="b4466fbc-7014-4a99-b9d3-75355c94bcee">
+    <name>Списки2015кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Списки 2015 кв 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="e7eebd74-d046-4af6-ab65-6faab59a24dc">
+    <name>СтруктураXML507</name>
+    <synonym>
+      <key>ru</key>
+      <value>Структура XML507</value>
+    </synonym>
+  </templates>
+  <templates uuid="a7f68573-87ab-4018-9829-d20c0f5facdb">
+    <name>СтруктураXML508</name>
+    <synonym>
+      <key>ru</key>
+      <value>Структура XML508</value>
+    </synonym>
+  </templates>
+  <templates uuid="697a8501-de42-42f0-8c0b-44b64d772844">
+    <name>СтруктураXML509</name>
+    <synonym>
+      <key>ru</key>
+      <value>Структура XML509</value>
+    </synonym>
+  </templates>
+  <templates uuid="f9e8ccdf-9510-4393-a7fb-d7a05dfe5fe0">
+    <name>ФормаОтчета2011кв1_ЛистА</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 лист А</value>
+    </synonym>
+  </templates>
+  <templates uuid="1bad8f08-1ff8-47aa-91c4-512d92f1f506">
+    <name>ФормаОтчета2011кв1_ЛистА_Без_Итога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 лист а без итога</value>
+    </synonym>
+  </templates>
+  <templates uuid="4062d87d-fd48-43d4-9410-35b6620d1c10">
+    <name>ФормаОтчета2011кв1_ЛистБ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 лист Б</value>
+    </synonym>
+  </templates>
+  <templates uuid="786cdf7b-8859-4b85-9059-709a01f6aa05">
+    <name>ФормаОтчета2011кв1_ЛистБ_Без_Итога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 лист б без итога</value>
+    </synonym>
+  </templates>
+  <templates uuid="da39c26a-276d-4f29-ad31-71be0905a3c5">
+    <name>ФормаОтчета2011кв1_ЛистВ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 лист В</value>
+    </synonym>
+  </templates>
+  <templates uuid="b991d1bb-2c6e-4350-bbb4-51f3b5b03e0f">
+    <name>ФормаОтчета2011кв1_ЛистВ_Без_Итога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 лист в без итога</value>
+    </synonym>
+  </templates>
+  <templates uuid="fde24dad-fed2-47e1-88cc-588e4b88012a">
+    <name>ФормаОтчета2011кв1_ЛистГ1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 лист г1</value>
+    </synonym>
+  </templates>
+  <templates uuid="218238d6-c488-43cc-8af1-37f1702a54f7">
+    <name>ФормаОтчета2011кв1_ЛистГ1Продолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 лист г1 продолжение</value>
+    </synonym>
+  </templates>
+  <templates uuid="9bd53d68-31fc-4cfb-b30e-8bbc448507d4">
+    <name>ФормаОтчета2011кв1_ЛистГ2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 лист г2</value>
+    </synonym>
+  </templates>
+  <templates uuid="88344de6-1ffa-4930-b202-b18ee2f4ce11">
+    <name>ФормаОтчета2011кв1_ЛистГ2_Без_Итога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 лист г2 без итога</value>
+    </synonym>
+  </templates>
+  <templates uuid="d857f17b-1fc0-4e10-a7c5-46cea0e19d8b">
+    <name>ФормаОтчета2011кв1_ЛистГ3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 лист г3</value>
+    </synonym>
+  </templates>
+  <templates uuid="1d97d8af-2e17-45e0-b35d-f5ac582c3b25">
+    <name>ФормаОтчета2011кв1_ЛистГ3_Без_Итога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 лист г3 без итога</value>
+    </synonym>
+  </templates>
+  <templates uuid="93217fa6-dc29-4ca8-9153-a4ce33ccfd53">
+    <name>ФормаОтчета2011кв1_ЛистД</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 лист Д</value>
+    </synonym>
+  </templates>
+  <templates uuid="4fce4a7f-a731-4b13-8e8b-9b96fe54a9f1">
+    <name>ФормаОтчета2011кв1_ЛистЕ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 лист Е</value>
+    </synonym>
+  </templates>
+  <templates uuid="947b456f-7d4a-4a82-8341-62289e038f2c">
+    <name>ФормаОтчета2011кв1_ЛистЖ1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 лист ж1</value>
+    </synonym>
+  </templates>
+  <templates uuid="ae5ee3d2-268a-455c-a614-09172e0c08da">
+    <name>ФормаОтчета2011кв1_ЛистЖ2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 лист ж2</value>
+    </synonym>
+  </templates>
+  <templates uuid="9deb6e2f-1d60-4966-8b7c-a94e0364886a">
+    <name>ФормаОтчета2011кв1_ЛистЖ3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 лист ж3</value>
+    </synonym>
+  </templates>
+  <templates uuid="4d973692-8707-4b42-8404-61b8801b2ade">
+    <name>ФормаОтчета2011кв1_ЛистЖ3_Без_Итога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 лист ж3 без итога</value>
+    </synonym>
+  </templates>
+  <templates uuid="cba0a1d0-3699-4e6a-8f60-51e7eaa7af08">
+    <name>ФормаОтчета2011кв1_ЛистЗ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2011 лист З</value>
+    </synonym>
+  </templates>
+  <templates uuid="78746945-e3ef-452e-b083-9a2f507b052b">
+    <name>ФормаОтчета2011кв1_ЛистЗПродолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 лист з продолжение</value>
+    </synonym>
+  </templates>
+  <templates uuid="30bfd6b0-56c8-441f-b1eb-235b9b2da0b4">
+    <name>ФормаОтчета2011кв1_ЛистИ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 лист И</value>
+    </synonym>
+  </templates>
+  <templates uuid="cc80a468-0695-48d7-8093-1d132460e58a">
+    <name>ФормаОтчета2011кв1_Раздел1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 раздел1</value>
+    </synonym>
+  </templates>
+  <templates uuid="d0394958-7e25-43d8-9dc9-5a391c584231">
+    <name>ФормаОтчета2011кв1_Раздел2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 раздел2</value>
+    </synonym>
+  </templates>
+  <templates uuid="27348457-454d-495d-b90c-2a7c8086e77f">
+    <name>ФормаОтчета2011кв1_Раздел3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 раздел3</value>
+    </synonym>
+  </templates>
+  <templates uuid="d824555c-464e-4668-a2da-9a725f02a7cb">
+    <name>ФормаОтчета2011кв1_Раздел4</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 раздел4</value>
+    </synonym>
+  </templates>
+  <templates uuid="79644b9b-d5da-4834-8ea7-df85f50103ff">
+    <name>ФормаОтчета2011кв1_Раздел5</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 раздел5</value>
+    </synonym>
+  </templates>
+  <templates uuid="da334bdf-8d34-4a17-a582-e56a51869faa">
+    <name>ФормаОтчета2011кв1_Раздел6</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 раздел6</value>
+    </synonym>
+  </templates>
+  <templates uuid="935d3a0f-5f96-4018-a029-c41900c10028">
+    <name>ФормаОтчета2011кв1_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 титульный</value>
+    </synonym>
+  </templates>
+  <templates uuid="237ecad1-e0bc-438a-b443-1a13ecfbda85">
+    <name>ФормаОтчета2011кв1_Титульный002</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2011кв1 титульный002</value>
+    </synonym>
+  </templates>
+  <templates uuid="7bac0597-d9a9-43c9-9bb1-78cf66df5c72">
+    <name>ФормаОтчета2014кв1_ЛистА</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 лист А</value>
+    </synonym>
+  </templates>
+  <templates uuid="53b0c372-c290-45a7-a869-04006eed979c">
+    <name>ФормаОтчета2014кв1_ЛистА_Без_Итога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 лист а без итога</value>
+    </synonym>
+  </templates>
+  <templates uuid="c6135f51-a5f9-4ac9-8b16-cbefebd506f5">
+    <name>ФормаОтчета2014кв1_ЛистБ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 лист Б</value>
+    </synonym>
+  </templates>
+  <templates uuid="3d9b9168-4dc0-49df-9811-99e573913d0d">
+    <name>ФормаОтчета2014кв1_ЛистБ_Без_Итога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 лист б без итога</value>
+    </synonym>
+  </templates>
+  <templates uuid="2ef8d2bd-e042-4bba-8a69-f28a60a29623">
+    <name>ФормаОтчета2014кв1_ЛистВ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 лист В</value>
+    </synonym>
+  </templates>
+  <templates uuid="c7eaa6ed-7889-4a59-be27-996986ab101f">
+    <name>ФормаОтчета2014кв1_ЛистВ_Без_Итога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 лист в без итога</value>
+    </synonym>
+  </templates>
+  <templates uuid="92ef44a4-290b-4d6c-a4a3-5295a937171d">
+    <name>ФормаОтчета2014кв1_ЛистГ1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 лист г1</value>
+    </synonym>
+  </templates>
+  <templates uuid="6785c75b-f917-40e5-8c30-3a1d58ef0d2a">
+    <name>ФормаОтчета2014кв1_ЛистГ1Продолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 лист г1 продолжение</value>
+    </synonym>
+  </templates>
+  <templates uuid="70e6c513-f042-4820-ab39-4f956f85e15a">
+    <name>ФормаОтчета2014кв1_ЛистГ2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 лист г2</value>
+    </synonym>
+  </templates>
+  <templates uuid="6284b9a6-4cdf-4c5e-aa0f-e7b4804e740f">
+    <name>ФормаОтчета2014кв1_ЛистГ2_Без_Итога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 лист г2 без итога</value>
+    </synonym>
+  </templates>
+  <templates uuid="73c46531-c804-4590-9a62-814ce3ee86a0">
+    <name>ФормаОтчета2014кв1_ЛистГ3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 лист г3</value>
+    </synonym>
+  </templates>
+  <templates uuid="6af38fb5-5bcd-4d4e-854a-5ae3a80a88b6">
+    <name>ФормаОтчета2014кв1_ЛистГ3_Без_Итога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 лист г3 без итога</value>
+    </synonym>
+  </templates>
+  <templates uuid="75b8180a-f40d-4c1d-8675-848baef7c8e2">
+    <name>ФормаОтчета2014кв1_ЛистД</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 лист Д</value>
+    </synonym>
+  </templates>
+  <templates uuid="df17e84e-41ce-4208-8a09-32a25d3a0e13">
+    <name>ФормаОтчета2014кв1_ЛистЕ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 лист Е</value>
+    </synonym>
+  </templates>
+  <templates uuid="e94c1388-2458-4d1c-a9d1-d229e22569c2">
+    <name>ФормаОтчета2014кв1_ЛистЖ1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 лист ж1</value>
+    </synonym>
+  </templates>
+  <templates uuid="b75874a1-a01b-4f02-9cef-65fc9ff4c484">
+    <name>ФормаОтчета2014кв1_ЛистЖ2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 лист ж2</value>
+    </synonym>
+  </templates>
+  <templates uuid="2f43b178-eaa2-48b9-8f44-076b20ae3e58">
+    <name>ФормаОтчета2014кв1_ЛистЖ3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 лист ж3</value>
+    </synonym>
+  </templates>
+  <templates uuid="7959e700-c333-46ed-b758-ea9ae341a62f">
+    <name>ФормаОтчета2014кв1_ЛистЖ3_Без_Итога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 лист ж3 без итога</value>
+    </synonym>
+  </templates>
+  <templates uuid="f478ff57-a584-4afc-ae53-7ce082740772">
+    <name>ФормаОтчета2014кв1_ЛистЗ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2011 лист З</value>
+    </synonym>
+  </templates>
+  <templates uuid="6f7edc52-25d7-442e-b445-56bc3b1fc235">
+    <name>ФормаОтчета2014кв1_ЛистЗПродолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 лист з продолжение</value>
+    </synonym>
+  </templates>
+  <templates uuid="86eb8794-a01e-4892-aaba-83c88d5f3b60">
+    <name>ФормаОтчета2014кв1_ЛистИ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 лист И</value>
+    </synonym>
+  </templates>
+  <templates uuid="8289045f-f2ec-41c3-85e8-c747837cdb20">
+    <name>ФормаОтчета2014кв1_Раздел1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 раздел1</value>
+    </synonym>
+  </templates>
+  <templates uuid="1adbd320-1994-43fc-b39a-46fee4338ac3">
+    <name>ФормаОтчета2014кв1_Раздел2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 раздел2</value>
+    </synonym>
+  </templates>
+  <templates uuid="85bf6cdd-3a24-44c2-9c5a-5432f4c83f17">
+    <name>ФормаОтчета2014кв1_Раздел3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 раздел3</value>
+    </synonym>
+  </templates>
+  <templates uuid="8ccd90d6-0821-4ac7-8958-e06815697370">
+    <name>ФормаОтчета2014кв1_Раздел4</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 раздел4</value>
+    </synonym>
+  </templates>
+  <templates uuid="399e5ce2-9c16-4442-9d8b-f4fd0ddd6404">
+    <name>ФормаОтчета2014кв1_Раздел5</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 раздел5</value>
+    </synonym>
+  </templates>
+  <templates uuid="ce0b6b8d-6bfb-47b5-8966-292dca38b9f8">
+    <name>ФормаОтчета2014кв1_Раздел6</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 раздел6</value>
+    </synonym>
+  </templates>
+  <templates uuid="54969922-b664-4de5-ad91-a80254f85bcf">
+    <name>ФормаОтчета2014кв1_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 титульный</value>
+    </synonym>
+  </templates>
+  <templates uuid="547d02c3-6654-4977-8a77-7e1c5d26d4a4">
+    <name>ФормаОтчета2014кв1_Титульный002</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2014кв1 титульный002</value>
+    </synonym>
+  </templates>
+  <templates uuid="03852b34-6a65-467f-beb6-4c7f14958f81">
+    <name>ФормаОтчета2015кв1_ЛистА</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 1 лист А</value>
+    </synonym>
+  </templates>
+  <templates uuid="ab03c9b8-289b-412b-90e3-e25ed68237dc">
+    <name>ФормаОтчета2015кв1_ЛистБ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 1 лист Б</value>
+    </synonym>
+  </templates>
+  <templates uuid="3a2b5e7d-5310-4a19-a4e3-0ad6521b262b">
+    <name>ФормаОтчета2015кв1_ЛистБ_Без_Итога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 1 лист Б</value>
+    </synonym>
+  </templates>
+  <templates uuid="2e88aadb-7a35-4abc-8211-4392c9ebc625">
+    <name>ФормаОтчета2015кв1_ЛистВ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2015кв1 лист В</value>
+    </synonym>
+  </templates>
+  <templates uuid="897ef6b3-bb0d-4c63-a730-0f2caa37b50d">
+    <name>ФормаОтчета2015кв1_ЛистВ_Без_Итога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 1 лист в без итога</value>
+    </synonym>
+  </templates>
+  <templates uuid="6103d180-f89b-4fcf-b240-fd3cdff30283">
+    <name>ФормаОтчета2015кв1_ЛистГ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 1 лист Г</value>
+    </synonym>
+  </templates>
+  <templates uuid="b1700a19-3641-4722-bbab-8beaed91638a">
+    <name>ФормаОтчета2015кв1_ЛистД1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 1 лист Д1</value>
+    </synonym>
+  </templates>
+  <templates uuid="326f6337-a32d-4055-a20c-e31343c35c48">
+    <name>ФормаОтчета2015кв1_ЛистД1_Без_Итога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 1 лист Д1</value>
+    </synonym>
+  </templates>
+  <templates uuid="b5b69596-3511-4569-b511-065509914e3f">
+    <name>ФормаОтчета2015кв1_ЛистД2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 1 лист Д2</value>
+    </synonym>
+  </templates>
+  <templates uuid="2993a476-1514-4500-8279-25fab5d72372">
+    <name>ФормаОтчета2015кв1_ЛистЕ1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 1 лист Е1</value>
+    </synonym>
+  </templates>
+  <templates uuid="7a0841df-180d-41e2-92b7-5fd7f07d5b35">
+    <name>ФормаОтчета2015кв1_ЛистЕ2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 1 лист Е2</value>
+    </synonym>
+  </templates>
+  <templates uuid="23e164bd-06e3-4bd5-aad8-25f7b26ddb9a">
+    <name>ФормаОтчета2015кв1_ЛистЕ2_Без_Итога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 1 лист Е2</value>
+    </synonym>
+  </templates>
+  <templates uuid="7cbf73b1-9edd-4b9c-9971-2cf79f7a2c98">
+    <name>ФормаОтчета2015кв1_ЛистЖ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 1 лист Ж</value>
+    </synonym>
+  </templates>
+  <templates uuid="b2013dd9-4877-44e5-ae6c-17c8a8b81e73">
+    <name>ФормаОтчета2015кв1_ЛистЗ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 1 лист З</value>
+    </synonym>
+  </templates>
+  <templates uuid="9bddad18-b5d4-4743-971d-f7014c73a6ad">
+    <name>ФормаОтчета2015кв1_ЛистЗПродолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 1 лист З продолжение</value>
+    </synonym>
+  </templates>
+  <templates uuid="b103019b-cfa8-481b-be37-38943e6c481c">
+    <name>ФормаОтчета2015кв1_ЛистЗПродолжение2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 1 лист З продолжение 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="0b2c7faa-3e85-4ec7-b0ae-96bdb26d69c5">
+    <name>ФормаОтчета2015кв1_ЛистЗПродолжение3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 1 лист З продолжение</value>
+    </synonym>
+  </templates>
+  <templates uuid="fc61ff9b-f3d8-4628-9a91-a253e0bfd798">
+    <name>ФормаОтчета2015кв1_ЛистЗПродолжение4</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 1 лист З продолжение</value>
+    </synonym>
+  </templates>
+  <templates uuid="9a093cf0-63a0-42bd-99d5-770dac1742ac">
+    <name>ФормаОтчета2015кв1_ЛистИ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 1 лист И</value>
+    </synonym>
+  </templates>
+  <templates uuid="b0819a3d-1119-49e2-83f3-96777a9831c2">
+    <name>ФормаОтчета2015кв1_ЛистИПродолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 1 лист И продолжение</value>
+    </synonym>
+  </templates>
+  <templates uuid="187d644b-8487-4bd1-8baf-7cd680e17449">
+    <name>ФормаОтчета2015кв1_Раздел1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв1 раздел 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="10cbbc63-c63a-4e52-952e-3a9e8d18f134">
+    <name>ФормаОтчета2015кв1_Раздел2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 1 Раздел 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="c5a94a0e-a570-4c03-bcd5-1fd98885b501">
+    <name>ФормаОтчета2015кв1_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 1 титульный</value>
+    </synonym>
+  </templates>
+  <templates uuid="a9a993a3-0b71-4350-91d6-c425d5141dd2">
+    <name>ФормаОтчета2016Кв1_ЛистА</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 2 лист А</value>
+    </synonym>
+  </templates>
+  <templates uuid="7f660800-831d-47a2-8c94-814517c6a77d">
+    <name>ФормаОтчета2016Кв1_ЛистБ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 2 лист Б</value>
+    </synonym>
+  </templates>
+  <templates uuid="e12016d8-7f9b-4bb2-b6fa-c0f8db70f711">
+    <name>ФормаОтчета2016Кв1_ЛистВ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2015Кв4 лист В</value>
+    </synonym>
+  </templates>
+  <templates uuid="12c134c1-32f4-468e-b6b3-0a1f46e5f26d">
+    <name>ФормаОтчета2016Кв1_ЛистВ_Без_Итога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 2 лист в без итога</value>
+    </synonym>
+  </templates>
+  <templates uuid="dbee9de1-fd7c-4f4c-b038-48e4a2e69992">
+    <name>ФормаОтчета2016Кв1_ЛистГ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 2 лист Г</value>
+    </synonym>
+  </templates>
+  <templates uuid="e9c332da-cdb9-4f63-b9d5-b4f981c6e3bd">
+    <name>ФормаОтчета2016Кв1_ЛистД1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 2 лист Д1</value>
+    </synonym>
+  </templates>
+  <templates uuid="258284bf-d758-4fa9-a636-ba00edcc95d1">
+    <name>ФормаОтчета2016Кв1_ЛистД1_Без_Итога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 2 лист Д1</value>
+    </synonym>
+  </templates>
+  <templates uuid="e1ed059f-14f8-41c5-97bc-51789ce110f5">
+    <name>ФормаОтчета2016Кв1_ЛистД2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 2 лист Д2</value>
+    </synonym>
+  </templates>
+  <templates uuid="bb2a4cc0-27a4-438c-be46-2ccd108927f0">
+    <name>ФормаОтчета2016Кв1_ЛистЕ1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 2 лист Е1</value>
+    </synonym>
+  </templates>
+  <templates uuid="c64e4c10-1910-4653-aab8-3c0a35179d89">
+    <name>ФормаОтчета2016Кв1_ЛистЕ2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 2 лист Е2</value>
+    </synonym>
+  </templates>
+  <templates uuid="e916ec7e-1d8c-429e-9c2b-60ff58bd9909">
+    <name>ФормаОтчета2016Кв1_ЛистЕ2_Без_Итога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 2 лист Е2</value>
+    </synonym>
+  </templates>
+  <templates uuid="54014e14-64d6-4945-a369-7d736f27152f">
+    <name>ФормаОтчета2016Кв1_ЛистЖ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 2 лист Ж</value>
+    </synonym>
+  </templates>
+  <templates uuid="40aa5fc5-2149-4d4f-9b04-37de7a81f05d">
+    <name>ФормаОтчета2016Кв1_ЛистЗ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 2 лист З</value>
+    </synonym>
+  </templates>
+  <templates uuid="5e9c9291-3555-41cf-99cf-c72926d8b718">
+    <name>ФормаОтчета2016Кв1_ЛистЗПродолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 2 лист З продолжение</value>
+    </synonym>
+  </templates>
+  <templates uuid="ce03bb02-e295-4e92-9379-cf5ec395be53">
+    <name>ФормаОтчета2016Кв1_ЛистЗПродолжение2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 2 лист З продолжение 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="d88a2a23-c232-44f0-8822-fad2f0f87a80">
+    <name>ФормаОтчета2016Кв1_ЛистЗПродолжение3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 2 лист З продолжение</value>
+    </synonym>
+  </templates>
+  <templates uuid="d94aafe9-1ed1-4b18-9d82-1837ab82e446">
+    <name>ФормаОтчета2016Кв1_ЛистЗПродолжение4</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 2 лист З продолжение 4</value>
+    </synonym>
+  </templates>
+  <templates uuid="7b392fd6-1e3e-4a33-8cdf-d6cf48f4ed86">
+    <name>ФормаОтчета2016Кв1_ЛистИ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 2 лист И</value>
+    </synonym>
+  </templates>
+  <templates uuid="95a679b7-2abe-4119-8723-55152eab3e60">
+    <name>ФормаОтчета2016Кв1_ЛистИПродолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 2 лист И продолжение</value>
+    </synonym>
+  </templates>
+  <templates uuid="551c2b96-4cc3-41bf-8a1f-f0752d4c85ec">
+    <name>ФормаОтчета2016Кв1_Раздел1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 2 раздел 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="87e53378-513a-4c35-b622-0670ad12cf19">
+    <name>ФормаОтчета2016Кв1_Раздел2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2015 кв 2 Раздел 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="bf05d95c-4b7d-4cc1-ba88-8c966603fb68">
+    <name>ФормаОтчета2016Кв1_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2016 кв 1 титульный</value>
+    </synonym>
+  </templates>
+  <templates uuid="10773881-c8fe-4d85-90a2-c3a6b3090789">
+    <name>МЧБ_2016Кв1_01_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2016 кв 1 01 титульный</value>
+    </synonym>
+  </templates>
+  <templates uuid="557628b6-e9e4-4c8b-8983-84a5e14ae014">
+    <name>МЧБ_2016Кв1_02_Раздел1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2016 кв 1 02 раздел1</value>
+    </synonym>
+  </templates>
+  <templates uuid="722c42bf-65da-4230-925e-90ea8fe53a70">
+    <name>МЧБ_2016Кв1_03_Раздел2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2016 кв1 03 раздел 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="05c9e0b3-aad2-4c3b-a683-40a6df8cef8a">
+    <name>МЧБ_2016Кв1_04_ЛистА</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв2 04 лист А</value>
+    </synonym>
+  </templates>
+  <templates uuid="c0e5d8f5-2e4f-4efc-8417-b32fbd3c20fc">
+    <name>МЧБ_2016Кв1_05_ЛистБ</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв2 05 лист Б</value>
+    </synonym>
+  </templates>
+  <templates uuid="d16b8677-cfe2-472f-bcd2-fa704ac806ed">
+    <name>МЧБ_2016Кв1_06_ЛистВ</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв2 06 лист В</value>
+    </synonym>
+  </templates>
+  <templates uuid="250786f5-1c59-49f1-907d-2ad93de495d8">
+    <name>МЧБ_2016Кв1_07_ЛистГ</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв2 07 лист Г</value>
+    </synonym>
+  </templates>
+  <templates uuid="8b532991-18d6-438f-b27d-d6310d4b9def">
+    <name>МЧБ_2016Кв1_08_ЛистД1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв2 08 лист Д1</value>
+    </synonym>
+  </templates>
+  <templates uuid="346485da-7013-48ce-8be2-e6c5e77704a4">
+    <name>МЧБ_2016Кв1_09_ЛистД2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв2 09 лист Д2</value>
+    </synonym>
+  </templates>
+  <templates uuid="7b0ee03f-df55-40be-8a3a-7411fe06dc6a">
+    <name>МЧБ_2016Кв1_10_ЛистЕ1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв2 10 лист Е1</value>
+    </synonym>
+  </templates>
+  <templates uuid="733a3ef5-26f5-4a11-9225-e112de022138">
+    <name>МЧБ_2016Кв1_11_ЛистЕ2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв2 11 лист Е2</value>
+    </synonym>
+  </templates>
+  <templates uuid="c71aecc9-59b5-4503-8756-7b9b6bff6c75">
+    <name>МЧБ_2016Кв1_12_ЛистЖ</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв2 12 лист Ж</value>
+    </synonym>
+  </templates>
+  <templates uuid="eeaf2a09-e33d-47d0-8b4c-f4fa30110158">
+    <name>МЧБ_2016Кв1_13_ЛистЗ</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв2 13 лист З</value>
+    </synonym>
+  </templates>
+  <templates uuid="014f1287-6acf-4c47-9d01-42884c844386">
+    <name>МЧБ_2016Кв1_14_ЛистЗПродолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв2 14 лист З продолжение</value>
+    </synonym>
+  </templates>
+  <templates uuid="b19f97ff-b3b2-47c6-828f-9e6f5664a4f9">
+    <name>МЧБ_2016Кв1_15_ЛистЗПродолжение2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв2 15 лист З Продолжение 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="445993fa-5535-436f-8d55-f6b23ac3afc0">
+    <name>МЧБ_2016Кв1_17_ЛистЗПродолжение3</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв2 17 лист З продолжение 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="2ced3373-22b3-46e8-8f91-d2e87d13eb61">
+    <name>МЧБ_2016Кв1_17_ЛистЗПродолжение4</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв2 17 лист З Продолжение 4</value>
+    </synonym>
+  </templates>
+  <templates uuid="930376ec-9074-4136-bcae-7785df53e4f7">
+    <name>МЧБ_2016Кв1_18_ЛистИ</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв2 18 лист И</value>
+    </synonym>
+  </templates>
+  <templates uuid="904d5014-3de8-4fe8-998c-0b6870409145">
+    <name>МЧБ_2016Кв1_19_ЛистИПродолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2015 кв2 19 лист И продолжение</value>
+    </synonym>
+  </templates>
+  <templates uuid="a6ab1abf-174f-4d03-be47-03aac8c12a50">
+    <name>СоставПоказателей2016Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав показателей</value>
+    </synonym>
+    <comment>Состав показателей Расчета</comment>
+  </templates>
+  <templates uuid="1267b203-66ce-4e1c-b6aa-a0d5891788ee">
+    <name>Списки2016Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Списки 2015 кв 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="f8c87ddf-667e-437b-9d2d-ca4779a7504d">
+    <name>СтруктураXML510</name>
+    <synonym>
+      <key>ru</key>
+      <value>Структура XML510</value>
+    </synonym>
+  </templates>
+  <templates uuid="f506a4ea-266e-4a41-9ed4-bd311f0d717c">
+    <name>НастройкиЗагрузкиXML2016кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки загрузки XML 2016 (кв1)</value>
+    </synonym>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="25939994-c5cf-422d-9a31-536b67df4c28">
+    <name>МБ_1151020_5_10000_13_tif</name>
+    <synonym>
+      <key>ru</key>
+      <value>1151020_5.10000_13.tif</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+  <templates uuid="466f7060-a877-4741-a60e-ea8c3f5933ba">
+    <name>ФормаОтчета2017Кв1_ЛистА</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2017 кв 1 лист А</value>
+    </synonym>
+  </templates>
+  <templates uuid="7aecfe78-abf7-4ec8-b718-b6972d2c3361">
+    <name>ФормаОтчета2017Кв1_ЛистБ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2017 кв 1 лист Б</value>
+    </synonym>
+  </templates>
+  <templates uuid="0f505247-efc7-42dd-8537-9fb05905bb76">
+    <name>ФормаОтчета2017Кв1_ЛистВ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2017Кв1 лист В</value>
+    </synonym>
+  </templates>
+  <templates uuid="94c745c6-395a-4793-b6c1-24e6e15b0a75">
+    <name>ФормаОтчета2017Кв1_ЛистВ_Без_Итога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2017 кв 1 лист В без итога</value>
+    </synonym>
+  </templates>
+  <templates uuid="92401fa8-3dea-49a9-be56-f2ad59059ccb">
+    <name>ФормаОтчета2017Кв1_ЛистГ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2017 кв 1 лист Г</value>
+    </synonym>
+  </templates>
+  <templates uuid="21d6eedb-f58e-4178-abac-a7869f75864d">
+    <name>ФормаОтчета2017Кв1_ЛистД1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2017 кв 1 лист Д1</value>
+    </synonym>
+  </templates>
+  <templates uuid="b0aeefe1-e1e6-406b-af44-3c798b5be5ff">
+    <name>ФормаОтчета2017Кв1_ЛистД1_Без_Итога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2017 кв 1 лист Д1</value>
+    </synonym>
+  </templates>
+  <templates uuid="a1b49929-c915-4501-ab7c-9d6526912f70">
+    <name>ФормаОтчета2017Кв1_ЛистД2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2017 кв 1 лист Д2</value>
+    </synonym>
+  </templates>
+  <templates uuid="f7877cbf-a8b8-4c67-8b8a-05659decf5e2">
+    <name>ФормаОтчета2017Кв1_ЛистЕ1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2017 кв 1 лист Е1</value>
+    </synonym>
+  </templates>
+  <templates uuid="2d5020fa-17ba-466e-86e1-029c6742ec8c">
+    <name>ФормаОтчета2017Кв1_ЛистЕ2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2017 кв 1 лист Е2</value>
+    </synonym>
+  </templates>
+  <templates uuid="71e8f56a-0cf9-4477-832e-cfb873f3e5f4">
+    <name>ФормаОтчета2017Кв1_ЛистЕ2_Без_Итога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2017 кв 1 лист Е2</value>
+    </synonym>
+  </templates>
+  <templates uuid="51e3421c-345a-469d-b6a4-fc4b85b4247b">
+    <name>ФормаОтчета2017Кв1_ЛистЖ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2017 кв 1 лист Ж</value>
+    </synonym>
+  </templates>
+  <templates uuid="17f51c55-24f9-400a-9dc4-8229d312b7a8">
+    <name>ФормаОтчета2017Кв1_ЛистЗ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2017 кв 1 лист З</value>
+    </synonym>
+  </templates>
+  <templates uuid="25f47e46-e015-4de3-9c74-6b68b30d1642">
+    <name>ФормаОтчета2017Кв1_ЛистЗПродолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2017 кв 1 лист З продолжение</value>
+    </synonym>
+  </templates>
+  <templates uuid="e283aaa5-ab55-43b7-ac42-f5568ef808ea">
+    <name>ФормаОтчета2017Кв1_ЛистЗПродолжение2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2017 кв 1 лист З продолжение 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="d961735b-749d-47d7-a9c6-0260d5609114">
+    <name>ФормаОтчета2017Кв1_ЛистЗПродолжение3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2017 кв 1 лист З продолжение 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="e0e9c8fd-d12e-4e93-935f-1154fe115b08">
+    <name>ФормаОтчета2017Кв1_ЛистЗПродолжение4</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2017 кв 1 лист З продолжение 4</value>
+    </synonym>
+  </templates>
+  <templates uuid="7ef8c14f-ac58-4875-81db-2671948f369e">
+    <name>ФормаОтчета2017Кв1_ЛистИ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2017 кв 1 лист И</value>
+    </synonym>
+  </templates>
+  <templates uuid="b73bb906-6a9d-4835-ac67-118723f59e7d">
+    <name>ФормаОтчета2017Кв1_ЛистИПродолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2017 кв 1 лист И продолжение</value>
+    </synonym>
+  </templates>
+  <templates uuid="5d4b8ad9-e07c-4db4-bca5-8773ff990c90">
+    <name>ФормаОтчета2017Кв1_Раздел1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2017 кв 1 раздел 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="a4ef5e40-94e5-4e1f-815e-24eea5b1e072">
+    <name>ФормаОтчета2017Кв1_Раздел2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2017 кв 1 Раздел 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="22531caf-cac1-4d6c-983d-d95667e241de">
+    <name>ФормаОтчета2017Кв1_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2017 титульный</value>
+    </synonym>
+  </templates>
+  <templates uuid="5de94c81-ee01-4fc3-bdec-f4a4ee2191b8">
+    <name>МЧБ_2017Кв1_01_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2017 01 титульный</value>
+    </synonym>
+  </templates>
+  <templates uuid="2ad7b1c6-a52e-4258-a014-1806e4122f0b">
+    <name>МЧБ_2017Кв1_02_Раздел1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2017 02 раздел1</value>
+    </synonym>
+  </templates>
+  <templates uuid="cd1f9f46-af97-4d03-9cb0-e6cea87ddd24">
+    <name>МЧБ_2017Кв1_03_Раздел2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2017 03 раздел 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="bfbc4a1a-85f2-4b3f-b3a0-67bb55c2a502">
+    <name>МЧБ_2017Кв1_04_ЛистА</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2017 04 лист А</value>
+    </synonym>
+  </templates>
+  <templates uuid="ebf14ad7-111b-4f37-a3b7-a1725f4d8cb5">
+    <name>МЧБ_2017Кв1_05_ЛистБ</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2017 05 лист Б</value>
+    </synonym>
+  </templates>
+  <templates uuid="aa3d828a-f191-43d2-b2f4-ea6d97e19db8">
+    <name>МЧБ_2017Кв1_06_ЛистВ</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2017 06 лист В</value>
+    </synonym>
+  </templates>
+  <templates uuid="1634f60e-92da-45e8-9347-870504ba7210">
+    <name>МЧБ_2017Кв1_07_ЛистГ</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2017 07 лист Г</value>
+    </synonym>
+  </templates>
+  <templates uuid="ccbac19a-d5fa-4e7d-8aeb-740986058506">
+    <name>МЧБ_2017Кв1_08_ЛистД1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2017 08 лист Д1</value>
+    </synonym>
+  </templates>
+  <templates uuid="b5760190-be04-4ea3-954c-35641557d745">
+    <name>МЧБ_2017Кв1_09_ЛистД2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2017 09 лист Д2</value>
+    </synonym>
+  </templates>
+  <templates uuid="2d765781-33fd-4a12-943d-c21a1ef628fb">
+    <name>МЧБ_2017Кв1_10_ЛистЕ1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2017 10 лист Е1</value>
+    </synonym>
+  </templates>
+  <templates uuid="27b5ed63-97c4-4bf2-b53c-6981712bf888">
+    <name>МЧБ_2017Кв1_11_ЛистЕ2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2017 11 лист Е2</value>
+    </synonym>
+  </templates>
+  <templates uuid="3ca3fcef-a6d5-4b24-b6bb-e88a111c880e">
+    <name>МЧБ_2017Кв1_12_ЛистЖ</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2017 12 лист Ж</value>
+    </synonym>
+  </templates>
+  <templates uuid="8c48b06a-f99f-47b5-84bc-048f02cf2a69">
+    <name>МЧБ_2017Кв1_13_ЛистЗ</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2017 13 лист З</value>
+    </synonym>
+  </templates>
+  <templates uuid="4a26c3e2-8427-4cda-a4d2-a6a535925f20">
+    <name>МЧБ_2017Кв1_14_ЛистЗПродолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2017 14 лист З продолжение</value>
+    </synonym>
+  </templates>
+  <templates uuid="1f09ed5d-78b9-4461-b94d-6f1105e76802">
+    <name>МЧБ_2017Кв1_15_ЛистЗПродолжение2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2017 15 лист З Продолжение 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="9d5e274f-88c4-4b8a-bb9e-125142ec98f9">
+    <name>МЧБ_2017Кв1_17_ЛистЗПродолжение3</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2017 17 лист З продолжение 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="c21741c6-15f4-4b4f-9d4e-dd215d464fb6">
+    <name>МЧБ_2017Кв1_17_ЛистЗПродолжение4</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2017 17 лист З Продолжение 4</value>
+    </synonym>
+  </templates>
+  <templates uuid="75ff463c-1c0a-4bd1-a4c7-ef399735ba70">
+    <name>МЧБ_2017Кв1_18_ЛистИ</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2017 18 лист И</value>
+    </synonym>
+  </templates>
+  <templates uuid="5ec3ea5b-d5e8-4d8c-8f62-9cd8f72a5fb0">
+    <name>МЧБ_2017Кв1_19_ЛистИПродолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2017 19 лист И продолжение</value>
+    </synonym>
+  </templates>
+  <templates uuid="14f520a2-c60d-4d87-9100-3bec867ad9d5">
+    <name>СоставПоказателей2017Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав показателей 2017</value>
+    </synonym>
+  </templates>
+  <templates uuid="53941efe-871f-4b08-97e2-b7f3f07b96bb">
+    <name>Списки2017Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Списки 2016</value>
+    </synonym>
+  </templates>
+  <templates uuid="5ab1923a-737d-4aee-943e-d28292d1530e">
+    <name>СтруктураXML511</name>
+    <synonym>
+      <key>ru</key>
+      <value>Структура XML511</value>
+    </synonym>
+  </templates>
+  <templates uuid="0688324d-16f9-433e-bdc8-8ec4fc50b69f">
+    <name>НастройкиЗагрузкиXML2017кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки загрузки XML 2017 (кв.1)</value>
+    </synonym>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="1c106f42-1016-4997-842f-5bf521ff5480">
+    <name>МБ_1151020_5_11000_15_tif</name>
+    <synonym>
+      <key>ru</key>
+      <value>1151020_5.11000_15.tif</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+  <templates uuid="6234845b-2547-45e1-801d-e0ef9829c2f2">
+    <name>ФормаОтчета2018Кв1_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2018 титульный</value>
+    </synonym>
+  </templates>
+  <templates uuid="ffa16e75-a8ca-4c27-a661-39e8b749ee62">
+    <name>ФормаОтчета2018Кв1_Раздел1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2018 кв 1 раздел 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="855a9db5-e329-4ac8-9c93-f433bd7edcb5">
+    <name>ФормаОтчета2018Кв1_Раздел2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2018 кв 1 Раздел 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="2b234ffc-f0b3-4223-886b-599e2dbb159b">
+    <name>ФормаОтчета2018Кв1_ЛистА</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2018 кв 1 лист А</value>
+    </synonym>
+  </templates>
+  <templates uuid="3f22a370-de4f-467a-88ae-adfd339650f7">
+    <name>ФормаОтчета2018Кв1_ЛистБ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2018 кв 1 лист Б</value>
+    </synonym>
+  </templates>
+  <templates uuid="de1d8a9e-e7d0-42bd-944c-f35cbf3124cf">
+    <name>ФормаОтчета2018Кв1_ЛистВ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2018 кв 1 лист В</value>
+    </synonym>
+  </templates>
+  <templates uuid="ff4993b1-588f-4555-a516-650a61458a59">
+    <name>ФормаОтчета2018Кв1_ЛистВ_Без_Итога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2018 кв 1 лист В без итога</value>
+    </synonym>
+  </templates>
+  <templates uuid="85a8325a-7e03-4f0c-a743-e26dcc9b1161">
+    <name>ФормаОтчета2018Кв1_ЛистГ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2018 кв 1 лист Г</value>
+    </synonym>
+  </templates>
+  <templates uuid="4c0f57fe-0801-494f-9a84-7be5160c03a2">
+    <name>ФормаОтчета2018Кв1_ЛистД1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2018 кв 1 лист Д1</value>
+    </synonym>
+  </templates>
+  <templates uuid="22b669e3-6da0-4f79-b784-311bb6e39fd7">
+    <name>ФормаОтчета2018Кв1_ЛистД1_Без_Итога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2018 кв 1 лист Д1</value>
+    </synonym>
+  </templates>
+  <templates uuid="47d796a6-27e3-41a5-a8a8-932f41128bb0">
+    <name>ФормаОтчета2018Кв1_ЛистД2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2018 кв 1 лист Д2</value>
+    </synonym>
+  </templates>
+  <templates uuid="ecc2bf0a-cdb1-4394-ba05-ba120972b6eb">
+    <name>ФормаОтчета2018Кв1_ЛистЕ1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2018 кв 1 лист Е1</value>
+    </synonym>
+  </templates>
+  <templates uuid="ddf45c71-f8de-4102-b54e-e6d7d6b6edaf">
+    <name>ФормаОтчета2018Кв1_ЛистЕ2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2018 кв 1 лист Е2</value>
+    </synonym>
+  </templates>
+  <templates uuid="e3f5bb47-6245-4f05-bc50-2d23252f1b32">
+    <name>ФормаОтчета2018Кв1_ЛистЕ2_Без_Итога</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2018 кв 1 лист Е2</value>
+    </synonym>
+  </templates>
+  <templates uuid="e1bb6608-8f3e-4fb4-97a3-38d87990a2a2">
+    <name>ФормаОтчета2018Кв1_ЛистЖ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2018 кв 1 лист Ж</value>
+    </synonym>
+  </templates>
+  <templates uuid="be8ff564-dd24-43c1-b35c-c778a870f731">
+    <name>ФормаОтчета2018Кв1_ЛистЗ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2018 кв 1 лист З</value>
+    </synonym>
+  </templates>
+  <templates uuid="5f33fbac-5780-483f-bedf-c78fcf56b744">
+    <name>ФормаОтчета2018Кв1_ЛистЗПродолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2018 кв 1 лист З продолжение</value>
+    </synonym>
+  </templates>
+  <templates uuid="56b22d6e-1542-4f84-94ca-4213f974624b">
+    <name>ФормаОтчета2018Кв1_ЛистЗПродолжение2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2018 кв 1 лист З продолжение 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="4ea5a69f-b972-4ff9-bd3f-ac2a4fcb3cd7">
+    <name>ФормаОтчета2018Кв1_ЛистЗПродолжение3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2018 кв 1 лист З продолжение 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="d446c5ca-d01f-474c-9d73-8d899bba6d99">
+    <name>ФормаОтчета2018Кв1_ЛистЗПродолжение4</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2018 кв 1 лист З продолжение 4</value>
+    </synonym>
+  </templates>
+  <templates uuid="c4503095-b06c-4b13-893e-23e287571338">
+    <name>ФормаОтчета2018Кв1_ЛистИ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2018 кв 1 лист И</value>
+    </synonym>
+  </templates>
+  <templates uuid="d861ce03-39d5-4130-a2da-5e869967e499">
+    <name>ФормаОтчета2018Кв1_ЛистИПродолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2018 кв 1 лист И продолжение</value>
+    </synonym>
+  </templates>
+  <templates uuid="5b5d8eb1-c2af-4c6d-adc1-4aa1b458e672">
+    <name>ФормаОтчета2018Кв1_РасчетДоходаОтПродажиНедвижимости</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2018 кв 1 Расчет дохода от продажи объектов недвижимого имущества</value>
+    </synonym>
+  </templates>
+  <templates uuid="4ec4ba3d-c55e-4995-a9e2-2455bd7cc9f1">
+    <name>МЧБ_2018Кв1_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2018 титульный</value>
+    </synonym>
+  </templates>
+  <templates uuid="f45a75c1-8a01-4609-b844-e0706a14257e">
+    <name>МЧБ_2018Кв1_Раздел1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2018 раздел1</value>
+    </synonym>
+  </templates>
+  <templates uuid="9198d6c6-4dfd-4c5c-aff5-43d63934d3f6">
+    <name>МЧБ_2018Кв1_Раздел2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2018 раздел 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="398dd244-d541-4786-8fd6-6ccad07a23bb">
+    <name>МЧБ_2018Кв1_ЛистА</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2018 лист А</value>
+    </synonym>
+  </templates>
+  <templates uuid="5533059b-cda7-4809-8a6b-381d15e8033b">
+    <name>МЧБ_2018Кв1_ЛистБ</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2018 лист Б</value>
+    </synonym>
+  </templates>
+  <templates uuid="ef49daa4-1bc1-4488-a34c-eb8579425f4f">
+    <name>МЧБ_2018Кв1_ЛистВ</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2018 лист В</value>
+    </synonym>
+  </templates>
+  <templates uuid="4e5cfd99-e06b-4754-8656-111c4506cc23">
+    <name>МЧБ_2018Кв1_ЛистГ</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2018 лист Г</value>
+    </synonym>
+  </templates>
+  <templates uuid="bb0d0386-b6da-4776-8aaf-3bd69bbcdaac">
+    <name>МЧБ_2018Кв1_ЛистД1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2018 лист Д1</value>
+    </synonym>
+  </templates>
+  <templates uuid="3fbaa0b6-3e1c-4583-81eb-4c656900d9ca">
+    <name>МЧБ_2018Кв1_ЛистД2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2018 лист Д2</value>
+    </synonym>
+  </templates>
+  <templates uuid="6837dcc7-dedb-41ea-8f30-63c4f06e0012">
+    <name>МЧБ_2018Кв1_ЛистЕ1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2018 лист Е1</value>
+    </synonym>
+  </templates>
+  <templates uuid="6bf2fb54-2d37-415a-8094-6d5de90e5da9">
+    <name>МЧБ_2018Кв1_ЛистЕ2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2018 лист Е2</value>
+    </synonym>
+  </templates>
+  <templates uuid="37da0d07-66d5-4e04-9b7b-47405696d72a">
+    <name>МЧБ_2018Кв1_ЛистЖ</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2018 лист Ж</value>
+    </synonym>
+  </templates>
+  <templates uuid="27cb8d3c-1918-4875-b8d1-8c0e476301e3">
+    <name>МЧБ_2018Кв1_ЛистЗ</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2018 лист З</value>
+    </synonym>
+  </templates>
+  <templates uuid="69332ecb-7443-4c52-88e4-be13f0b11613">
+    <name>МЧБ_2018Кв1_ЛистЗПродолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2018 лист З продолжение</value>
+    </synonym>
+  </templates>
+  <templates uuid="bf7117e6-3403-4275-ae3e-0f74ddc54c27">
+    <name>МЧБ_2018Кв1_ЛистЗПродолжение2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2018 лист З Продолжение 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="44f56200-2e29-4b73-968b-e296c29a2f9a">
+    <name>МЧБ_2018Кв1_ЛистЗПродолжение3</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2018 лист З продолжение 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="65db7d3a-a535-47ce-b213-3d6fdaec2544">
+    <name>МЧБ_2018Кв1_ЛистЗПродолжение4</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2018 лист З Продолжение 4</value>
+    </synonym>
+  </templates>
+  <templates uuid="1ddc04f6-ed45-4f61-9d73-02cfbf54a204">
+    <name>МЧБ_2018Кв1_ЛистИ</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2018 лист И</value>
+    </synonym>
+  </templates>
+  <templates uuid="28b7048e-18ec-433b-8240-78a9feb19ea6">
+    <name>МЧБ_2018Кв1_ЛистИПродолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2018 лист И продолжение</value>
+    </synonym>
+  </templates>
+  <templates uuid="956e779b-1506-446f-8d8e-605fe6e4addc">
+    <name>МЧБ_2018Кв1_РасчетДоходаОтПродажиНедвижимости</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2018 Расчет дохода от продажи объектов недвижимого имущества</value>
+    </synonym>
+  </templates>
+  <templates uuid="8e2c40b7-9e12-4950-aca8-ccddc7758fbc">
+    <name>СоставПоказателей2018Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав показателей 2018</value>
+    </synonym>
+  </templates>
+  <templates uuid="83e3f328-5139-445b-9dad-4175267bb50b">
+    <name>Списки2018Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Списки 2018</value>
+    </synonym>
+  </templates>
+  <templates uuid="58af624d-ffb2-44fb-ab26-7d4c7412d5bc">
+    <name>СтруктураXML512</name>
+    <synonym>
+      <key>ru</key>
+      <value>Структура XML512</value>
+    </synonym>
+  </templates>
+  <templates uuid="0e13024b-4ce1-4cd7-9207-805067b34c8f">
+    <name>НастройкиЗагрузкиXML2018кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки загрузки XML 2018 (кв.1)</value>
+    </synonym>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="2e342558-d948-401f-8e93-d966cff10821">
+    <name>МБ_1151020_5_12000_16_tif</name>
+    <synonym>
+      <key>ru</key>
+      <value>1151020_5.12000_16.tif</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+  <templates uuid="05cb9685-c215-49fa-8287-09558fd8d50c">
+    <name>ФормаОтчета2019кв1_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2019 Титульный</value>
+    </synonym>
+  </templates>
+  <templates uuid="72e6a893-ba76-429c-9a4a-a6c4bcef9ad1">
+    <name>ФормаОтчета2019кв1_Раздел1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2019 Раздел 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="4361183c-a35c-4a68-a019-60f1e5476996">
+    <name>ФормаОтчета2019кв1_Раздел2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2019 Раздел 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="89d2ce08-958d-4723-9174-da82940371c6">
+    <name>ФормаОтчета2019кв1_Приложение1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2019 Приложение 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="a80c4e21-5d5d-4ade-86ce-9dc2ea25dbf2">
+    <name>ФормаОтчета2019кв1_Приложение1Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2019 Расчет к приложению 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="39fe4b5c-ce4b-484e-bb03-a8da7e75a6be">
+    <name>ФормаОтчета2019кв1_Приложение2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2019 Приложение 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="e6509d13-002a-46ea-bb49-a82538412190">
+    <name>ФормаОтчета2019кв1_Приложение3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2019 Приложение 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="5cc7e93b-0623-4a08-a453-9280af31be92">
+    <name>ФормаОтчета2019кв1_Приложение4</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2019 Приложение 4</value>
+    </synonym>
+  </templates>
+  <templates uuid="b8266567-324a-4925-b0ab-c3a89f45527b">
+    <name>ФормаОтчета2019кв1_Приложение5</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2019 Приложение 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="3bea1677-315c-4fc5-9fe0-0fc093b91e1b">
+    <name>ФормаОтчета2019кв1_Приложение5Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2019 Расчет к приложению 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="79faf40d-8383-4df8-ab30-be83eb6ae774">
+    <name>ФормаОтчета2019кв1_Приложение6</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2019 Приложение 6</value>
+    </synonym>
+  </templates>
+  <templates uuid="b3074ee8-ac73-4816-af5a-b88f04dce870">
+    <name>ФормаОтчета2019кв1_Приложение7</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2019 Приложение 7</value>
+    </synonym>
+  </templates>
+  <templates uuid="904c61a1-7110-4049-a0a8-5462f221ebff">
+    <name>ФормаОтчета2019кв1_Приложение8</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2019 Приложение 8</value>
+    </synonym>
+  </templates>
+  <templates uuid="50fc7c76-48f3-4e1d-aa35-71ff8994211c">
+    <name>МЧБ_2019кв1_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2019 Титульный</value>
+    </synonym>
+  </templates>
+  <templates uuid="90895c5a-13be-43eb-b02a-ef737f916e64">
+    <name>МЧБ_2019кв1_Раздел1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2019 Раздел1</value>
+    </synonym>
+  </templates>
+  <templates uuid="29f1f357-2e4b-49e8-9117-99adc1bb3974">
+    <name>МЧБ_2019кв1_Раздел2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2019 Раздел 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="04ad33bf-7cc5-4393-a2a1-45e9d35dc79d">
+    <name>МЧБ_2019кв1_Приложение1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2019 Приложение 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="81eb25a8-e1ff-4bec-a8b0-4a180b88b851">
+    <name>МЧБ_2019кв1_Приложение1Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2019 Расчет к приложению 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="790b8383-bbe6-4165-b8fd-a0e444d4d324">
+    <name>МЧБ_2019кв1_Приложение2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2019 Приложение 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="4c9e7ac6-e274-4670-8710-e1d60be8de5e">
+    <name>МЧБ_2019кв1_Приложение3</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2019 Приложение 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="1baf2de6-4f84-4e83-b620-97a7f8650a80">
+    <name>МЧБ_2019кв1_Приложение4</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2019 Приложение 4</value>
+    </synonym>
+  </templates>
+  <templates uuid="e81435d7-2dea-42cf-96a5-8c4bc27f56e9">
+    <name>МЧБ_2019кв1_Приложение5</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2019 Приложение 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="0bb78735-cb4d-4a18-bca8-c89c687795fd">
+    <name>МЧБ_2019кв1_Приложение5Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2019 Расчет к приложению 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="7e625a67-71e6-4020-8380-307d3228c60c">
+    <name>МЧБ_2019кв1_Приложение6</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2019 Приложение 6</value>
+    </synonym>
+  </templates>
+  <templates uuid="8c0e57bd-cebc-44f5-aaf7-f87a56f3d51b">
+    <name>МЧБ_2019кв1_Приложение7</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2019 Приложение 7</value>
+    </synonym>
+  </templates>
+  <templates uuid="ebabfc89-bee5-430c-96d8-9a6526f656db">
+    <name>МЧБ_2019кв1_Приложение8</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2019 Приложение 8</value>
+    </synonym>
+  </templates>
+  <templates uuid="cf917683-b0d7-4831-86f2-a56013705e29">
+    <name>СоставПоказателей2019кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав показателей 2019</value>
+    </synonym>
+  </templates>
+  <templates uuid="9ec91841-fa47-48f2-a718-6170714989d1">
+    <name>Списки2019кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Списки 2019</value>
+    </synonym>
+  </templates>
+  <templates uuid="ee53d1d3-84cf-48ce-adce-d841985a27ac">
+    <name>СтруктураXML513</name>
+    <synonym>
+      <key>ru</key>
+      <value>Структура XML 5.13</value>
+    </synonym>
+  </templates>
+  <templates uuid="b325ca31-e1e7-468c-bbaa-d222563bdf01">
+    <name>НастройкиЗагрузкиXML2019кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки загрузки XML 2019</value>
+    </synonym>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="7bd6cd1c-7bae-45df-88e8-626a24a652e3">
+    <name>НастройкиСравнения2019кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки сравнения отчетов 2019 (кв.1)</value>
+    </synonym>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="c15b6ac7-b237-40d3-8ea4-40eae2966041">
+    <name>МБ_1151020_5_13000_17_tif</name>
+    <synonym>
+      <key>ru</key>
+      <value>1151020_5.13000_17.tif</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+  <templates uuid="4767acc1-da9d-4822-bba6-9d2871ad07c8">
+    <name>ФормаОтчета2020кв1_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2020 Титульный</value>
+    </synonym>
+  </templates>
+  <templates uuid="859f3e00-366f-430d-a0eb-edad8d8f0766">
+    <name>ФормаОтчета2020кв1_Раздел1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2020 Раздел 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="d2f6409c-ee6b-4a0e-979c-ac54f3b7d656">
+    <name>ФормаОтчета2020кв1_Раздел2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2020 Раздел 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="046f281d-1725-4b9d-ad32-92316f9a1432">
+    <name>ФормаОтчета2020кв1_Приложение1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2020 Приложение 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="13909854-990b-406a-b8f5-84541bfbec25">
+    <name>ФормаОтчета2020кв1_Приложение1Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2020 Расчет к приложению 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="f8b8641d-4870-4c6f-8e44-3fd549a96cae">
+    <name>ФормаОтчета2020кв1_Приложение2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2020 Приложение 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="df12b6ec-c4b1-4032-98fa-a7e220506b73">
+    <name>ФормаОтчета2020кв1_Приложение3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2020 Приложение 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="ef496970-a04f-4cd8-a8dc-e2f79af072c6">
+    <name>ФормаОтчета2020кв1_Приложение4</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2020 Приложение 4</value>
+    </synonym>
+  </templates>
+  <templates uuid="530a59d8-e621-40f9-aa8d-e782a27ffbd2">
+    <name>ФормаОтчета2020кв1_Приложение5</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2020 Приложение 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="0d8e64ec-92f7-4541-b5ba-79b2499d8eaa">
+    <name>ФормаОтчета2020кв1_Приложение5Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2020 Расчет к приложению 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="1f606cfc-f073-480f-b01e-7b349676cbf1">
+    <name>ФормаОтчета2020кв1_Приложение6</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2020 Приложение 6</value>
+    </synonym>
+  </templates>
+  <templates uuid="170b2ce6-f877-4163-852c-eece3e8481d1">
+    <name>ФормаОтчета2020кв1_Приложение7</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2020 Приложение 7</value>
+    </synonym>
+  </templates>
+  <templates uuid="8e09dba9-322d-4fdb-b9b1-89792238af5a">
+    <name>ФормаОтчета2020кв1_Приложение8</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2020 Приложение 8</value>
+    </synonym>
+  </templates>
+  <templates uuid="3da04283-4b88-45ef-9d7c-a32070b5b416">
+    <name>МЧБ_2020кв1_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2020 Титульный</value>
+    </synonym>
+  </templates>
+  <templates uuid="0e5de027-e85b-475e-bb0a-f31ec2a7bbc5">
+    <name>МЧБ_2020кв1_Раздел1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2020 Раздел 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="4eb00932-8ac1-4c12-91ab-2c9de14fbac4">
+    <name>МЧБ_2020кв1_Раздел2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2020 Раздел 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="bd5551a7-9150-4da2-af42-07d526c6ee5a">
+    <name>МЧБ_2020кв1_Приложение1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2020 Приложение 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="4f92fada-97c7-4ace-8d1a-94acf49aab0b">
+    <name>МЧБ_2020кв1_Приложение1Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2020 Расчет к приложению 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="13ecc96d-cb7b-4d86-aad6-a6b2bcca4354">
+    <name>МЧБ_2020кв1_Приложение2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2020 Приложение 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="c4f36e35-9276-4d71-98ff-ced80ec95a0f">
+    <name>МЧБ_2020кв1_Приложение3</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2020 Приложение 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="3de83acd-1319-44ad-9cc1-a17fc8a04e93">
+    <name>МЧБ_2020кв1_Приложение4</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2020 Приложение 4</value>
+    </synonym>
+  </templates>
+  <templates uuid="1fd4dbd9-6847-44b1-8fb4-531ea20c7c70">
+    <name>МЧБ_2020кв1_Приложение5</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2020 Приложение 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="76cf9b03-1ddc-42a0-91b8-061fbb1b1b65">
+    <name>МЧБ_2020кв1_Приложение5Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2020 Расчет к приложению 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="c6d99436-7328-4e6c-a5a1-6d26f68944ae">
+    <name>МЧБ_2020кв1_Приложение6</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2020 Приложение 6</value>
+    </synonym>
+  </templates>
+  <templates uuid="e11cc0a8-a91f-4693-98c5-6e41b9b01154">
+    <name>МЧБ_2020кв1_Приложение7</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2020 Приложение 7</value>
+    </synonym>
+  </templates>
+  <templates uuid="7c32e6bd-9b1c-40b1-9d78-2a09df82ece3">
+    <name>МЧБ_2020кв1_Приложение8</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2020 Приложение 8</value>
+    </synonym>
+  </templates>
+  <templates uuid="8e524d37-8746-499b-b04c-5dfaffc69d00">
+    <name>СоставПоказателей2020кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав показателей 2020</value>
+    </synonym>
+  </templates>
+  <templates uuid="737089ba-1b0f-45a5-88b4-81e8145d9de4">
+    <name>Списки2020кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Списки 2020</value>
+    </synonym>
+  </templates>
+  <templates uuid="cf085b7c-3c74-4e03-b8f1-6e0800c8588a">
+    <name>СтруктураXML514</name>
+    <synonym>
+      <key>ru</key>
+      <value>Структура XML 5.14</value>
+    </synonym>
+  </templates>
+  <templates uuid="012e78ee-6442-4e36-a138-7977ef8fba1c">
+    <name>НастройкиЗагрузкиXML2020кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки загрузки XML 2020</value>
+    </synonym>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="bb34ee67-7c00-4fd2-84d4-6f9ef4614d78">
+    <name>НастройкиСравнения2020кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки сравнения отчетов 2020 (кв.1)</value>
+    </synonym>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="c3a42b5a-605d-4d3e-a2a8-a27c5f246caa">
+    <name>МБ_1151020_5_14000_18_tif</name>
+    <synonym>
+      <key>ru</key>
+      <value>1151020_5.14000_18.tif</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+  <templates uuid="e9a17f88-867a-45f2-b67c-a49fc4b87d76">
+    <name>ФормаОтчета2021кв1_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2021 Титульный</value>
+    </synonym>
+  </templates>
+  <templates uuid="32d3e4d3-02f5-4a50-9b43-82aeea6e776f">
+    <name>ФормаОтчета2021кв1_Раздел1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2021 Раздел 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="5a0f438d-cbaa-4d49-b94b-2cdb2550c4ba">
+    <name>ФормаОтчета2021кв1_Раздел1Приложение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2021 Приложение к Разделу 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="8a3f2b60-b04f-4964-9e26-97a974f0af5a">
+    <name>ФормаОтчета2021кв1_Раздел2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2021 Раздел 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="f39ff419-f9a3-472a-9036-cedb0b1679af">
+    <name>ФормаОтчета2021кв1_Приложение1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2021 Приложение 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="ab06153a-fa2d-47a4-981b-4908cbe022d5">
+    <name>ФормаОтчета2021кв1_Приложение1Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2021 Расчет к приложению 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="01ddcb81-fec3-4e3f-ad45-398517198a64">
+    <name>ФормаОтчета2021кв1_Приложение2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2021 Приложение 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="e1c16f9e-3ec9-4973-a776-fd49a0c80b8a">
+    <name>ФормаОтчета2021кв1_Приложение3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2021 Приложение 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="de35fed3-104b-4601-b23c-471d1e170a52">
+    <name>ФормаОтчета2021кв1_Приложение3Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2021 Расчет к приложению 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="336386ef-f105-48a5-8b30-66ce8f6ce6d0">
+    <name>ФормаОтчета2021кв1_Приложение4</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2021 Приложение 4</value>
+    </synonym>
+  </templates>
+  <templates uuid="41765158-a0db-4468-b1fd-125d88f402c8">
+    <name>ФормаОтчета2021кв1_Приложение5</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2021 Приложение 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="3788bb97-ffaf-4b2b-827e-51d2c90f397d">
+    <name>ФормаОтчета2021кв1_Приложение5Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2021 Расчет к приложению 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="a4ef0505-c3b5-4609-905b-e0137ba0e415">
+    <name>ФормаОтчета2021кв1_Приложение6</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2021 Приложение 6</value>
+    </synonym>
+  </templates>
+  <templates uuid="eb189dc2-61b3-4b3d-8ce4-9c7bb300df3d">
+    <name>ФормаОтчета2021кв1_Приложение7</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2021 Приложение 7</value>
+    </synonym>
+  </templates>
+  <templates uuid="fdef10d9-18ac-400e-a58c-d21f75096cd2">
+    <name>ФормаОтчета2021кв1_Приложение8</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2021 Приложение 8</value>
+    </synonym>
+  </templates>
+  <templates uuid="275c525e-d4b1-4c83-be55-cfa1504f37c5">
+    <name>МЧБ_2021кв1_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2021 Титульный</value>
+    </synonym>
+  </templates>
+  <templates uuid="623df7df-8ce5-48a2-ad48-c66fbba26e90">
+    <name>МЧБ_2021кв1_Раздел1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2021 Раздел 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="8c60c77f-1bed-4f0d-ba0d-4b279ffd6e26">
+    <name>МЧБ_2021кв1_Раздел1Приложение</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2021 Приложение к Разделу 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="76da586d-d2ad-4175-96fe-ab62d6d8ac82">
+    <name>МЧБ_2021кв1_Раздел2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2021 Раздел 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="ced25095-8d2a-41dc-bd01-b1f36bc5fe3b">
+    <name>МЧБ_2021кв1_Приложение1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2021 Приложение 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="ec90a1fe-e2c8-4946-aece-2b1f3c3335bb">
+    <name>МЧБ_2021кв1_Приложение1Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2021 Расчет к приложению 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="f07eaf00-f902-400e-af2d-ed071422dc6c">
+    <name>МЧБ_2021кв1_Приложение2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2021 Приложение 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="5131d98c-c482-4569-a849-6b124f3b6f23">
+    <name>МЧБ_2021кв1_Приложение3</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2021 Приложение 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="a5c71c85-f6b2-477a-aaf1-192e04f4f9e6">
+    <name>МЧБ_2021кв1_Приложение3Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2021 Расчет к приложению 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="ab4d73b5-61a3-4fa5-b1c8-b2f18ea9e91f">
+    <name>МЧБ_2021кв1_Приложение4</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2021 Приложение 4</value>
+    </synonym>
+  </templates>
+  <templates uuid="767f9705-0f90-40f2-a2b0-eab456fa945a">
+    <name>МЧБ_2021кв1_Приложение5</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2021 Приложение 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="38d552fd-4003-42cd-a244-0ace27637e52">
+    <name>МЧБ_2021кв1_Приложение5Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2021 Расчет к приложению 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="706836dd-0778-454f-8991-524d57c7d370">
+    <name>МЧБ_2021кв1_Приложение6</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2021 Приложение 6</value>
+    </synonym>
+  </templates>
+  <templates uuid="b55c6f9d-a8b9-477c-aed0-573791df8aef">
+    <name>МЧБ_2021кв1_Приложение7</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2021 Приложение 7</value>
+    </synonym>
+  </templates>
+  <templates uuid="cdcc3cea-d074-47f9-9976-673f7b8996cd">
+    <name>МЧБ_2021кв1_Приложение8</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2021 Приложение 8</value>
+    </synonym>
+  </templates>
+  <templates uuid="e30e6b6f-47fe-4751-974b-a9d0f866b221">
+    <name>СоставПоказателей2021кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав показателей 2021</value>
+    </synonym>
+  </templates>
+  <templates uuid="7d1d0b3c-9bd0-4721-ae74-41ab56f4bc87">
+    <name>Списки2021кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Списки 2021</value>
+    </synonym>
+  </templates>
+  <templates uuid="890ba7fc-6488-4c19-9d8d-3936648ff465">
+    <name>СтруктураXML515</name>
+    <synonym>
+      <key>ru</key>
+      <value>Структура XML 5.15</value>
+    </synonym>
+  </templates>
+  <templates uuid="b1e9a17b-1792-498a-af39-c7d7b7b29e27">
+    <name>НастройкиЗагрузкиXML2021кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки загрузки XML 2021</value>
+    </synonym>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="a77d584d-21a1-4b90-9d37-e784cf6266d4">
+    <name>НастройкиСравнения2021кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки сравнения отчетов 2021 (кв.1)</value>
+    </synonym>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="ee450566-da59-4ff0-b06a-8ad7f3f4340c">
+    <name>МБ_1151020_5_15000_20_tif</name>
+    <synonym>
+      <key>ru</key>
+      <value>1151020_5.15000_20.tif</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+  <templates uuid="cd12c176-4bf7-4cb6-80fa-232dc9d024c2">
+    <name>ФормаОтчета2022кв1_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2022 Титульный</value>
+    </synonym>
+  </templates>
+  <templates uuid="6d002a65-3bc6-451f-bc3c-d9e32b56a5b3">
+    <name>ФормаОтчета2022кв1_Раздел1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2022 Раздел 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="78dd1f35-edcc-40cc-ae2a-7136edd216d7">
+    <name>ФормаОтчета2022кв1_Раздел1Приложение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2022 Приложение к Разделу 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="1743f196-d174-40fc-ac82-4252f15ce195">
+    <name>ФормаОтчета2022кв1_Раздел2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2022 Раздел 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="28da18f9-2ae3-4fcc-9d64-a815e370b3ef">
+    <name>ФормаОтчета2022кв1_Приложение1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2022 Приложение 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="e2880463-58a9-40e5-982b-3df0f160580f">
+    <name>ФормаОтчета2022кв1_Приложение1Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2022 Расчет к Приложению 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="eb9ce9b6-6c78-45fd-9429-e804562deff2">
+    <name>ФормаОтчета2022кв1_Приложение2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2022 Приложение 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="806accc4-f5f8-4180-863a-1f0f3cc97b18">
+    <name>ФормаОтчета2022кв1_Приложение3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2022 Приложение 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="fcf3c596-8275-43de-9a07-0808f917f9b7">
+    <name>ФормаОтчета2022кв1_Приложение3Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2022 Расчет к Приложению 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="f331de4f-0042-4e15-a5e4-b459b5d0ea1d">
+    <name>ФормаОтчета2022кв1_Приложение4</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2022 Приложение 4</value>
+    </synonym>
+  </templates>
+  <templates uuid="b5ba9b5c-15c0-4d2b-b34b-a21b7d08d72a">
+    <name>ФормаОтчета2022кв1_Приложение5</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2022 Приложение 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="bbb83546-df50-43d0-bea3-969dc7450620">
+    <name>ФормаОтчета2022кв1_Приложение5Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2022 Расчет к Приложению 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="6642352a-720f-41b6-b35d-d9b3c6787dc7">
+    <name>ФормаОтчета2022кв1_Приложение6</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2022 Приложение 6</value>
+    </synonym>
+  </templates>
+  <templates uuid="7148a4ff-7a53-4617-a316-427360b083bf">
+    <name>ФормаОтчета2022кв1_Приложение7</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2022 Приложение 7</value>
+    </synonym>
+  </templates>
+  <templates uuid="9b214687-5837-4c0d-a62a-2071ea88a1db">
+    <name>ФормаОтчета2022кв1_Приложение8</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2022 Приложение 8</value>
+    </synonym>
+  </templates>
+  <templates uuid="92a18da6-28a3-4c00-b319-c38d2abaf25b">
+    <name>МЧБ_2022кв1_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2022 Титульный</value>
+    </synonym>
+  </templates>
+  <templates uuid="aabdb681-42b5-4082-955d-d745d6dd2336">
+    <name>МЧБ_2022кв1_Раздел1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2022 Раздел 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="1424b16a-8879-457e-9604-d8362dcef70e">
+    <name>МЧБ_2022кв1_Раздел1Приложение</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2022 Приложение к Разделу 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="59ca2be1-9651-4bcc-a3e7-30b01e9be8a7">
+    <name>МЧБ_2022кв1_Раздел2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2022 Раздел 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="01e6755e-4884-414d-bb28-1f3b5461b221">
+    <name>МЧБ_2022кв1_Приложение1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2022 Приложение 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="f1964baa-2c5f-4292-bcfa-2a19fd169210">
+    <name>МЧБ_2022кв1_Приложение2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2022 Приложение 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="b835429e-8bb9-4722-96a1-28e4188e0040">
+    <name>МЧБ_2022кв1_Приложение3</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2022 Приложение 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="61a69e28-baa1-4e6b-a4bb-ccc518ad5651">
+    <name>МЧБ_2022кв1_Приложение3Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2022 Расчет к Приложению 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="c30f9ce5-cf72-4c6c-9f24-19c11224f25c">
+    <name>МЧБ_2022кв1_Приложение4</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2022 Приложение 4</value>
+    </synonym>
+  </templates>
+  <templates uuid="e8b0116c-b38e-4b81-ad54-44f60250f35c">
+    <name>МЧБ_2022кв1_Приложение5</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2022 Приложение 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="9bfa37c4-755a-408d-80ff-e7bbc48be482">
+    <name>МЧБ_2022кв1_Приложение6</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2022 Приложение 6</value>
+    </synonym>
+  </templates>
+  <templates uuid="588a8b2c-55dc-4859-97de-2e69e304b7d9">
+    <name>МЧБ_2022кв1_Приложение7</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2022 Приложение 7</value>
+    </synonym>
+  </templates>
+  <templates uuid="a0719461-b3b0-487b-bf5d-305603198419">
+    <name>МЧБ_2022кв1_Приложение8</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2022 Приложение 8</value>
+    </synonym>
+  </templates>
+  <templates uuid="54447c5c-1131-440b-ab18-e5d8360f8357">
+    <name>МЧБ_2022кв1_Приложение1Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2022 Расчет к Приложению 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="9b8f89dd-0dd1-4cab-8111-58dff3ac1f95">
+    <name>МЧБ_2022кв1_Приложение5Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2022 Расчет к Приложению 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="50749eba-92bc-48dd-ae02-c0677a7a6ae4">
+    <name>СоставПоказателей2022кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав показателей 2022</value>
+    </synonym>
+  </templates>
+  <templates uuid="06c76084-eb01-4e3f-bfd8-dbcb55af7822">
+    <name>Списки2022кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Списки 2022</value>
+    </synonym>
+  </templates>
+  <templates uuid="80efbce9-2669-4412-9099-c04c7ddd90a5">
+    <name>СтруктураXML516</name>
+    <synonym>
+      <key>ru</key>
+      <value>Структура XML 5.16</value>
+    </synonym>
+  </templates>
+  <templates uuid="3f5e7e9f-6979-406c-b52b-2a6c07368a9a">
+    <name>НастройкиЗагрузкиXML2022кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки загрузки XML 2022</value>
+    </synonym>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="a4c4af69-f85c-4897-b7b0-6350ad52fcb9">
+    <name>НастройкиСравнения2022кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки сравнения отчетов 2022</value>
+    </synonym>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="039b24cf-2c51-475e-bfe5-cb327a186ec6">
+    <name>МБ_1151020_5_16000_22_tif</name>
+    <synonym>
+      <key>ru</key>
+      <value>1151020_5.16000_22.tif</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+  <templates uuid="38a76281-39c6-42f9-ae6e-c43af0f18086">
+    <name>СтруктураXML517</name>
+    <synonym>
+      <key>ru</key>
+      <value>Структура XML 5.17</value>
+    </synonym>
+  </templates>
+  <templates uuid="36f1d0a3-d405-4116-b0a0-265faa05d8d4">
+    <name>Списки2023кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Списки 2023</value>
+    </synonym>
+  </templates>
+  <templates uuid="cf76eda5-57f5-4104-92e2-3a04846527d8">
+    <name>СоставПоказателей2023кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав показателей 2023</value>
+    </synonym>
+  </templates>
+  <templates uuid="8c19411a-f95b-4428-a07c-6cc8e5a7a99d">
+    <name>НастройкиСравнения2023кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки сравнения отчетов 2023</value>
+    </synonym>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="e287cf7c-4195-43b7-89ac-591c7135b0cc">
+    <name>НастройкиЗагрузкиXML2023кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки загрузки XML 2023</value>
+    </synonym>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="dd4d9209-6001-40d8-b4fb-e4f8b15c3618">
+    <name>ФормаОтчета2023кв1_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2023 Титульный</value>
+    </synonym>
+  </templates>
+  <templates uuid="ab842217-9f56-4a07-8554-89e51cd01ed0">
+    <name>ФормаОтчета2023кв1_Раздел1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2023 Раздел 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="60b91b02-a358-4b4f-ae75-859bb1524c69">
+    <name>ФормаОтчета2023кв1_Раздел1Приложение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2023 Приложение к Разделу 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="371dbaf5-a9de-412b-b816-8ad5514b26c2">
+    <name>ФормаОтчета2023кв1_Раздел2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2023 Раздел 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="fbb03c11-1528-4aa3-bc6d-92fc45e7b1d4">
+    <name>ФормаОтчета2023кв1_Приложение1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2023 Приложение 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="d0a794aa-e2a0-49c9-825a-9ec083b4ecf1">
+    <name>ФормаОтчета2023кв1_Приложение1Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2023 Расчет к Приложению 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="c982d601-5401-4f63-aab2-f8c4d63ffbe3">
+    <name>ФормаОтчета2023кв1_Приложение2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2023 Приложение 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="85ba836e-2489-4860-ac38-a49a95ae53c2">
+    <name>ФормаОтчета2023кв1_Приложение3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2023 Приложение 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="95932dbc-7123-4dae-bec4-e1558eb4b976">
+    <name>ФормаОтчета2023кв1_Приложение3Продолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2023 Расчет к Приложению 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="46bccc42-1f87-4477-a7cd-bc2ec4320934">
+    <name>ФормаОтчета2023кв1_Приложение4</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2023 Приложение 4</value>
+    </synonym>
+  </templates>
+  <templates uuid="2e21d2b9-ca4c-4764-919f-12c33cc2a89b">
+    <name>ФормаОтчета2023кв1_Приложение5</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2023 Приложение 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="a771fcc5-8d8b-4298-9587-72b242cd328b">
+    <name>ФормаОтчета2023кв1_Приложение5Продолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2023 Приложение 5 (продолжение)</value>
+    </synonym>
+  </templates>
+  <templates uuid="8328abb1-7752-4dff-b569-b47b794c3031">
+    <name>ФормаОтчета2023кв1_Приложение5Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2023 Расчет к Приложению 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="4e9931ee-4063-430c-aaba-e6129182d6d2">
+    <name>ФормаОтчета2023кв1_Приложение6</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2023 Приложение 6</value>
+    </synonym>
+  </templates>
+  <templates uuid="47c4dcf4-f658-424e-b390-b80cf5cb3ae7">
+    <name>ФормаОтчета2023кв1_Приложение7</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2023 Приложение 7</value>
+    </synonym>
+  </templates>
+  <templates uuid="50b92298-2f86-465b-9607-e9015cfee695">
+    <name>ФормаОтчета2023кв1_Приложение8</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2023 Приложение 8</value>
+    </synonym>
+  </templates>
+  <templates uuid="ec497807-87e0-44fb-8399-f88f27657a92">
+    <name>МЧБ_2023кв1_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2023 Титульный</value>
+    </synonym>
+  </templates>
+  <templates uuid="43bfaeb9-a146-4a18-bd1d-6771dbf30192">
+    <name>МЧБ_2023кв1_Раздел1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2023 Раздел 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="cef62f8f-e780-461d-879d-9c510155d808">
+    <name>МЧБ_2023кв1_Раздел1Приложение</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2023 Приложение к Разделу 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="2e17eed7-2a3a-4505-ad5f-8a4dfcab6c7d">
+    <name>МЧБ_2023кв1_Раздел2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2023 Раздел 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="64bb71db-04c5-470e-8e63-f0b8fce22dd5">
+    <name>МЧБ_2023кв1_Приложение1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2023 Приложение 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="27e6ee87-a040-4cca-a43a-4b343ae1314b">
+    <name>МЧБ_2023кв1_Приложение1Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2023 Расчет к Приложению 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="b59a68b2-c69b-40ef-8020-d5cb61631d3c">
+    <name>МЧБ_2023кв1_Приложение2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2023 Приложение 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="fd888ad6-989e-4d80-90c0-ab3147f16c2f">
+    <name>МЧБ_2023кв1_Приложение3</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2023 Приложение 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="e5fff7ed-04ba-480e-8c53-de9e57540921">
+    <name>МЧБ_2023кв1_Приложение3Продолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2023 Расчет к Приложению 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="953b8d46-ce62-43bf-bd1e-70dab900126f">
+    <name>МЧБ_2023кв1_Приложение4</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2023 Приложение 4</value>
+    </synonym>
+  </templates>
+  <templates uuid="1d1f018d-5f04-424e-9e6e-047a2b6202b4">
+    <name>МЧБ_2023кв1_Приложение5</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2023 Приложение 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="99391d8e-d039-44cf-9513-9ab578fb9943">
+    <name>МЧБ_2023кв1_Приложение5Продолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2023 Приложение 5 (продолжение)</value>
+    </synonym>
+  </templates>
+  <templates uuid="89d3ac09-2d36-4231-a11c-0127b2597d9d">
+    <name>МЧБ_2023кв1_Приложение5Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2023 Расчет к Приложению 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="4a021032-b30a-4504-abd2-2973db982a86">
+    <name>МЧБ_2023кв1_Приложение6</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2023 Приложение 6</value>
+    </synonym>
+  </templates>
+  <templates uuid="8c37e672-dd53-4779-9b88-6354a631ed5f">
+    <name>МЧБ_2023кв1_Приложение7</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2023 Приложение 7</value>
+    </synonym>
+  </templates>
+  <templates uuid="acdb9512-c836-4b08-9580-2068021ffd58">
+    <name>МЧБ_2023кв1_Приложение8</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2023 Приложение 8</value>
+    </synonym>
+  </templates>
+  <templates uuid="7d0819f7-d42e-4019-b159-b2d661e1b0c4">
+    <name>МБ_1151020_5_17000_23_tif</name>
+    <synonym>
+      <key>ru</key>
+      <value>1151020_5.17000_23.tif</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+  <templates uuid="8f67dbcb-37bc-4b67-a27b-dc0c106c6720">
+    <name>СтруктураXML518</name>
+    <synonym>
+      <key>ru</key>
+      <value>Структура XML 5.18</value>
+    </synonym>
+  </templates>
+  <templates uuid="28bacd29-2e14-4b4b-87b7-13e18714e495">
+    <name>Списки2024кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Списки 2024</value>
+    </synonym>
+  </templates>
+  <templates uuid="8d9624f9-9f1a-41ee-be9b-49d79fd5f05f">
+    <name>СоставПоказателей2024кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав показателей 2024</value>
+    </synonym>
+  </templates>
+  <templates uuid="9cf67c27-4b09-44d0-8155-2d03a72c7a92">
+    <name>МБ_1151020_5_18000_24_tif</name>
+    <synonym>
+      <key>ru</key>
+      <value>1151020_5.18000_24.tif</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+  <templates uuid="550cfaab-b427-4534-9e99-16bf009f4ed9">
+    <name>НастройкиСравнения2024кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки сравнения отчетов 2024</value>
+    </synonym>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="d7725a88-2247-48e3-989c-d12c455b5cd2">
+    <name>НастройкиЗагрузкиXML2024кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки загрузки XML 2024</value>
+    </synonym>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="3f2da0e7-ce09-4ca4-a391-b43fa4567aa6">
+    <name>ФормаОтчета2024кв1_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2024 Титульный</value>
+    </synonym>
+  </templates>
+  <templates uuid="f540b5a6-2a90-4e1f-aa2e-d172ad0d6696">
+    <name>ФормаОтчета2024кв1_Раздел1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2024 Раздел 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="acd3413e-ad5b-4836-a36e-a53ef00ce3d5">
+    <name>ФормаОтчета2024кв1_Раздел1Приложение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2024 Приложение к Разделу 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="fcd58e52-72e0-4a00-b7ce-43a6c3948fea">
+    <name>ФормаОтчета2024кв1_Раздел2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2024 Раздел 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="28142ff4-1fd9-4f95-94a3-ae383c4c06b8">
+    <name>ФормаОтчета2024кв1_Приложение1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2024 Приложение 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="7240a1fc-7047-46f8-bef0-9040cd85e162">
+    <name>ФормаОтчета2024кв1_Приложение1Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2024 Расчет к Приложению 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="b6fde9ef-ef69-4e73-a217-46da03129751">
+    <name>ФормаОтчета2024кв1_Приложение2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2024 Приложение 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="560aa5ec-df94-4ce9-a7f2-e495bf5b0a65">
+    <name>ФормаОтчета2024кв1_Приложение3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2024 Приложение 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="1eea9712-327a-4cb3-afa8-df2aad708784">
+    <name>ФормаОтчета2024кв1_Приложение3Продолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2024 Расчет к Приложению 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="5712cf8a-1abe-436b-85d3-76c5ae6edd0d">
+    <name>ФормаОтчета2024кв1_Приложение4</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2024 Приложение 4</value>
+    </synonym>
+  </templates>
+  <templates uuid="8dffcf41-76cf-4936-b671-fb9dedd03484">
+    <name>ФормаОтчета2024кв1_Приложение5</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2024 Приложение 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="fffd7a6c-7957-4f84-9bcb-d0db092147c4">
+    <name>ФормаОтчета2024кв1_Приложение5Продолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2024 Приложение 5 (продолжение)</value>
+    </synonym>
+  </templates>
+  <templates uuid="0f9be354-308b-4309-935b-448132729414">
+    <name>ФормаОтчета2024кв1_Приложение5Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2024 Расчет к Приложению 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="1ac58357-ab14-4be7-b088-054c8fb58944">
+    <name>ФормаОтчета2024кв1_Приложение6</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2024 Приложение 6</value>
+    </synonym>
+  </templates>
+  <templates uuid="c460d9e3-d177-46be-9f48-72e1973bfd2a">
+    <name>ФормаОтчета2024кв1_Приложение7</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2024 Приложение 7</value>
+    </synonym>
+  </templates>
+  <templates uuid="5de510e3-059c-4814-b21e-b9b9911a2970">
+    <name>ФормаОтчета2024кв1_Приложение8</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2024 Приложение 8</value>
+    </synonym>
+  </templates>
+  <templates uuid="cf0453df-a4d6-47da-bb13-426cab6c73ca">
+    <name>МЧБ_2024кв1_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2024 Титульный</value>
+    </synonym>
+  </templates>
+  <templates uuid="64e17340-6323-49a6-8acb-8163f642f4a6">
+    <name>МЧБ_2024кв1_Раздел1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2024 Раздел 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="5683c161-eba0-4896-a1c7-ed996c63a8ed">
+    <name>МЧБ_2024кв1_Раздел1Приложение</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2024 Приложение к Разделу 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="f6f54ef6-2d1f-4d34-9b3d-875e00f27c32">
+    <name>МЧБ_2024кв1_Раздел2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2024 Раздел 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="6767cb06-ca15-4e69-a09b-3c766f9c6706">
+    <name>МЧБ_2024кв1_Приложение1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2024 Приложение 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="c24debfe-3a91-46db-9dc4-bfb6d87fc497">
+    <name>МЧБ_2024кв1_Приложение1Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2024 Расчет к Приложению 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="5fd21389-14f0-4d95-8002-881bb041d371">
+    <name>МЧБ_2024кв1_Приложение2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2024 Приложение 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="3cd819e5-36b0-4c24-8e2d-94bee0a616d8">
+    <name>МЧБ_2024кв1_Приложение3</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2024 Приложение 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="619abf61-99a4-459a-a1c9-065cd1ee515f">
+    <name>МЧБ_2024кв1_Приложение3Продолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2024 Расчет к Приложению 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="17984062-0671-4cd0-aa13-1170cd577104">
+    <name>МЧБ_2024кв1_Приложение4</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2024 Приложение 4</value>
+    </synonym>
+  </templates>
+  <templates uuid="82d498a2-faf2-494c-96ca-2999ce563f08">
+    <name>МЧБ_2024кв1_Приложение5</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2024 Приложение 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="964c621b-e23c-4bd1-b211-428cadc8d7a8">
+    <name>МЧБ_2024кв1_Приложение5Продолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2024 Приложение 5 (продолжение)</value>
+    </synonym>
+  </templates>
+  <templates uuid="8e714aea-ad91-4f70-805a-c7266fd0813d">
+    <name>МЧБ_2024кв1_Приложение5Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2024 Расчет к Приложению 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="739b93d6-0024-4001-a209-e23256cc8aca">
+    <name>МЧБ_2024кв1_Приложение6</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2024 Приложение 6</value>
+    </synonym>
+  </templates>
+  <templates uuid="e079d5e6-b2d9-4260-b4ee-860aa55176bf">
+    <name>МЧБ_2024кв1_Приложение7</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2024 Приложение 7</value>
+    </synonym>
+  </templates>
+  <templates uuid="05bfb1a8-77a7-4cd8-8413-7af53f98710c">
+    <name>МЧБ_2024кв1_Приложение8</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2024 Приложение 8</value>
+    </synonym>
+  </templates>
+  <templates uuid="37e312b7-30d9-457d-bba3-cbd8f36d2843">
+    <name>СтруктураXML519</name>
+    <synonym>
+      <key>ru</key>
+      <value>Структура XML 5.19</value>
+    </synonym>
+  </templates>
+  <templates uuid="fdd8ad9a-6c68-48fe-bc96-199795bb790a">
+    <name>Списки2025кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Списки 2025</value>
+    </synonym>
+  </templates>
+  <templates uuid="703eab8c-f03c-4931-a5f9-b25fecf971d6">
+    <name>СоставПоказателей2025кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав показателей 2025</value>
+    </synonym>
+  </templates>
+  <templates uuid="887e119d-847d-4510-a4f2-1fcc38799cae">
+    <name>НастройкиСравнения2025кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки сравнения отчетов 2025</value>
+    </synonym>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="c708208b-0fb2-4bfd-9db0-2626f757b98e">
+    <name>НастройкиЗагрузкиXML2025кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки загрузки XML 2025</value>
+    </synonym>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="4bf1e3c2-b6ef-45a1-8356-c0d4e9cb67af">
+    <name>ФормаОтчета2025кв1_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2025 Титульный</value>
+    </synonym>
+  </templates>
+  <templates uuid="cb2cef4b-6e5d-4501-a432-f5648cabd07e">
+    <name>ФормаОтчета2025кв1_Раздел1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2025 Раздел 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="74e97cfb-f83e-4ec7-9e23-cdf89826dd36">
+    <name>ФормаОтчета2025кв1_Раздел1Приложение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2025 Приложение к Разделу 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="1c52d2ba-9a7f-425d-b14a-74e324760bcf">
+    <name>ФормаОтчета2025кв1_Раздел2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2025 Раздел 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="97a34cd6-aaf3-4f8d-bc06-584f8635c43e">
+    <name>ФормаОтчета2025кв1_Приложение1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2025 Приложение 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="4a7a3aaf-f3c2-4b79-a272-b473e7101866">
+    <name>ФормаОтчета2025кв1_Приложение1Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2025 Расчет к Приложению 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="e6baa4d5-74c9-4396-9255-03600d6869fd">
+    <name>ФормаОтчета2025кв1_Приложение2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2025 Приложение 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="a6036130-6bbd-496b-b0a2-dbc69273e71c">
+    <name>ФормаОтчета2025кв1_Приложение3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2025 Приложение 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="f809f42a-b24d-43d9-8dbc-e602d591e519">
+    <name>ФормаОтчета2025кв1_Приложение3Продолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2025 Расчет к Приложению 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="2cea0f5b-1af5-4af8-9d30-fcce6eea752c">
+    <name>ФормаОтчета2025кв1_Приложение4</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2025 Приложение 4</value>
+    </synonym>
+  </templates>
+  <templates uuid="2a26cbca-1c9d-4d6a-b76c-686143784459">
+    <name>ФормаОтчета2025кв1_Приложение5</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2025 Приложение 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="d651a961-8dd4-4d5f-9170-2720219a4d44">
+    <name>ФормаОтчета2025кв1_Приложение5Продолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2025 Приложение 5 (продолжение)</value>
+    </synonym>
+  </templates>
+  <templates uuid="047145cd-a21c-4ae2-adf8-cce0b928de96">
+    <name>ФормаОтчета2025кв1_Приложение5Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2025 Расчет к Приложению 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="f03dec2c-dab5-4b16-9d82-47db95cdd966">
+    <name>ФормаОтчета2025кв1_Приложение6</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2025 Приложение 6</value>
+    </synonym>
+  </templates>
+  <templates uuid="5094168b-d5e4-4fd5-8104-b24ae6851982">
+    <name>ФормаОтчета2025кв1_Приложение7</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2025 Приложение 7</value>
+    </synonym>
+  </templates>
+  <templates uuid="aabfcd49-966a-41a4-881b-63b4aba8584b">
+    <name>ФормаОтчета2025кв1_Приложение8</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета 2025 Приложение 8</value>
+    </synonym>
+  </templates>
+  <templates uuid="933bbcdb-bca7-4f41-8f79-a80784bac26a">
+    <name>МЧБ_2025кв1_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2025 Титульный</value>
+    </synonym>
+  </templates>
+  <templates uuid="30b96d23-e3ef-4ea4-ac95-61997dc3e435">
+    <name>МЧБ_2025кв1_Раздел1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2025 Раздел 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="9b55a766-c582-4eeb-856e-031f4e6facc1">
+    <name>МЧБ_2025кв1_Раздел1Приложение</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2025 Приложение к Разделу 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="10a0ff4f-204d-4d14-bb3b-41546fc62840">
+    <name>МЧБ_2025кв1_Раздел2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2025 Раздел 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="767efd9d-0028-406a-8bb0-2d16a805bbfc">
+    <name>МЧБ_2025кв1_Приложение1</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2025 Приложение 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="7befecb3-17f2-426e-8531-ed69445bc892">
+    <name>МЧБ_2025кв1_Приложение1Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2025 Расчет к Приложению 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="749a20ba-3ea0-4314-8708-3c225ed4cc9e">
+    <name>МЧБ_2025кв1_Приложение2</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2025 Приложение 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="0a0a772f-427b-4a64-8449-6f02de41708c">
+    <name>МЧБ_2025кв1_Приложение3</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2025 Приложение 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="0a5a5110-9558-4e50-bef0-99e583519cb9">
+    <name>МЧБ_2025кв1_Приложение3Продолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2025 Расчет к Приложению 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="ae9ac8d9-156a-480c-a590-ea621ab2e3da">
+    <name>МЧБ_2025кв1_Приложение4</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2025 Приложение 4</value>
+    </synonym>
+  </templates>
+  <templates uuid="4e0e685f-0b7e-4f59-8b8a-68054cdbea28">
+    <name>МЧБ_2025кв1_Приложение5</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2025 Приложение 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="8f330843-dfda-45f2-8819-8a1645c94bdf">
+    <name>МЧБ_2025кв1_Приложение5Продолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2025 Приложение 5 (продолжение)</value>
+    </synonym>
+  </templates>
+  <templates uuid="d5d546c2-a81c-4bd5-be88-6464556cc4b3">
+    <name>МЧБ_2025кв1_Приложение5Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2025 Расчет к Приложению 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="ea2bbb5f-2f80-460b-8c9f-916659fc61d5">
+    <name>МЧБ_2025кв1_Приложение6</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2025 Приложение 6</value>
+    </synonym>
+  </templates>
+  <templates uuid="890def06-f0db-4089-a782-8a757b9815bc">
+    <name>МЧБ_2025кв1_Приложение7</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2025 Приложение 7</value>
+    </synonym>
+  </templates>
+  <templates uuid="fe9ad3bc-720d-4cf0-bc8d-99d162c15a92">
+    <name>МЧБ_2025кв1_Приложение8</name>
+    <synonym>
+      <key>ru</key>
+      <value>МЧБ 2025 Приложение 8</value>
+    </synonym>
+  </templates>
+  <templates uuid="f966417d-362e-4960-a029-36b8b87c602a">
+    <name>МБ_1151020_5_19000_25_tif</name>
+    <synonym>
+      <key>ru</key>
+      <value>1151020_5.19000_25.tif</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+</mdclass:Report>

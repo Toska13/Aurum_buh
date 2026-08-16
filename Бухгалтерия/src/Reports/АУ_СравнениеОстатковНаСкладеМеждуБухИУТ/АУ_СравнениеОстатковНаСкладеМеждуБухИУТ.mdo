@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="da565b91-c55c-4fd1-885a-a79314b375c6">
+  <producedTypes>
+    <objectType typeId="3e60da30-0e45-4cc3-a481-3bbcc2e3d1c0" valueTypeId="7b2302e7-2430-4685-9813-9ea63a68fc04"/>
+    <managerType typeId="447f2322-89f2-4095-bd9a-3015e317d9a0" valueTypeId="7fb0cd98-ac9a-4231-b888-8803c4aa5b42"/>
+  </producedTypes>
+  <name>АУ_СравнениеОстатковНаСкладеМеждуБухИУТ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сравнение остатков на складе между БУХ и УТ (Аурум)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.АУ_СравнениеОстатковНаСкладеМеждуБухИУТ.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <variantsStorage>SettingsStorage.ХранилищеВариантовОтчетов</variantsStorage>
+  <templates uuid="d41fb07c-f043-46c3-bd1c-fd18eb93b475">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

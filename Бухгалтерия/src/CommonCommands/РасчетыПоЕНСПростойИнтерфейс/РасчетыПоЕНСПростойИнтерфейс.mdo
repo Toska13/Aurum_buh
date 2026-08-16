@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonCommand xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b8fe1175-25f5-4bea-8f1c-ba0657e2bd4d">
+  <name>РасчетыПоЕНСПростойИнтерфейс</name>
+  <synonym>
+    <key>ru</key>
+    <value>Расчеты по ЕНС</value>
+  </synonym>
+  <group>CommandGroup.ЕдиныйНалоговыйСчет</group>
+  <representation>Auto</representation>
+</mdclass:CommonCommand>

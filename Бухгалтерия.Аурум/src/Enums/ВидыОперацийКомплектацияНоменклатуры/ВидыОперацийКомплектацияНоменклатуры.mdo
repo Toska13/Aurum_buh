@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="045e64c2-d9fd-4a94-9adf-5028943c2ed6" extendedConfigurationObject="fe279d5c-834d-41fc-a943-dce3d8ed9c3c">
+  <producedTypes>
+    <refType typeId="2c5946dc-28dc-40c6-b36f-258d983f3b1c" valueTypeId="d963754f-a156-47ae-85a6-4d79a759b266"/>
+    <listType typeId="2e55ea4c-98e6-4a87-a252-34b6cf69770a" valueTypeId="3e4b1045-3f80-492c-8a00-cd5794570d86"/>
+    <managerType typeId="bf9536be-ba5b-4292-9925-a6ed58492003" valueTypeId="c0e2d998-3501-4802-a1e0-afd88eee0dfa"/>
+  </producedTypes>
+  <name>ВидыОперацийКомплектацияНоменклатуры</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="23c3b318-b4fd-4389-974e-95fd296b0deb" extendedConfigurationObject="63497089-7b12-49b5-9278-d367dd1cb7d9">
+    <name>Комплектация</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="0860177c-b8bf-4be1-9d92-9cb5cd99b4e8" extendedConfigurationObject="9062a2ca-300a-498b-9c47-670606a6f2c3">
+    <name>Разукомплектация</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

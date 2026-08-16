@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d8c470f2-113d-412c-929b-506ca90fa4df">
+  <producedTypes>
+    <managerType typeId="c32ffd4c-6671-45c4-815e-578eaa66480c" valueTypeId="47f3da13-369d-4690-87e0-9747c6fc2953"/>
+    <valueManagerType typeId="572d9610-c685-4fdb-8991-e5da8045c2d1" valueTypeId="ca5c3c08-4182-45bf-a92d-777fc945e1be"/>
+    <valueKeyType typeId="7c842f94-9435-4210-887e-71e65f9bad85" valueTypeId="b5b7acde-6bc8-48b9-8a66-659886c04081"/>
+  </producedTypes>
+  <name>ОтображатьРасчетыНДФЛАУСН</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать расчеты НДФЛ АУСН</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

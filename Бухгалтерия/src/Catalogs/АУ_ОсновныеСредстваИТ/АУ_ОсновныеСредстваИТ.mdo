@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e5dace17-702d-46cc-a342-da3de7edb315">
+  <producedTypes>
+    <objectType typeId="16ddf267-8a81-4dc8-bbb2-bcbb948f4bc1" valueTypeId="ba88d7b7-d1c2-4a7c-ae89-0a51e07cef80"/>
+    <refType typeId="03210b2f-9652-447c-ade4-a4c18fa3666f" valueTypeId="7315ce68-2fa7-439a-9a60-2e7e9cd95c75"/>
+    <selectionType typeId="b223281a-0493-48aa-b89c-d9bf1ce65f9a" valueTypeId="351f5817-e43a-4cd9-a426-f028129fe7d8"/>
+    <listType typeId="9abd8833-5171-4a9a-8dcd-73c7cd1d4586" valueTypeId="9a6c8991-c6f8-45d3-a7e9-0bd8a4cc3676"/>
+    <managerType typeId="0f5287f0-ddc8-43e6-ac3d-c0bc534687d5" valueTypeId="fa7de47b-5251-483b-bc80-1f9937eff135"/>
+  </producedTypes>
+  <name>АУ_ОсновныеСредстваИТ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Основные средства ИТ (АУРУМ)</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.АУ_ОсновныеСредстваИТ.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.АУ_ОсновныеСредстваИТ.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>13</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="a098ed95-53c9-4a0f-936d-e923e5526dab">
+    <name>Номенклатура</name>
+    <synonym>
+      <key>ru</key>
+      <value>Номенклатура</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ОсновныеСредства</types>
+      <types>CatalogRef.Номенклатура</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

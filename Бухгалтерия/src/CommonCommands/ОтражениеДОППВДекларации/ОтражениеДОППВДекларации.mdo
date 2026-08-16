@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonCommand xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="00e0b906-263d-4177-a61d-d76c39a59d5a">
+  <name>ОтражениеДОППВДекларации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отражение ДОПП в декларации</value>
+  </synonym>
+  <group>NavigationPanelOrdinary</group>
+  <representation>Auto</representation>
+</mdclass:CommonCommand>

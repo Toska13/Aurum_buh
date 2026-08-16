@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e696eb6d-8912-4d53-923d-7b9c8f628a3e">
+  <producedTypes>
+    <objectType typeId="bb448062-f250-46a2-b816-bfebcb58db5f" valueTypeId="e135d5b1-552d-45ac-9995-ffdba9ba3703"/>
+    <managerType typeId="ff5bf51d-1b3a-4b60-ad10-71249dca2dac" valueTypeId="76871310-a927-453d-93db-572fccbe2ade"/>
+  </producedTypes>
+  <name>Аудит_ГлавбухАудит</name>
+  <synonym>
+    <key>ru</key>
+    <value>Выгрузка форм для проверки</value>
+  </synonym>
+  <comment>1.2.026 (24.11.2023)</comment>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.Аудит_ГлавбухАудит.Form.Форма</defaultForm>
+  <extendedPresentation>
+    <key>ru</key>
+    <value>Выгрузка на проверку</value>
+  </extendedPresentation>
+  <explanation>
+    <key>ru</key>
+    <value>Выгрузка на проверку</value>
+  </explanation>
+  <attributes uuid="38e9ee7a-da6f-4695-b87b-7a1d59da8f8d">
+    <name>Организация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Организация</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Организации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="99ad71c6-88ae-458d-9261-2af19d30235a">
+    <name>НачалоПериода</name>
+    <synonym>
+      <key>ru</key>
+      <value>Начало периода</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+  </attributes>
+  <attributes uuid="45168c2b-7a3f-4a30-baed-55c456a95db1">
+    <name>КонецПериода</name>
+    <synonym>
+      <key>ru</key>
+      <value>Конец периода</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+  </attributes>
+  <attributes uuid="11b5e456-de23-4fea-9c73-53e61c4c7d7c">
+    <name>ИмяФайлаВыгрузки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Имя файла выгрузки</value>
+    </synonym>
+    <synonym>
+      <key>ru_RU</key>
+      <value>Имя файла выгрузки</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="4890d58f-826d-448c-aa23-57b1f02734a6">
+    <name>РеквизитКомментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Реквизит комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>25</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="23ccb6c7-7fd5-4073-9ea1-8ab1d716ce61">
+    <name>РеквизитДата</name>
+    <synonym>
+      <key>ru</key>
+      <value>Реквизит дата</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="2682ab98-137e-4848-aa27-b89869a68c5e">
+    <name>РеквизитВерсия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Реквизит версия</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="542ed6c1-b8e1-46bd-b86d-8aab75418ca9">
+    <name>Версия</name>
+    <synonym>
+      <key>ru</key>
+      <value>Версия</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>25</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="69c40721-8c99-4d84-affe-f95fb4a95fee">
+    <name>КраткаяИнформация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Краткая информация</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="721d9488-3ce8-4157-a885-8e34d726af36">
+    <name>ВерсияПриложения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Версия приложения</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>25</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <forms uuid="bde0d9a4-a319-45a4-84ff-b34afff7be96">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Главбух Аудит: выгрузка форм </value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="c8af9a57-6e2b-4931-8dd7-9aadeb5a7826">
+    <name>ФормаНастройка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Главбух Аудит: Настройка</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="38ab3919-8ccb-41a2-811f-22f990e36af7">
+    <name>ФормаОСервисе</name>
+    <synonym>
+      <key>ru</key>
+      <value>Главбух Аудит: О сервисе</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="50b81910-c002-4fc5-aec5-7f60725a486c">
+    <name>ФормаОписание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Главбух Аудит: Как начать работу</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="3a456e16-1be1-4514-9537-39698e055d71">
+    <name>Макет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет</value>
+    </synonym>
+  </templates>
+  <templates uuid="c3d8e04d-ef2a-4dcc-b456-09ce3c7ad988">
+    <name>МакетV</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет V</value>
+    </synonym>
+  </templates>
+  <templates uuid="2d51505f-85a6-4818-ad8e-945a1a453624">
+    <name>Идентификатор</name>
+    <synonym>
+      <key>ru</key>
+      <value>Идентификатор</value>
+    </synonym>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="34d8bb2f-8ebb-464d-b27b-be6f001c2770">
+    <name>reports_name</name>
+    <synonym>
+      <key>ru</key>
+      <value>Reports name</value>
+    </synonym>
+  </templates>
+  <templates uuid="8ce733d7-9a4e-49b3-9be6-681c57f53521">
+    <name>МакетФормаОписание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Макет форма описание</value>
+    </synonym>
+    <templateType>HTMLDocument</templateType>
+  </templates>
+</mdclass:DataProcessor>

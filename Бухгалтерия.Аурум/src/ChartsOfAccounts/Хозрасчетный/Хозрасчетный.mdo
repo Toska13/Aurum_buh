@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:ChartOfAccounts xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="22c29a1b-1de6-49cd-b65a-22108a3a9e8a" extendedConfigurationObject="3796bdf5-5d0b-4232-b22e-6d2cd8beb488">
+  <producedTypes>
+    <objectType typeId="7873373d-c1f5-4790-8157-4400d8f171ad" valueTypeId="71bef951-f086-4d45-8d13-efa72690ab38"/>
+    <refType typeId="55f9517e-0279-450c-abe7-42308ee7e539" valueTypeId="38bbd08f-5d26-4eba-a32b-9dc6f6eed8c7"/>
+    <selectionType typeId="f7c44e36-eb6e-4b70-b452-95d42a442635" valueTypeId="edb4a0f3-0160-4f56-9f88-11e36b064287"/>
+    <listType typeId="26353eff-189b-4004-8424-9d88399cc1fa" valueTypeId="e941e009-371a-4f67-9bc2-7c464c53cf22"/>
+    <managerType typeId="d38c11c5-ac52-48a6-856d-11973115b643" valueTypeId="a55dff77-e19b-47ee-8429-c612ae2e8d3b"/>
+    <extDimensionTypes typeId="de8414ce-66c2-44e2-be0f-a4c4ab38cb4c" valueTypeId="b51a6f56-81b2-4209-b8ff-e9ed5766316e"/>
+    <extDimensionTypesRow typeId="e574fe4b-9c30-4b2f-8a7e-61d8cb32a845" valueTypeId="8a1977c4-62b9-4bb1-81f8-b604000a0bb4"/>
+  </producedTypes>
+  <name>Хозрасчетный</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:ChartOfAccountsExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+</mdclass:ChartOfAccounts>

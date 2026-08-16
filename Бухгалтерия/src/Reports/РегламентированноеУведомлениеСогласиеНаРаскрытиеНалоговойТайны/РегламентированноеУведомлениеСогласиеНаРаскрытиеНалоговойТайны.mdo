@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="93d1025f-2fbc-4920-afbd-93a32ecd0d90">
+  <producedTypes>
+    <objectType typeId="20719e7f-817b-492e-b3f9-f7716594fb14" valueTypeId="40709122-9e0f-4a5a-8c31-4d9be6d07016"/>
+    <managerType typeId="cd59d996-5efe-4a0f-bc01-09539e9c1686" valueTypeId="3192de1e-8730-4230-b920-8aab81699ab1"/>
+  </producedTypes>
+  <name>РегламентированноеУведомлениеСогласиеНаРаскрытиеНалоговойТайны</name>
+  <synonym>
+    <key>ru</key>
+    <value>Согласие на раскрытие налоговой тайны</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>CommonForm.ИнформацияОНевозможностиОткрытияУведомления</defaultForm>
+  <forms uuid="20e65eaa-35c4-4d78-a1d8-b9ceb3e2214e">
+    <name>Форма2023_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Согласие на раскрытие налоговой тайны</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="d5808282-866b-41c3-9ed3-4251fba535dc">
+    <name>Форма2026_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Согласие на раскрытие налоговой тайны</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="804a3db3-8a52-419f-a233-1af60337bd15">
+    <name>БланкиПечати</name>
+    <synonym>
+      <key>ru</key>
+      <value>Бланки печати</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+  <templates uuid="8f461495-d374-4c79-94be-cd9ddf4527f9">
+    <name>TIFF_2023_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>1110058_5.03000_02.tif</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+  <templates uuid="ef3051c3-a17f-4add-9868-341d6e57c75f">
+    <name>СхемаВыгрузкиФорма2023_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Схема выгрузки</value>
+    </synonym>
+  </templates>
+  <templates uuid="81902b3f-3280-4b8c-babc-b5badb39f602">
+    <name>СхемаВыгрузкиФорма2026_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Схема выгрузки</value>
+    </synonym>
+  </templates>
+  <templates uuid="520a2fdb-fff8-41ed-b431-d04ad3c54a29">
+    <name>СпискиВыбора2023_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Списки выбора</value>
+    </synonym>
+  </templates>
+  <templates uuid="1b835237-aeaf-4078-be53-78dcb11bc308">
+    <name>СпискиВыбора2026_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Списки выбора</value>
+    </synonym>
+  </templates>
+  <templates uuid="28475077-4546-4ab8-8492-cda8f49d09ab">
+    <name>Титульная_2023</name>
+    <synonym>
+      <key>ru</key>
+      <value>экранная форма</value>
+    </synonym>
+  </templates>
+  <templates uuid="dc0927d9-118d-4659-b55b-b265e3cbf612">
+    <name>Лист001_2023</name>
+    <synonym>
+      <key>ru</key>
+      <value>экранная форма</value>
+    </synonym>
+  </templates>
+  <templates uuid="cb1ac135-3772-455b-a715-0f219ee7f018">
+    <name>Лист002_2023</name>
+    <synonym>
+      <key>ru</key>
+      <value>экранная форма</value>
+    </synonym>
+  </templates>
+  <templates uuid="bc0d53d1-f993-4a0d-b18c-e57193a73a3e">
+    <name>Титульная_2026</name>
+    <synonym>
+      <key>ru</key>
+      <value>экранная форма</value>
+    </synonym>
+  </templates>
+  <templates uuid="7b41a866-1e20-487a-9d9b-af06dd1fb9f1">
+    <name>Лист001_2026</name>
+    <synonym>
+      <key>ru</key>
+      <value>экранная форма</value>
+    </synonym>
+  </templates>
+  <templates uuid="407cfb14-4622-442b-8ed0-eecac55a343c">
+    <name>Лист002_2026</name>
+    <synonym>
+      <key>ru</key>
+      <value>экранная форма</value>
+    </synonym>
+  </templates>
+  <templates uuid="cfa67019-4106-4840-8a3e-7a6414ffa221">
+    <name>Печать_Форма2026_1_Титульная</name>
+    <synonym>
+      <key>ru</key>
+      <value>печатный бланк</value>
+    </synonym>
+  </templates>
+  <templates uuid="f276b754-511d-46d2-8d25-4ae98eb82567">
+    <name>Печать_Форма2026_1_Лист001</name>
+    <synonym>
+      <key>ru</key>
+      <value>печатный бланк</value>
+    </synonym>
+  </templates>
+  <templates uuid="45e0b52c-fdef-4a31-8792-f0b4de8e6a6b">
+    <name>Печать_Форма2026_1_Лист002</name>
+    <synonym>
+      <key>ru</key>
+      <value>печатный бланк</value>
+    </synonym>
+  </templates>
+</mdclass:Report>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3fa782e5-d23a-410a-8064-d853e07f4617">
+  <name>ВестиСведенияДляДекларацийПоАлкогольнойПродукцииБП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Вести сведения для деклараций по алкогольной продукции (БП)</value>
+  </synonym>
+  <location>Constant.ВестиСведенияДляДекларацийПоАлкогольнойПродукции</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>DataProcessor.ПанелиПростойИнтерфейс.Command.ТоварыОбменСФГИС</content>
+</mdclass:FunctionalOption>

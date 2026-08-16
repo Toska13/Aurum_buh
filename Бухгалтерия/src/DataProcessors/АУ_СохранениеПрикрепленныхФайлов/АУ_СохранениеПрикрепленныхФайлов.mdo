@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d41d5156-8a9c-46de-8d19-f54e35bdaa81">
+  <producedTypes>
+    <objectType typeId="ebbfcf1f-a80e-4995-be20-ce0376cfadad" valueTypeId="91c2cff2-fdfc-49eb-9a42-4246bb84eca9"/>
+    <managerType typeId="4132b765-04a4-4295-b78d-7f8d56cece52" valueTypeId="9e138deb-885b-4339-8aa4-335355b53629"/>
+  </producedTypes>
+  <name>АУ_СохранениеПрикрепленныхФайлов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сохранение прикрепленных файлов (Аурум)</value>
+  </synonym>
+  <defaultForm>DataProcessor.АУ_СохранениеПрикрепленныхФайлов.Form.Форма</defaultForm>
+  <forms uuid="ee7e192a-8569-40a8-810a-c6959feac723">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

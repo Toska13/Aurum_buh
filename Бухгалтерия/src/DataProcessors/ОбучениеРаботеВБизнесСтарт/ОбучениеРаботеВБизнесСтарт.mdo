@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6a33aa55-49f6-48bb-a6f8-7d2576f773c5">
+  <producedTypes>
+    <objectType typeId="61c051a2-7dae-4f03-b5ca-63f39427f2f7" valueTypeId="2b3305ce-5f81-4d4e-9222-580d74259aa1"/>
+    <managerType typeId="01bd0559-9141-4af9-852b-6ce2ef4db580" valueTypeId="a8c5791c-c47f-4486-bb5f-610bb588afe4"/>
+  </producedTypes>
+  <name>ОбучениеРаботеВБизнесСтарт</name>
+  <synonym>
+    <key>ru</key>
+    <value>Обучение работе в 1С:БизнесСтарт</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.ОбучениеРаботеВБизнесСтарт.Form.Форма</defaultForm>
+  <forms uuid="ceefb178-096c-4857-a981-39a14fe1696c">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="4d67be19-965d-4630-887d-e7ede4b28d72">
+    <name>ПропуститьОбучение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пропустить обучение</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="bd253c36-ce61-49dc-ae24-4b99dd66e044">
+    <name>Оглавление</name>
+    <synonym>
+      <key>ru</key>
+      <value>Оглавление</value>
+    </synonym>
+    <templateType>HTMLDocument</templateType>
+  </templates>
+  <templates uuid="910b4f71-60b7-44dd-ab09-25910bb40f38">
+    <name>РазделПриветствие</name>
+    <synonym>
+      <key>ru</key>
+      <value>Добро пожаловать!</value>
+    </synonym>
+    <templateType>HTMLDocument</templateType>
+  </templates>
+  <templates uuid="897911c9-87ed-4e54-91fc-418ccc038959">
+    <name>РазделНачалоРаботы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Начало работы</value>
+    </synonym>
+    <templateType>HTMLDocument</templateType>
+  </templates>
+  <templates uuid="258466e3-fea4-4f63-9c48-2c8d238ed998">
+    <name>РазделДеньги</name>
+    <synonym>
+      <key>ru</key>
+      <value>Деньги</value>
+    </synonym>
+    <templateType>HTMLDocument</templateType>
+  </templates>
+  <templates uuid="9c740c4f-8034-40f9-b0fe-d5450694a3c7">
+    <name>РазделНалогиОтчетность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Налоги и отчетность</value>
+    </synonym>
+    <templateType>HTMLDocument</templateType>
+  </templates>
+  <templates uuid="6a2720de-d745-4d35-be37-a376b1f8897e">
+    <name>РазделПокупкиПродажи</name>
+    <synonym>
+      <key>ru</key>
+      <value>Покупки и продажи</value>
+    </synonym>
+    <templateType>HTMLDocument</templateType>
+  </templates>
+  <templates uuid="e8cda42e-35f7-4353-b5f3-29f35b41f565">
+    <name>РазделМаркетплейсы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Маркетплейсы</value>
+    </synonym>
+    <templateType>HTMLDocument</templateType>
+  </templates>
+  <templates uuid="17f7a6ae-22fc-483a-a021-9fd1ca5745dc">
+    <name>РазделКассовыеАппараты</name>
+    <synonym>
+      <key>ru</key>
+      <value>Кассовые аппараты</value>
+    </synonym>
+    <templateType>HTMLDocument</templateType>
+  </templates>
+  <templates uuid="51b5a7b9-e0f0-484a-9e56-dc9f4d1cca1d">
+    <name>РазделСотрудники</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сотрудники</value>
+    </synonym>
+    <templateType>HTMLDocument</templateType>
+  </templates>
+  <templates uuid="30d54113-af13-4d1f-88ed-f046ba8869ea">
+    <name>РазделПроизводство</name>
+    <synonym>
+      <key>ru</key>
+      <value>Производство</value>
+    </synonym>
+    <templateType>HTMLDocument</templateType>
+  </templates>
+  <templates uuid="45e464f4-4c33-4c9e-bbea-9b0ab7e69d97">
+    <name>РазделОсновныеСредства</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основные средства</value>
+    </synonym>
+    <templateType>HTMLDocument</templateType>
+  </templates>
+  <templates uuid="b71a3d74-1c99-442d-b2cf-90783777daa5">
+    <name>РазделМобильноеПриложение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Мобильное приложение</value>
+    </synonym>
+    <templateType>HTMLDocument</templateType>
+  </templates>
+  <templates uuid="796d0156-4181-4347-a981-9860df464d71">
+    <name>ДополнениеКнопка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дополнение кнопка</value>
+    </synonym>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="819bad22-8fac-4739-a85f-64af9d1ca45c">
+    <name>ДополнениеСкрипт</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дополнение скрипт</value>
+    </synonym>
+    <templateType>TextDocument</templateType>
+  </templates>
+</mdclass:DataProcessor>

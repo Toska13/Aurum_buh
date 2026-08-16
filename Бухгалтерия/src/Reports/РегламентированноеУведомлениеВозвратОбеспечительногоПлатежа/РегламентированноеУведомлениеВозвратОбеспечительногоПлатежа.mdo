@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4b85b654-cec4-4935-bad2-83fd0552bb1c">
+  <producedTypes>
+    <objectType typeId="24857876-d5a5-42ef-bdad-e5bb3666a03b" valueTypeId="41e20380-b196-45b2-b2b5-a63ebd6ebc4c"/>
+    <managerType typeId="8b872486-c561-4976-aeac-b47beb713f71" valueTypeId="7d6d0eac-0c40-4cec-bdc7-d9784373792f"/>
+  </producedTypes>
+  <name>РегламентированноеУведомлениеВозвратОбеспечительногоПлатежа</name>
+  <synonym>
+    <key>ru</key>
+    <value>Заявление о возврате обеспечительного платежа</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>CommonForm.ИнформацияОНевозможностиОткрытияУведомления</defaultForm>
+  <forms uuid="d51a0180-b445-4e0d-a68c-20872d2fef41">
+    <name>Форма2026_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заявление о возврате обеспечительного платежа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="83523afd-f780-4a90-ac7a-d9538a7b3110">
+    <name>СхемаВыгрузкиФорма2026_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Схема выгрузки</value>
+    </synonym>
+  </templates>
+  <templates uuid="e2846469-e249-46b7-9d66-9ef96314b502">
+    <name>СпискиВыбора2026_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Списки выбора</value>
+    </synonym>
+  </templates>
+  <templates uuid="e7f73651-0987-4d11-876e-9bccfc3ff994">
+    <name>Титульная_2026</name>
+    <synonym>
+      <key>ru</key>
+      <value>Экранная форма</value>
+    </synonym>
+  </templates>
+  <templates uuid="f74cf8b8-2983-4b77-b1a1-d366e3d09a41">
+    <name>СвСчет_2026</name>
+    <synonym>
+      <key>ru</key>
+      <value>Экранная форма</value>
+    </synonym>
+  </templates>
+  <templates uuid="1edabecf-ecbc-4dcd-aa61-a31c68590d4e">
+    <name>Печать_Титульная_2026_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>печатный бланк</value>
+    </synonym>
+  </templates>
+  <templates uuid="e947b4e7-68a8-468c-a0e9-3ecec737d327">
+    <name>Печать_СвСчет_2026_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>печатный бланк</value>
+    </synonym>
+  </templates>
+</mdclass:Report>

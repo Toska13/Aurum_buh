@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7c921828-c7ad-4862-b135-da3f14358e7d">
+  <name>АУ_Аудитор</name>
+  <synonym>
+    <key>ru</key>
+    <value>Аудитор (Аурум)</value>
+  </synonym>
+</mdclass:Role>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="82da2e73-217b-473c-a6b4-998d0660e0f7" extendedConfigurationObject="4f2c4b13-3dfb-4b87-bc22-07f8e2972770">
+  <producedTypes>
+    <objectType typeId="0e45a52c-3baa-49e8-bc48-ad9dfe6a3578" valueTypeId="88d64127-e661-4c3c-bc7e-cab2bdf49ef4"/>
+    <refType typeId="043fb470-0095-43bb-94fd-a5ea8493e2cf" valueTypeId="c80ce805-fdec-4209-8930-eda562d3bfd7"/>
+    <selectionType typeId="9c94e0fb-8d28-46ab-b88f-7555c562406e" valueTypeId="a0be95ac-e17c-49ee-8b04-0ab92bd9539d"/>
+    <listType typeId="403edce2-9e8b-4f08-9b38-432a9ca09bbe" valueTypeId="cb5cdf15-85e6-44d8-9b39-70a3175a8613"/>
+    <managerType typeId="f6d20379-117f-434b-a4d4-915a0a5045de" valueTypeId="23078c9e-d813-4b0d-944c-fe723be04c5e"/>
+  </producedTypes>
+  <name>РеализацияТоваровУслуг</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <forms uuid="5ea6ab95-6da6-4ef2-b92a-9df4fde0cf25" extendedConfigurationObject="44e29a26-a048-48e9-8ecd-3a0428cc4437">
+    <name>ФормаСписка</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <forms uuid="0519c132-faf2-4a0b-ac2d-cdefa305b943" extendedConfigurationObject="ef899a13-2f64-43ee-85e7-7213f28213f5">
+    <name>ФормаДокументаОбщая</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <forms uuid="9f1d599c-ab14-487c-b9e1-a8d1fd1b668f" extendedConfigurationObject="02912ae3-90ae-4936-a844-240d4e8b9786">
+    <name>ФормаДокументаТовары</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <forms uuid="e96e7ff9-63ab-46b7-aae5-13bce481d25f" extendedConfigurationObject="7b9a76c5-859e-4d78-98a3-1205c8bd2aed">
+    <name>ФормаДокументаУслуги</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>

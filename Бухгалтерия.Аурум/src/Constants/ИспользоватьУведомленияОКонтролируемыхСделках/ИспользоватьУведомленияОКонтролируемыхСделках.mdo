@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="005e821b-99dd-4a50-aa85-34f96a1062e4" extendedConfigurationObject="bc480d38-87a9-48ef-8ca5-0ee6dbffc8b7">
+  <producedTypes>
+    <managerType typeId="3751b212-0e93-4788-9239-70005d19fadc" valueTypeId="132f2bef-0fa9-483a-b160-2c1f66903194"/>
+    <valueManagerType typeId="fcf6e9b0-dd40-4721-9155-879b333ae6ea" valueTypeId="754ae2dd-7092-431a-a028-5dcf3c7de906"/>
+    <valueKeyType typeId="c8df59e9-487b-47ad-81c8-3aaff1987982" valueTypeId="88c80579-6626-4fea-a8db-cf57028a5ac7"/>
+  </producedTypes>
+  <name>ИспользоватьУведомленияОКонтролируемыхСделках</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:ConstantExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <typeExtension>
+      <types>
+        <state>Checked</state>
+        <type>Boolean</type>
+      </types>
+    </typeExtension>
+    <valueManagerModule>Extended</valueManagerModule>
+  </extension>
+</mdclass:Constant>

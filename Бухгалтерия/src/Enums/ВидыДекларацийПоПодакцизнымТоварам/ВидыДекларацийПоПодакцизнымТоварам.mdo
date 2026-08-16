@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3fe1fa48-a88a-46cf-8bab-fbdd952f8adc">
+  <producedTypes>
+    <refType typeId="c6c5fad9-7094-448a-b34b-471b9fbc695c" valueTypeId="2760ffda-1db8-443f-82bc-435f8febafd5"/>
+    <listType typeId="e5d06cd4-6635-4a15-bc0d-991c0b514257" valueTypeId="763d21b1-271f-402e-9cf2-83153d8ca36a"/>
+    <managerType typeId="e9bb4372-1c04-496b-9eb4-575a685816ee" valueTypeId="7542018c-4d2c-47e6-876e-fa361675a1dc"/>
+  </producedTypes>
+  <name>ВидыДекларацийПоПодакцизнымТоварам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды деклараций по подакцизным товарам</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="cc8aa17e-20a8-4bb7-b02c-29dcf2786f55">
+    <name>ДекларацияАкцизыАлко</name>
+    <synonym>
+      <key>ru</key>
+      <value>Декларация по акцизам на этиловый спирт, алкогольную и (или) подакцизную спиртосодержащую продукцию</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="6e984694-48d3-45ef-b0e5-6e523a5cd039">
+    <name>ДекларацияКосвенныеНалогиТС</name>
+    <synonym>
+      <key>ru</key>
+      <value>Косвенные налоги при импорте товаров</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

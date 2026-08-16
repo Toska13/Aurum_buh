@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="33e6b97f-1251-44ff-93c3-697aa53a15e6" extendedConfigurationObject="239a7499-7805-4c1f-aed6-931b24258d02">
+  <producedTypes>
+    <objectType typeId="8bcca3e1-2a7e-4fbf-98dc-52460db76592" valueTypeId="10d1ed0b-b912-4a14-9c09-1cab2ad20ea6"/>
+    <managerType typeId="7180a2dc-bdc7-4093-b11d-6639739f2d25" valueTypeId="7b6e4743-3e7a-4df4-aa1d-89e9d9b80c00"/>
+  </producedTypes>
+  <name>КнигаПокупок</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:ReportExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+</mdclass:Report>

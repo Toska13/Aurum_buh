@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="679026b3-7b30-4676-b7d6-5d3d1b24a462" extendedConfigurationObject="bd218521-02ff-4c07-86aa-a92059b01992">
+  <producedTypes>
+    <objectType typeId="2c41ba86-2f13-4229-9904-c6b457f0a421" valueTypeId="51081f12-3568-4032-ac2c-9498681a15a2"/>
+    <refType typeId="adda7eb7-f353-444f-ad4b-86a7f0ddea7c" valueTypeId="2050dd91-cf8f-4e8b-92e8-ae79a4ce62f2"/>
+    <selectionType typeId="350d1e2f-9d21-4995-9a5e-6a47f25ee0dd" valueTypeId="46c4f178-a104-4a27-8ddd-8dd36ec37521"/>
+    <listType typeId="ddd88110-1ef0-494a-b286-f4ba1ae067bc" valueTypeId="12e53024-5152-4afa-8231-1191d82ba453"/>
+    <managerType typeId="d6b80054-a928-44ee-b480-e18cffd1959c" valueTypeId="31f70c46-9016-43d7-9757-1685fd954c52"/>
+  </producedTypes>
+  <name>АктСверкиВзаиморасчетов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <forms uuid="15c307f7-020b-4320-8ade-222b38dc1515" extendedConfigurationObject="91f626dd-6834-4ec7-bc64-cb5402b05fa9">
+    <name>ФормаСписка</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>

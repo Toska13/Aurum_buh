@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="37455c59-0c75-4bf4-acae-80c97eca56ab">
+  <producedTypes>
+    <selectionType typeId="9b021cd3-64bd-4de9-9168-463a71692df7" valueTypeId="e36734b3-8ed7-4356-9135-1f1eb9c434ac"/>
+    <listType typeId="e8c7901b-63a6-4cf2-acf4-547f4d5d6b20" valueTypeId="53052774-a8b5-4720-a2d0-9a8e8a5850e7"/>
+    <managerType typeId="0cd14536-8db7-4399-89d3-7458b63b5a5e" valueTypeId="a06e6020-b717-402b-a5c1-18f366fe7004"/>
+    <recordSetType typeId="8f41ef5b-8429-4bb0-99ba-3a4389594c5c" valueTypeId="5d58052f-4324-4706-97cc-e61c7bf78abb"/>
+    <recordKeyType typeId="940d0af8-9606-4d89-9491-eb96707b4277" valueTypeId="d1b20377-7119-488e-a3ee-ef30e35399ce"/>
+    <recordType typeId="74f8b154-1dc6-4b67-9047-2a262f6e527c" valueTypeId="c04ce7fe-8f83-4e10-868d-a3914529acb7"/>
+    <recordManagerType typeId="f99d89c6-0016-48b8-89b2-0ec2c83a783b" valueTypeId="a2e5f403-7ddc-4580-bcb2-992f294f2106"/>
+  </producedTypes>
+  <name>КосвенныеНалогиСведенияИзДОПП</name>
+  <synonym>
+    <key>ru</key>
+    <value>Косвенные налоги сведения из ДОПП</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Active</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>LineNumber</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Recorder</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Period</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <informationRegisterPeriodicity>RecorderPosition</informationRegisterPeriodicity>
+  <writeMode>RecorderSubordinate</writeMode>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="a51d0f48-64de-454b-a068-c11a09d55063">
+    <name>СуммаНалогаАкциза</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма налога (акциза)</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <attributes uuid="5eab57ac-a34e-4c13-ab15-5640694306b2">
+    <name>УчетныйДокументДОПП</name>
+    <synonym>
+      <key>ru</key>
+      <value>Учетный документ ДОПП</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ЗаявлениеОВвозеТоваров</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <choiceParameterLinks>
+      <name>Отбор.Организация</name>
+      <field>InformationRegister.КосвенныеНалогиСведенияИзДОПП.Dimension.Организация</field>
+    </choiceParameterLinks>
+    <choiceParameters>
+      <name>Отбор.ВидОперации</name>
+      <value xsi:type="core:ReferenceValue">
+        <value>Enum.ВидыОперацийВвозТоваровИзЕАЭС.EnumValue.ДОПП</value>
+      </value>
+    </choiceParameters>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="0f7d4138-e442-42e7-b56e-7e8ea8576020">
+    <name>Организация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Организация</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Организации</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="ef2c6408-4bbf-48d9-a0ad-6738f99d6633">
+    <name>КБК</name>
+    <synonym>
+      <key>ru</key>
+      <value>КБК</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>20</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="67ec6d83-9737-42f9-8e13-1aeb693350d1">
+    <name>ДОПП</name>
+    <synonym>
+      <key>ru</key>
+      <value>Регистрационный номер ДОПП</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>13</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

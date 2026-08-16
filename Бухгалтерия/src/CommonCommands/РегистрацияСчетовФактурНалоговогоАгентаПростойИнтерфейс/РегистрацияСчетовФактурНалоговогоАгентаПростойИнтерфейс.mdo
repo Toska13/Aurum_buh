@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonCommand xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5a981d80-2d2b-4c69-a1ab-8cc2184ad5bb">
+  <name>РегистрацияСчетовФактурНалоговогоАгентаПростойИнтерфейс</name>
+  <synonym>
+    <key>ru</key>
+    <value>Счета-фактуры налогового агента</value>
+  </synonym>
+  <group>NavigationPanelOrdinary</group>
+  <representation>Auto</representation>
+</mdclass:CommonCommand>

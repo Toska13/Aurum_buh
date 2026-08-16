@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="6d465eef-eaf8-4c5b-99f6-5710cb29e7dd" extendedConfigurationObject="5a3c9568-12da-48bf-b23d-a2ac70a1731f">
+  <producedTypes>
+    <refType typeId="d3c48fde-d43b-452e-af07-e3c8522e0e07" valueTypeId="27382a36-6513-43e9-9dbe-7355d3c4a0c1"/>
+    <listType typeId="2ae6b74a-b172-4071-86eb-604a6c8dbfc7" valueTypeId="9a3d6e0b-245e-4b11-b64c-84d0404d3c46"/>
+    <managerType typeId="d75cade9-fe60-4c66-a495-e1439c3ef01f" valueTypeId="33f49bdc-565a-448b-ab85-d19e07116e8d"/>
+  </producedTypes>
+  <name>СпособыУчетаМатериаловПоСотрудникам</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="2974d4d2-d579-4ab6-add5-13fb290635db" extendedConfigurationObject="79e2c72e-e2a9-456f-9bbe-5a2d0b4ca957">
+    <name>Расход</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="eac6e739-dd27-49d6-84a9-982ffdc7f83c" extendedConfigurationObject="e1752f62-3082-4fbb-8e33-d3705f64bf34">
+    <name>РасходИОстатки</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

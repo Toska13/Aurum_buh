@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="fc78bb02-668a-46c1-ab48-0ff967708881" extendedConfigurationObject="9aefe145-43f9-4452-9d97-db88e3549b9d">
+  <producedTypes>
+    <objectType typeId="d53848a8-bf90-4f3d-bef3-3c8f5f68e6a7" valueTypeId="70dcffc1-d962-4786-9ef4-eda37e49d4c0"/>
+    <managerType typeId="e6719bbf-5e5f-42ec-a5b4-a1227c18dbf5" valueTypeId="018786b0-76bf-44fb-9bdb-967d645ecd77"/>
+  </producedTypes>
+  <name>РегламентированныйОтчетБухОтчетность</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:ReportExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <templates uuid="4bf30a89-8fd0-40a9-ba40-4fe551a1750f" extendedConfigurationObject="2d0a4ca7-e58e-4718-b76f-791f32913acc">
+    <name>СхемаВыгрузки510</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicTemplateExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <template>Extended</template>
+    </extension>
+  </templates>
+</mdclass:Report>

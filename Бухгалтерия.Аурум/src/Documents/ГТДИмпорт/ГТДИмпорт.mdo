@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="d598ec0f-9f32-49cf-a754-02db96298f59" extendedConfigurationObject="7ff1a77b-071b-49fc-9c6c-00db9135c2c1">
+  <producedTypes>
+    <objectType typeId="f4a26938-2bc3-44ec-9f50-4fbe6a372a7f" valueTypeId="cc97272b-5597-4d18-9992-13eccbee3352"/>
+    <refType typeId="c1df1b9c-7046-4643-8571-0efe7fc92d05" valueTypeId="761e54b9-d729-4d48-b844-4429b37f96b7"/>
+    <selectionType typeId="790b9a87-c0be-4b59-90df-1a084c515565" valueTypeId="4a5fcadb-6122-4f0a-8712-24bfb6557d0e"/>
+    <listType typeId="577eafd0-99bd-48a1-ab0f-6cab1403a0f6" valueTypeId="891a521b-dc0a-4f52-b40b-64192ab64ec9"/>
+    <managerType typeId="9bcfecdd-d5eb-4aea-af2f-3555af156e48" valueTypeId="f348b8f2-97a4-4009-961b-6b3405874c53"/>
+  </producedTypes>
+  <name>ГТДИмпорт</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <forms uuid="7e3c008d-cc16-44a9-a58d-237b3582cf06" extendedConfigurationObject="5c116dcf-3bd7-469f-b536-6b62d797099d">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>

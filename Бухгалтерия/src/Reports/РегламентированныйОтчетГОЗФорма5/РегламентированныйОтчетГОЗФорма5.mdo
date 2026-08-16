@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="62bf6c25-6b05-4613-8a17-0c01bbcdb7a7">
+  <producedTypes>
+    <objectType typeId="85bf7254-c0fe-484b-b085-024e73f1b3c0" valueTypeId="66524c1c-e2d7-4554-b4a0-d20441692a6e"/>
+    <managerType typeId="c62ff30b-02e6-4549-94d9-490eecaf8349" valueTypeId="b810f54a-50de-46ef-acf0-f8ea17722294"/>
+  </producedTypes>
+  <name>РегламентированныйОтчетГОЗФорма5</name>
+  <synonym>
+    <key>ru</key>
+    <value>Форма 5 &quot;Расшифровка затрат на приобретение полуфабрикатов&quot;</value>
+  </synonym>
+  <defaultForm>Report.РегламентированныйОтчетГОЗФорма5.Form.ОсновнаяФорма</defaultForm>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <forms uuid="f456dce5-1613-450b-aa88-7e525f80c953">
+    <name>ОсновнаяФорма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма 5</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="d56be78c-8df4-4243-a829-ac9d3c3ed11d">
+    <name>ФормаОтчета2025Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма 5</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="f190861c-5d9c-44d3-a0b1-7a3caba1789e">
+    <name>ФормаОтчета2025Кв1_ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2025 кв1 форма отчета</value>
+    </synonym>
+  </templates>
+  <templates uuid="d0ccffe5-41d6-4254-8636-c7e011c4b56f">
+    <name>СоставПоказателей2025Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав показателей2025 кв1</value>
+    </synonym>
+  </templates>
+</mdclass:Report>

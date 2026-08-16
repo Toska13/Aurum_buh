@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonCommand xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fa2762a5-f93f-4f6f-a2b3-3efb43ea9ecd">
+  <name>ОткрытьФорму1СОтчетностьНаОтчетахПростойИнтерфейс</name>
+  <synonym>
+    <key>ru</key>
+    <value>Регламентированные отчеты</value>
+  </synonym>
+  <group>CommandGroup.РегламентированнаяОтчетность</group>
+  <representation>Auto</representation>
+</mdclass:CommonCommand>

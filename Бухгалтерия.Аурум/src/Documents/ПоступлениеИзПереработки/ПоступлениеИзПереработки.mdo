@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="778e3c94-3d5b-4a2d-ac8c-174d49113ddf" extendedConfigurationObject="4856e8c8-5fd6-40c7-b8a9-b959f2eca6bb">
+  <producedTypes>
+    <objectType typeId="dd914832-01aa-46ae-8ff6-79c6b9b1a553" valueTypeId="e222224a-ff0e-40af-ad7b-cdf28c0b5a80"/>
+    <refType typeId="aeb2ae93-d55e-49fa-8c7b-47d145b13543" valueTypeId="db2d17e6-bba6-4f69-b46c-8b5e3fee770f"/>
+    <selectionType typeId="3eb17205-f775-48e6-812b-d85fff444012" valueTypeId="05416f91-8a62-494e-9c76-6997faf27339"/>
+    <listType typeId="37bdcabb-cdef-4614-b84c-05f045cc74d9" valueTypeId="58fb61cb-76d0-4b72-a8f1-2efae8341350"/>
+    <managerType typeId="334ca082-c788-419b-925f-e76213c0fa4b" valueTypeId="14b491b5-e38a-49aa-95b7-6f834c7c202b"/>
+  </producedTypes>
+  <name>ПоступлениеИзПереработки</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+    <managerModule>Extended</managerModule>
+  </extension>
+  <forms uuid="03859a5c-6732-4d15-8c63-7ae8b42e6b72" extendedConfigurationObject="0491855a-0262-4564-8996-4cdf2769e0b7">
+    <name>ФормаДокумента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+  <forms uuid="550b95cc-cdec-4124-8c26-12f7398041ba" extendedConfigurationObject="5f0370fd-cc45-4103-9c9b-c7c056fa7166">
+    <name>ФормаСписка</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Document>

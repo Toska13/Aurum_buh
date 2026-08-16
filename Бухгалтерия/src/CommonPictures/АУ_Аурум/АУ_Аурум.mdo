@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonPicture xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b03e9c92-a604-46e3-92d1-c318818b956b">
+  <name>АУ_Аурум</name>
+  <synonym>
+    <key>ru</key>
+    <value>А у аурум</value>
+  </synonym>
+  <transparentPixel>
+    <x>381</x>
+    <y>84</y>
+  </transparentPixel>
+</mdclass:CommonPicture>

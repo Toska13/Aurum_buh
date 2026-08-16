@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2832e306-974f-4256-af3e-34d2d9dc2e74">
+  <producedTypes>
+    <objectType typeId="1dba71cd-b896-4d25-b06e-3b393c687826" valueTypeId="75d9c06a-17b0-4385-8625-07d9b34b2c4b"/>
+    <managerType typeId="8219deb7-426e-47d8-978b-61ed5aad3220" valueTypeId="be352ed9-1639-4309-9008-ed82d64d8cbc"/>
+  </producedTypes>
+  <name>РегламентированныйОтчетГОЗФорма20д</name>
+  <synonym>
+    <key>ru</key>
+    <value>Форма 20 (20д) &quot;Расчет и обоснование прибыли&quot;</value>
+  </synonym>
+  <defaultForm>Report.РегламентированныйОтчетГОЗФорма20д.Form.ОсновнаяФорма</defaultForm>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <forms uuid="416273be-f560-4306-a333-6c45042d6f14">
+    <name>ОсновнаяФорма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма 20 (20д)</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="5532148a-e6f0-4ef9-9ad4-a7fe73ee8004">
+    <name>ФормаОтчета2025Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма 20 (20д)</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="f0fcab8e-ce5d-4452-bf2e-dd01bab54057">
+    <name>ФормаОтчета2025Кв1_ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2025 кв1 форма отчета</value>
+    </synonym>
+  </templates>
+  <templates uuid="f17d96cc-3801-4779-86ec-61afb1509556">
+    <name>СоставПоказателей2025Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав показателей2025 кв1</value>
+    </synonym>
+  </templates>
+</mdclass:Report>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e906a031-52bf-40b6-aa4a-beac38929417">
+  <producedTypes>
+    <managerType typeId="d757df1e-626a-42a1-a601-27aaf43d2435" valueTypeId="d4145d48-ef3e-46a7-897b-7f14523159b5"/>
+    <valueManagerType typeId="a0c75db8-15a9-4ada-8837-903111e6e211" valueTypeId="64f2122b-0dc7-4e3e-8d29-99e3a4c71631"/>
+    <valueKeyType typeId="2bfbf84b-c321-4f6c-9ada-5d52c8246c04" valueTypeId="a07729e3-28ba-4a30-b72c-132114ae4968"/>
+  </producedTypes>
+  <name>ИспользоватьТорговыеПредложения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать торговые предложения</value>
+  </synonym>
+  <type>
+    <types>Boolean</types>
+  </type>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

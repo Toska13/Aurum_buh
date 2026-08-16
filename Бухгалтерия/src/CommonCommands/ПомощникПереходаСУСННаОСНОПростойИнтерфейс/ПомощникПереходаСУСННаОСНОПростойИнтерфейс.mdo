@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonCommand xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6b1ec2e9-1812-4ac3-ab95-27cd4fea571d">
+  <name>ПомощникПереходаСУСННаОСНОПростойИнтерфейс</name>
+  <synonym>
+    <key>ru</key>
+    <value>Помощник перехода с УСН на ОСНО</value>
+  </synonym>
+  <group>NavigationPanelOrdinary</group>
+  <representation>Auto</representation>
+</mdclass:CommonCommand>

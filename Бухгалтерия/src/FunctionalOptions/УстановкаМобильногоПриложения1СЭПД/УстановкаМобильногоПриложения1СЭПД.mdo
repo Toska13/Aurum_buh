@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="1038be14-36ef-4819-978b-a1506fc8cfde">
+  <name>УстановкаМобильногоПриложения1СЭПД</name>
+  <synonym>
+    <key>ru</key>
+    <value>Установка мобильного приложения1 СЭПД</value>
+  </synonym>
+  <location>Constant.ИспользоватьОбменЭД</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>CommonCommand.УстановкаМобильногоПриложения1СЭПД</content>
+</mdclass:FunctionalOption>

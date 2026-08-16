@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="52ae3b33-76a2-4b44-8b87-087aff55ce75">
+  <producedTypes>
+    <objectType typeId="2d9eeedd-6ae2-4274-bfbe-a4cf6bccd895" valueTypeId="659005fa-cef2-4796-9315-3e70ad08845c"/>
+    <refType typeId="141d69cd-93ba-446d-afe7-05780d014ab1" valueTypeId="8682e776-15e8-4076-ae3a-f88e20266ab3"/>
+    <selectionType typeId="308d403b-f53c-49d0-ac9b-be8ed3843fad" valueTypeId="d7190838-0d18-4836-b58b-63fe75637767"/>
+    <listType typeId="1aa2d54b-6166-418d-b54b-88db1e9d29e2" valueTypeId="044865c5-1e38-461e-b1a0-3e0b370f5ad6"/>
+    <managerType typeId="d6608729-1712-43e9-844a-ae6c6bd0e395" valueTypeId="a73b6d59-ffdd-4d13-bca1-f79623012e55"/>
+  </producedTypes>
+  <name>АУ_Объекты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Объекты</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.АУ_Объекты.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.АУ_Объекты.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>150</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

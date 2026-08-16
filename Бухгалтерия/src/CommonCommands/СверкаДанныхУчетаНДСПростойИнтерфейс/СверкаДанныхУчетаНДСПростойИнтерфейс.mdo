@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonCommand xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bb38043d-6111-436b-b60d-40d5f00ec758">
+  <name>СверкаДанныхУчетаНДСПростойИнтерфейс</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сверка данных учета НДС</value>
+  </synonym>
+  <group>CommandGroup.ОтчетыПоНДС</group>
+  <representation>Auto</representation>
+</mdclass:CommonCommand>

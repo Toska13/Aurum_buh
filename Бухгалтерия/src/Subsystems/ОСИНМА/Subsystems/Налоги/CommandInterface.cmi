@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cmi:CommandInterface xmlns:cmi="http://g5.1c.ru/v8/dt/cmi">
+  <commandsVisibility>
+    <visibilityFragments>
+      <command>Document.РегистрацияОплатыОсновныхСредствДляИП.Command.РегистрацияОплатыОСДляИППростойИнтерфейс</command>
+      <visible/>
+    </visibilityFragments>
+    <visibilityFragments>
+      <command>Document.РегистрацияОплатыОсновныхСредствДляУСН.Command.РегистрацияОплатыОСДляУСНПростойИнтерфейс</command>
+      <visible/>
+    </visibilityFragments>
+  </commandsVisibility>
+  <commandsOrder>
+    <orderFragments>
+      <group>NavigationPanelOrdinary</group>
+      <commands>Document.РегистрацияОплатыОсновныхСредствДляУСН.StandardCommand.OpenList</commands>
+      <commands>Document.РегистрацияОплатыОсновныхСредствДляИП.StandardCommand.OpenList</commands>
+      <commands>Document.ОперацияСИнвестиционнымВычетом.StandardCommand.OpenList</commands>
+      <commands>Document.РегистрацияОплатыОсновныхСредствДляИП.Command.РегистрацияОплатыОСДляИППростойИнтерфейс</commands>
+      <commands>Document.РегистрацияОплатыОсновныхСредствДляУСН.Command.РегистрацияОплатыОСДляУСНПростойИнтерфейс</commands>
+    </orderFragments>
+  </commandsOrder>
+</cmi:CommandInterface>

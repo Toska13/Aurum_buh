@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="69f1d339-a77d-43e0-be7b-812352dd4f7e">
+  <producedTypes>
+    <objectType typeId="8d8a96cc-6805-4b25-bf20-a6cf994d30bd" valueTypeId="340ced4d-6461-4ea4-9282-f14957dd36f2"/>
+    <managerType typeId="63f643d7-2d33-464b-abc9-0dce2e2e119f" valueTypeId="8cf4a29f-16b1-40a0-9879-7f5f06dbcd26"/>
+  </producedTypes>
+  <name>ИсправитьДокументыПриИзмененииНастроекСт54НК</name>
+  <synonym>
+    <key>ru</key>
+    <value>Исправить документы при изменении настроек ст54 НК</value>
+  </synonym>
+  <forms uuid="3fc66e3a-7280-49d0-ae0a-d304fcf73dc5">
+    <name>СписокДокументов</name>
+    <synonym>
+      <key>ru</key>
+      <value>Список документов</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+</mdclass:DataProcessor>

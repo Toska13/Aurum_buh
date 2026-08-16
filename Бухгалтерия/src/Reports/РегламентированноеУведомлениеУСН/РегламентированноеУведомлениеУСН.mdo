@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="faef7f7d-652b-4de2-bdf4-d44d5d88e0a8">
+  <producedTypes>
+    <objectType typeId="69d7e195-b4fa-4a83-9f37-a98225f82ad2" valueTypeId="00eebdd0-8327-4531-8304-f5b29ea7aa75"/>
+    <managerType typeId="8389f89c-4c1a-463f-95ac-4d7b2993d237" valueTypeId="a5f55df1-115b-4a77-8267-d518f0b2c97f"/>
+  </producedTypes>
+  <name>РегламентированноеУведомлениеУСН</name>
+  <synonym>
+    <key>ru</key>
+    <value>Уведомление по УСН</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>CommonForm.ИнформацияОНевозможностиОткрытияУведомления</defaultForm>
+  <forms uuid="b30d4e09-4294-41af-a661-c8a1e60e4ed5">
+    <name>Форма2025_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Уведомление по УСН</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="06932838-9852-4f42-83ac-5a6deaf67e15">
+    <name>СпискиВыбора2025_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>списки выбора</value>
+    </synonym>
+  </templates>
+  <templates uuid="41996c6a-f748-45e4-b84e-489b76517402">
+    <name>Титульная_2025_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>экранная форма</value>
+    </synonym>
+  </templates>
+  <templates uuid="ac92550d-7500-4c6f-b835-aca91e75ecc9">
+    <name>СхемаВыгрузкиФорма2025_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>схема выгрузки</value>
+    </synonym>
+  </templates>
+  <templates uuid="1e7234d6-d7b1-4fd0-bd9a-cdc5d295202e">
+    <name>Печать_Форма2025_1_Титульная</name>
+    <synonym>
+      <key>ru</key>
+      <value>печатный бланк</value>
+    </synonym>
+  </templates>
+  <templates uuid="5dd86c8c-fd90-45da-a58b-00d6b5cafc85">
+    <name>Печать_Форма2025_1_Лист2</name>
+    <synonym>
+      <key>ru</key>
+      <value>печатный бланк</value>
+    </synonym>
+  </templates>
+  <templates uuid="01f50fc5-42aa-44c8-9348-0a370670a1ec">
+    <name>TIFF_2025_1</name>
+    <synonym>
+      <key>ru</key>
+      <value>1154004_5.01000_01.tif</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+</mdclass:Report>

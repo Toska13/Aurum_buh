@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="97d91555-1be8-4ee6-a2f8-fff36c79b625">
+  <name>ИспользоватьТорговыеПредложения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Использовать торговые предложения</value>
+  </synonym>
+  <location>Constant.ИспользоватьТорговыеПредложения</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>CommonCommand.ОтчетПубликуемыеТорговыеПредложения</content>
+  <content>CommonCommand.ОткрытьПомощникПубликации</content>
+  <content>CommonCommand.ТорговыеПредложения</content>
+  <content>CommonCommand.ПоступившиеЗаказы</content>
+</mdclass:FunctionalOption>

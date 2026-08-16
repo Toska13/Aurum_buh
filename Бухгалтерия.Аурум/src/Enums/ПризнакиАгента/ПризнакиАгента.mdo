@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="5eddc92d-8e94-410b-8fc5-a3a3eac690c6" extendedConfigurationObject="b997b0b6-26c6-42c8-8c11-06df0d0cb258">
+  <producedTypes>
+    <refType typeId="9559419a-cbce-45f9-bf71-cc4fcbc1b7f4" valueTypeId="26667708-01a0-4b7b-8e5c-5e6dd0795ae5"/>
+    <listType typeId="c85d56be-f741-4d07-b9f0-a4b38c97c7a4" valueTypeId="4347c4e0-92b6-4d1d-8cde-4778b6de921b"/>
+    <managerType typeId="67d30b8a-01ee-4dde-a2fa-3af129e17d54" valueTypeId="45d28064-0562-40fa-b214-ace3b6e6c5c1"/>
+  </producedTypes>
+  <name>ПризнакиАгента</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="e55be4e2-3ad7-407d-8402-a6e02b3c53bc" extendedConfigurationObject="57cb4e1f-060b-4a9f-874b-3b6ada17c3ca">
+    <name>БанковскийПлатежныйАгент</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="e8e37798-e0e7-4c23-ab98-66e7bc469930" extendedConfigurationObject="2be1bc9e-9a3d-4590-92ee-81483bff4e29">
+    <name>ПлатежныйАгент</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="01b63cd8-1d33-43eb-8369-fd56c321dfbb" extendedConfigurationObject="7117d3e4-b8b1-4a6a-b192-c630d7a2dc8b">
+    <name>БанковскийПлатежныйСубагент</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="a699dde9-eb87-4b5e-ab82-971a075171c5" extendedConfigurationObject="ad3698bc-fde5-45fb-9811-12269fa96b60">
+    <name>ПлатежныйСубагент</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

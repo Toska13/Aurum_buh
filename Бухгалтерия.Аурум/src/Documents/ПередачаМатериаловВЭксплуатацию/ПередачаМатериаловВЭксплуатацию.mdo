@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="db5255b8-6db1-470e-b114-51b44a44c549" extendedConfigurationObject="ec7b91dd-ecb6-49dd-9732-cdceb42529e2">
+  <producedTypes>
+    <objectType typeId="ba80c6a0-327c-4deb-b96d-c69f76d0b269" valueTypeId="d8019bc3-4929-4e6a-a324-46ee4f109a51"/>
+    <refType typeId="9c7730a2-2b69-4ed5-baa2-afea34fb9503" valueTypeId="63673c73-72d5-4c04-9f53-f4ea78051fe2"/>
+    <selectionType typeId="b526fa60-a0cd-4773-a39d-ed21b164f2e4" valueTypeId="e6a5d4f1-efbd-460f-8916-cb8d937f36c8"/>
+    <listType typeId="2bf3013d-f406-4e55-aaec-2470565e8c90" valueTypeId="aaf6c00b-1c4b-40a1-8ab3-decbd7dada4a"/>
+    <managerType typeId="94cf8db8-fdb2-4848-8b93-3363c97ed499" valueTypeId="efa745b1-7854-4f53-b64a-b67e486554ea"/>
+  </producedTypes>
+  <name>ПередачаМатериаловВЭксплуатацию</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <managerModule>Extended</managerModule>
+  </extension>
+</mdclass:Document>

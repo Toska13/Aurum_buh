@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="7b7e3e32-a289-4eed-9d87-830b1d22156c" extendedConfigurationObject="0d1becfc-e3b7-438f-b9ce-e331b580bb45">
+  <producedTypes>
+    <objectType typeId="30dded0b-4927-4c21-966d-bb3985399b11" valueTypeId="d044182d-28f4-47ba-85e2-948fa02af091"/>
+    <refType typeId="702242d0-2818-458a-8ee0-4383e2eaf3ce" valueTypeId="39f003c4-b4be-4030-a4d2-a2a1a8914b65"/>
+    <selectionType typeId="875c6638-4122-46db-b151-e9b49d12b3d3" valueTypeId="c277a0b8-a6f1-42c7-bdac-75fe039f4a76"/>
+    <listType typeId="48c19fae-bca7-40d4-ad92-445af1d59104" valueTypeId="636ec4c0-7382-427a-b064-08684be8b18c"/>
+    <managerType typeId="69febdc2-e068-466b-ac37-cf9b0efa96e4" valueTypeId="ae4b885f-5261-4d72-b13a-1e6fa82f53ce"/>
+  </producedTypes>
+  <name>СчетФактураПолученный</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:DocumentExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    <objectModule>Extended</objectModule>
+  </extension>
+</mdclass:Document>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="c7556204-ee64-49ad-aeb7-93d7889cadcb" extendedConfigurationObject="ad9d03be-218c-473e-9134-080d65ca3bf6">
+  <producedTypes>
+    <refType typeId="50de6a01-661a-42d7-b1c6-e29f0d058f48" valueTypeId="1c4619b7-e0bc-4304-b487-c3c1fbb7d851"/>
+    <listType typeId="24c16caa-a920-4511-a9fa-d5f1efc267d0" valueTypeId="a617dd5b-aa71-4ffa-a971-f06e0b20b052"/>
+    <managerType typeId="b0eea9d6-7959-44e8-a023-cdd1903fe337" valueTypeId="d2a01957-bd51-4d10-83d0-c76377be3512"/>
+  </producedTypes>
+  <name>ПорядокПогашенияСтоимостиОС</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="3e982416-f3a1-4c35-a671-f6505304fe3b" extendedConfigurationObject="ed5525e8-f8ae-477f-bf97-e8298d94069c">
+    <name>НачислениеАмортизации</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="8f6245a2-c0e0-4512-836a-99dbfe1d84b5" extendedConfigurationObject="3f9ad32a-7a37-4712-9915-7c1a4028e554">
+    <name>СтоимостьНеПогашается</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

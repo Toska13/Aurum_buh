@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="b87dea33-775a-4fc5-b7ee-59ecfd96ff94" extendedConfigurationObject="b9e5871f-258c-4beb-bed7-481bf362ae45">
+  <producedTypes>
+    <objectType typeId="c218792b-5385-449b-8a6c-b8f90b5930ec" valueTypeId="f9cf3100-ed5d-43b9-8520-4f5624d2bb73"/>
+    <refType typeId="fe15c5ee-a91b-4e94-9484-ad6d1e630049" valueTypeId="bb616475-6d35-4147-814a-0a66f0c89325"/>
+    <selectionType typeId="352c8048-0b5d-482e-8e4c-49ad88c93cc9" valueTypeId="1069fee1-2ac6-4792-8891-78c18b5dff05"/>
+    <listType typeId="2c52ef61-9a08-4979-a7b6-29358e7ab806" valueTypeId="61f6811d-ff09-452c-be99-2b664f400808"/>
+    <managerType typeId="836aa8b2-d734-4c5b-aa17-f6644d237388" valueTypeId="a7525441-0d4e-4d5a-b128-c3435749d53a"/>
+  </producedTypes>
+  <name>ДоговорыКонтрагентов</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <forms uuid="6fecd6f0-39a0-494b-86d9-5455017c786b" extendedConfigurationObject="bae4de2c-0b1c-47e6-829f-89022cd49a5e">
+    <name>ФормаЭлемента</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:BasicFormExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <form>Extended</form>
+    </extension>
+  </forms>
+</mdclass:Catalog>

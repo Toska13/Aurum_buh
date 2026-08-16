@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonCommand xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dcb28e70-cc9e-4bd8-a507-1a1f2a0dba72">
+  <name>ЖурналУчетаСчетовФактурПростойИнтерфейс</name>
+  <synonym>
+    <key>ru</key>
+    <value>Журнал учета счетов-фактур</value>
+  </synonym>
+  <group>NavigationPanelOrdinary</group>
+  <representation>Auto</representation>
+</mdclass:CommonCommand>

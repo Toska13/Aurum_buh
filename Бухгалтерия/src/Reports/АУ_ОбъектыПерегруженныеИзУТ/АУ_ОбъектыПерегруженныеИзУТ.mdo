@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="80d264b8-f071-48ce-8726-441536e3dd08">
+  <producedTypes>
+    <objectType typeId="5f59c4fb-e31b-4875-b7fe-22d0750a3f4f" valueTypeId="e934ef32-d2c9-45cf-98ea-2453cccedfcf"/>
+    <managerType typeId="aafcbcf4-24a8-4890-a6b5-54200b225e55" valueTypeId="17cd8f56-49a5-49bb-a65b-24c9ad8a4825"/>
+  </producedTypes>
+  <name>АУ_ОбъектыПерегруженныеИзУТ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Объекты перегруженные из УТ</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>Report.АУ_ОбъектыПерегруженныеИзУТ.Form.ФормаОтчета</defaultForm>
+  <mainDataCompositionSchema>Report.АУ_ОбъектыПерегруженныеИзУТ.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <variantsStorage>SettingsStorage.ХранилищеВариантовОтчетов</variantsStorage>
+  <forms uuid="ca71428b-4eb5-4033-93af-9de1a756b3fe">
+    <name>ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="117b198c-011e-43c7-be51-dcbc4eaaed06">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="01560c67-0ea9-45f2-b709-0a243cad49b0">
+  <producedTypes>
+    <refType typeId="884146d0-be50-4e12-916b-93fe4af82555" valueTypeId="98570505-531a-4129-95ff-7bb4cc71065b"/>
+    <listType typeId="58d3b98f-9c3a-4ab5-b206-bd36b0062dd5" valueTypeId="966f7b00-bca9-4b82-bbc5-5f1fd7548b3a"/>
+    <managerType typeId="58f1228d-149f-4db8-af3f-b6b853e9b054" valueTypeId="5a76c391-86c6-4c29-afa4-303c45740140"/>
+  </producedTypes>
+  <name>ПричиныИсключенияИзПубликацииТорговогоПредложения</name>
+  <synonym>
+    <key>ru</key>
+    <value>Причины исключения из публикации торгового предложения</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="9de856f9-d8e9-4d42-8e98-276ed852cc23">
+    <name>НеУказанаЦена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Не указана цена</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

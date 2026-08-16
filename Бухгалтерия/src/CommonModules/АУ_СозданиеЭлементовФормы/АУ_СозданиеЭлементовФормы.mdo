@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b25e0019-64aa-47da-afce-2aa494ae0f80">
+  <name>АУ_СозданиеЭлементовФормы</name>
+  <synonym>
+    <key>ru</key>
+    <value>Создание элементов формы</value>
+  </synonym>
+  <server>true</server>
+</mdclass:CommonModule>

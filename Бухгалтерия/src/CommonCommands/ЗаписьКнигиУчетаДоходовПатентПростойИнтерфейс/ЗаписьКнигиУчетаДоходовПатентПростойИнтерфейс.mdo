@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonCommand xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c6cca263-3b10-40bc-9b34-013c2d86f0d0">
+  <name>ЗаписьКнигиУчетаДоходовПатентПростойИнтерфейс</name>
+  <synonym>
+    <key>ru</key>
+    <value>Записи книги доходов по патенту</value>
+  </synonym>
+  <group>NavigationPanelOrdinary</group>
+  <representation>Auto</representation>
+</mdclass:CommonCommand>

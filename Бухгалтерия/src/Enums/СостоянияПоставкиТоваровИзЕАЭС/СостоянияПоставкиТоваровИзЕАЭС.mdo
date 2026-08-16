@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="db301822-822e-4f7a-871b-7cf3d970165e">
+  <producedTypes>
+    <refType typeId="3423705e-21a3-4a15-8adf-adf447931e1f" valueTypeId="5d680005-da84-4640-9329-0fbb15316bd0"/>
+    <listType typeId="ae394c7f-6f69-453b-8bb8-44d4141ce3ff" valueTypeId="012b3545-db46-46d7-abac-05e09c7b58c1"/>
+    <managerType typeId="05e5cd27-5eba-4737-850f-4b89f70d377e" valueTypeId="5efece63-b846-461c-b031-a68a0dc54bbb"/>
+  </producedTypes>
+  <name>СостоянияПоставкиТоваровИзЕАЭС</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояния поставки товаров из ЕАЭС</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="48954210-def6-4471-b238-bcf200ed575a">
+    <name>Завершена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Завершена</value>
+    </synonym>
+    <comment>Товары ввезены</comment>
+  </enumValues>
+  <enumValues uuid="90b63767-b0ad-4428-ad3e-85d81d5409b7">
+    <name>Ожидается</name>
+    <synonym>
+      <key>ru</key>
+      <value>Ожидается</value>
+    </synonym>
+    <comment>Ожидается ввоз товаров</comment>
+  </enumValues>
+  <enumValues uuid="fbc3db90-a17d-49ba-8ef3-60c8a06d5bb6">
+    <name>Отменена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отменена</value>
+    </synonym>
+    <comment>Отмена поставки</comment>
+  </enumValues>
+  <enumValues uuid="cb0e45b8-99eb-4e0a-a24f-a3b1df5a68dc">
+    <name>Продолжается</name>
+    <synonym>
+      <key>ru</key>
+      <value>Продолжается</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

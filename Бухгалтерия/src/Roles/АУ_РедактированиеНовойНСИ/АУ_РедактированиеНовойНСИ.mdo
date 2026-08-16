@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Role xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b0e49766-8dcd-4eb9-a5e8-fcc12cb0f192">
+  <name>АУ_РедактированиеНовойНСИ</name>
+  <synonym>
+    <key>ru</key>
+    <value>Редактирование новой НСИ (Аурум)</value>
+  </synonym>
+</mdclass:Role>

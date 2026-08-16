@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="7829fa2a-e211-40ae-ba6f-754b69aad9a8" extendedConfigurationObject="d0c6c709-2df2-4651-a365-c2370ae787b9">
+  <producedTypes>
+    <refType typeId="8eb234be-cf96-4c49-bc7c-c49c9003008d" valueTypeId="230d9ab8-4e29-470e-a2e9-cd71e68b9926"/>
+    <listType typeId="b868c46f-2fa2-4e60-b341-7259ff960adb" valueTypeId="93539f5d-5ecb-4340-8d08-6f2c6c3c36db"/>
+    <managerType typeId="262d6596-76c3-4354-825e-8e6babcb00ed" valueTypeId="959a45ed-1121-4214-bc87-6d6ea0e1205f"/>
+  </producedTypes>
+  <name>МетодыНачисленияАмортизации</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:EnumExtension">
+    <extendedConfigurationObject>Checked</extendedConfigurationObject>
+  </extension>
+  <enumValues uuid="aa2c5c28-5826-47a6-9fbf-d172a593b9fc" extendedConfigurationObject="61451847-1ff6-419c-b2cb-0ea7da30e87f">
+    <name>Линейный</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+  <enumValues uuid="17bcd899-aab5-4e7e-b97a-656621614779" extendedConfigurationObject="57c9de35-b4a5-49b5-97a2-889d085ad89d">
+    <name>ПоЕНАОФ</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:MdObjectExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+    </extension>
+  </enumValues>
+</mdclass:Enum>

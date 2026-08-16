@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fb5c867d-0a1e-4672-9866-7620baa77a65">
+  <producedTypes>
+    <objectType typeId="630b0627-5864-49cf-9556-eb3e00890f33" valueTypeId="3807859d-9b26-48df-adde-26f79fc57907"/>
+    <managerType typeId="7291c619-7a9a-4e6b-9ece-233fe51685a2" valueTypeId="87087c5e-ec45-46b6-8b70-ee10559ce55a"/>
+  </producedTypes>
+  <name>АУ_ЗадолженностьСПоследнейДатой</name>
+  <synonym>
+    <key>ru</key>
+    <value>Задолженность с последней датой</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.АУ_ЗадолженностьСПоследнейДатой.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="9d6195dd-aca8-48d0-a8a1-37d1dd317620">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

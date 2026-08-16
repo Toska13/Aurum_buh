@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="82231fca-1227-48e0-84e2-bcc81a58466a">
+  <name>СервисГлавбухАудит</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сервис Главбух: Аудит</value>
+  </synonym>
+  <comment>http://audit.glavbukh.ru </comment>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:ConfigurationExtension">
+    <managedApplicationModule>Extended</managedApplicationModule>
+    <commandInterface>Extended</commandInterface>
+    <mainSectionCommandInterface>Extended</mainSectionCommandInterface>
+  </extension>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="95418ecf-6994-4f1a-ad86-1617d845a929"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="36fb8403-2736-4f88-87b4-c75c7b417520"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="80fd1908-30bd-4673-8c89-54dd103b999c"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="08a8b154-0833-4f8b-bdf7-efa663b51908"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="7196d741-060d-43ee-9e75-265e29983663"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="5fb32e23-2441-4941-b55b-41870d53a2d2"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="0bb0aab6-4033-4f42-94d5-f19aa1a0e8a0"/>
+  <keepMappingToExtendedConfigurationObjectsByIDs>true</keepMappingToExtendedConfigurationObjectsByIDs>
+  <namePrefix>Аудит_</namePrefix>
+  <configurationExtensionCompatibilityMode>8.3.12</configurationExtensionCompatibilityMode>
+  <configurationExtensionPurpose>AddOn</configurationExtensionPurpose>
+  <scriptVariant>Russian</scriptVariant>
+  <vendor>Актион</vendor>
+  <version>1.2.026-24.11.2023</version>
+  <languages uuid="249c4d4e-c939-4d5d-99d9-318d6bafa901">
+    <name>Русский</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:LanguageExtension">
+      <languageCode>Checked</languageCode>
+    </extension>
+    <languageCode>ru</languageCode>
+  </languages>
+  <subsystems>Subsystem.Аудит_ГлавбухАудит</subsystems>
+  <commonPictures>CommonPicture.Аудит_Аудит</commonPictures>
+  <commonCommands>CommonCommand.Аудит_НастройкаУдаление</commonCommands>
+  <commonCommands>CommonCommand.Аудит_Осервисе</commonCommands>
+  <commonCommands>CommonCommand.Аудит_Описание</commonCommands>
+  <commandGroups>CommandGroup.Аудит_ГлавбухАудит</commandGroups>
+  <catalogs>Catalog.Организации</catalogs>
+  <dataProcessors>DataProcessor.Аудит_ГлавбухАудит</dataProcessors>
+</mdclass:Configuration>

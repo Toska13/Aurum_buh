@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonCommand xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="499a2cf3-5dea-4a99-bdeb-071df09c7513">
+  <name>НачисленияАУСН</name>
+  <synonym>
+    <key>ru</key>
+    <value>Начисления АУСН</value>
+  </synonym>
+  <group>NavigationPanelOrdinary</group>
+  <representation>Auto</representation>
+</mdclass:CommonCommand>

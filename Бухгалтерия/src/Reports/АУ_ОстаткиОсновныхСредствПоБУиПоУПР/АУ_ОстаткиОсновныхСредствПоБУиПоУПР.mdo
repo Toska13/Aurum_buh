@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b981381e-52d9-4cb4-9727-928eb3321883">
+  <producedTypes>
+    <objectType typeId="f3902939-8718-4418-b8b4-458302c2a788" valueTypeId="10acdba3-136e-4836-a20c-1d58e4529d01"/>
+    <managerType typeId="488ade9a-1d88-419e-be8a-f22db3f02151" valueTypeId="660d1f97-bc6e-4e94-a23e-885b92ce8df9"/>
+  </producedTypes>
+  <name>АУ_ОстаткиОсновныхСредствПоБУиПоУПР</name>
+  <synonym>
+    <key>ru</key>
+    <value>Остатки основных средств по БУХ и по УПР</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.АУ_ОстаткиОсновныхСредствПоБУиПоУПР.Template.ОсновнаяСхемаКомпоновкиДанных</mainDataCompositionSchema>
+  <templates uuid="ea6b0a64-9a2a-4eb3-84b6-59188f247f7b">
+    <name>ОсновнаяСхемаКомпоновкиДанных</name>
+    <synonym>
+      <key>ru</key>
+      <value>Основная схема компоновки данных</value>
+    </synonym>
+    <templateType>DataCompositionSchema</templateType>
+  </templates>
+</mdclass:Report>

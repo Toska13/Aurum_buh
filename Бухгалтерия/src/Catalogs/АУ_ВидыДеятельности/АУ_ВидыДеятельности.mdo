@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="411c3555-fae8-4d8c-8c83-81c26eba31fc">
+  <producedTypes>
+    <objectType typeId="4d31eb75-a977-4bfc-941c-e8f56ab13b6e" valueTypeId="dbdedff9-8b8e-4b2d-997d-d5d7b52110c7"/>
+    <refType typeId="bf73af08-1d0b-4f4d-a61a-c67bddb5950d" valueTypeId="b85c9d98-03f8-40ae-a9d3-707a3ea39977"/>
+    <selectionType typeId="a98603f5-4176-457e-9011-50fd739e9d19" valueTypeId="71a42a97-8e85-45b0-95ff-7709ae2d84e1"/>
+    <listType typeId="ee5c44a5-73cf-41de-b7b3-27c02fecce7a" valueTypeId="8c04e205-36fc-47e9-ab8c-d62b17c70dc1"/>
+    <managerType typeId="a936ab45-fab4-4cce-bef9-9110d809b6bd" valueTypeId="3897b3ef-1ef4-4ea6-a63b-1c18da4fac9f"/>
+  </producedTypes>
+  <name>АУ_ВидыДеятельности</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды деятельности</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.АУ_ВидыДеятельности.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.АУ_ВидыДеятельности.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>100</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
