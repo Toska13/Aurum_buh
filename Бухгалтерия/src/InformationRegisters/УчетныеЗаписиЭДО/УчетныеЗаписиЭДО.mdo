@@ -478,6 +478,24 @@
     <dataHistory>Use</dataHistory>
     <fillValue xsi:type="core:StringValue"/>
   </resources>
+  <resources uuid="4775d6d4-d33d-48e1-ad84-eb97bb2065d4">
+    <name>КодыТиповДокументовКОбмену</name>
+    <synonym>
+      <key>ru</key>
+      <value>Коды типов документов к обмену</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>150</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
   <attributes uuid="1b5ca481-99dc-475b-a0e6-39546f2c2169">
     <name>НазначениеУчетнойЗаписи</name>
     <synonym>

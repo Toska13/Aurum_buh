@@ -219,6 +219,10 @@
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Владелец</name>
+        <field>-8</field>
+      </choiceParameterLinks>
       <fillValue xsi:type="core:UndefinedValue"/>
     </attributes>
     <attributes uuid="0b574b96-c4fd-40d6-b43e-504299872064">

@@ -408,6 +408,25 @@
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
+    <choiceParameterLinks>
+      <name>Отбор.НачалоПериодаПримененияОтбора</name>
+      <changeMode>DontChange</changeMode>
+      <field>0:404137cf-3a3c-402a-9912-2b8d88893e01</field>
+    </choiceParameterLinks>
+    <choiceParameterLinks>
+      <name>Отбор.ОкончаниеПериодаПримененияОтбора</name>
+      <changeMode>DontChange</changeMode>
+      <field>0:dff62179-1688-4f8a-99fe-dda3a44aa947</field>
+    </choiceParameterLinks>
+    <choiceParameterLinks>
+      <name>Отбор.ТекущаяОрганизация</name>
+      <field>0:3081e19e-b3d7-4df9-8120-12a7acdd7929</field>
+    </choiceParameterLinks>
+    <choiceParameterLinks>
+      <name>Отбор.МесяцПримененияОтбора</name>
+      <changeMode>DontChange</changeMode>
+      <field>0:a2e5758f-168e-42a1-923b-c649fb12af5d</field>
+    </choiceParameterLinks>
     <choiceParameters>
       <name>Отбор.ОсновноеРабочееМестоВОрганизации</name>
       <value xsi:type="core:BooleanValue">

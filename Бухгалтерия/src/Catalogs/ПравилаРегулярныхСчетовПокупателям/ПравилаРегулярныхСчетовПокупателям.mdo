@@ -136,7 +136,9 @@
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillChecking>ShowError</fillChecking>
     <fillFromFillingValue>true</fillFromFillingValue>
-    <fillValue xsi:type="core:ReferenceValue"/>
+    <fillValue xsi:type="core:ReferenceValue">
+      <value>3a556466-1937-41a4-baea-b513864373ed.8edf2d8c-4dc2-49fc-bfbc-891f3b95dce9</value>
+    </fillValue>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>

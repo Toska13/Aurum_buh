@@ -2116,34 +2116,34 @@
     </navigationPanel>
     <commandBar>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:beaaa5ef-f76c-4dc8-9dd0-d6b920d3deec</command>
         <group>FormCommandBarImportant</group>
         <index>0</index>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:9ebf4937-b1c9-48cd-8a4c-530030ad33f3</command>
         <group>CommandGroup.Печать</group>
         <index>3</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:f2f6ff33-c565-4644-9ad8-e01a82ab12e0</command>
         <group>CommandGroup.Печать</group>
         <index>1</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:2baf6d7a-12ed-4f22-ad96-92bb31b747ff</command>
         <group>CommandGroup.Печать</group>
         <index>4</index>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:f2f79179-0374-4086-a46a-38a46a1af6a2</command>
         <group>CommandGroup.Печать</group>
         <index>0</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:789f01e4-4517-4f05-b4ff-787cc03f6a16</command>
         <group>CommandGroup.Печать</group>
         <index>2</index>
       </cmiFragmentRecord>

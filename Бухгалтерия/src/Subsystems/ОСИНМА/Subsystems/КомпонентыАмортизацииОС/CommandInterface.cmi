@@ -2,6 +2,10 @@
 <cmi:CommandInterface xmlns:cmi="http://g5.1c.ru/v8/dt/cmi">
   <commandsVisibility>
     <visibilityFragments>
+      <command>0:8fd4d6db-3650-49d2-bb76-f56bb16bbc69</command>
+      <visible/>
+    </visibilityFragments>
+    <visibilityFragments>
       <command>Report.КомпонентыАмортизацииОС.StandardCommand.Open</command>
       <visible>
         <common>true</common>

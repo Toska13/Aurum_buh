@@ -3129,7 +3129,7 @@
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:11980390-41bd-4b67-89c6-973ed37e0575</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
@@ -3141,7 +3141,7 @@
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:923f95ad-c715-4886-8506-aa5a74f6f28f</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
@@ -3193,7 +3193,7 @@
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:e7d51ada-f286-4519-bfae-ece95dd4d7b0</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
@@ -3217,7 +3217,7 @@
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:a54b0b7a-f743-4ad0-824a-07d250a9e63d</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
@@ -3225,7 +3225,7 @@
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:0aedbc93-0344-44df-85c3-dd00a9e63c2f</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
@@ -3321,11 +3321,11 @@
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:7b81d4b8-f92c-43d0-85bd-2ef52056a663</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>5:2d2bc347-0284-4f32-81e1-1e20f808c858</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
@@ -3355,11 +3355,11 @@
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:690364d4-0388-4b1a-9bb5-d0ca66a35191</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:edf07355-1955-40b8-b2d7-34bf03225dbc</command>
         <userVisible/>
       </cmiFragmentRecord>
     </navigationPanel>
@@ -3405,11 +3405,11 @@
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:af52c39a-b5e0-4f09-aa3b-eece8157aeab</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:2baf6d7a-12ed-4f22-ad96-92bb31b747ff</command>
         <userVisible/>
       </cmiFragmentRecord>
     </commandBar>

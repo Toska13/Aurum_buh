@@ -1,6 +1,41 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <form:Form xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:form="http://g5.1c.ru/v8/dt/form">
   <items xsi:type="form:FormGroup">
+    <name>ИнформационнаяПанельБРО</name>
+    <id>182</id>
+    <visible>true</visible>
+    <enabled>true</enabled>
+    <userVisible>
+      <common>true</common>
+    </userVisible>
+    <title>
+      <key>ru</key>
+      <value>Информационная панель БРО</value>
+    </title>
+    <toolTip>
+      <key>ru</key>
+      <value>Информационная панель БРО</value>
+    </toolTip>
+    <extendedTooltip>
+      <name>ИнформационнаяПанельБРОРасширеннаяПодсказка</name>
+      <id>183</id>
+      <type>Label</type>
+      <autoMaxWidth>true</autoMaxWidth>
+      <autoMaxHeight>true</autoMaxHeight>
+      <extInfo xsi:type="form:LabelDecorationExtInfo">
+        <horizontalAlign>Left</horizontalAlign>
+      </extInfo>
+    </extendedTooltip>
+    <type>UsualGroup</type>
+    <extInfo xsi:type="form:UsualGroupExtInfo">
+      <group>AlwaysHorizontal</group>
+      <showLeftMargin>true</showLeftMargin>
+      <united>true</united>
+      <throughAlign>Auto</throughAlign>
+      <currentRowUse>Auto</currentRowUse>
+    </extInfo>
+  </items>
+  <items xsi:type="form:FormGroup">
     <name>СписокКомпоновщикНастроекПользовательскиеНастройки</name>
     <id>1</id>
     <visible>true</visible>
@@ -74,10 +109,6 @@
       <items xsi:type="form:Button">
         <name>ПолучитьНовыеСообщения</name>
         <id>160</id>
-        <title>
-          <key>ru</key>
-          <value>Получить из ФСС</value>
-        </title>
         <visible>true</visible>
         <enabled>true</enabled>
         <userVisible>
@@ -104,10 +135,6 @@
       <items xsi:type="form:Button">
         <name>ПолучитьСообщенияЗаПериод</name>
         <id>172</id>
-        <title>
-          <key>ru</key>
-          <value>Получить сообщения за период</value>
-        </title>
         <visible>true</visible>
         <enabled>true</enabled>
         <userVisible>
@@ -2096,12 +2123,12 @@
     </rowPictureDataPath>
     <extInfo xsi:type="form:DynamicListTableExtInfo">
       <handlers>
-        <event>BeforeLoadUserSettingsAtServer</event>
-        <name>СписокПередЗагрузкойПользовательскихНастроекНаСервере</name>
+        <event>OnLoadUserSettingsAtServer</event>
+        <name>СписокПриЗагрузкеПользовательскихНастроекНаСервере</name>
       </handlers>
       <handlers>
-        <event>OnUpdateUserSettingSetAtServer</event>
-        <name>СписокПриОбновленииСоставаПользовательскихНастроекНаСервере</name>
+        <event>OnSaveUserSettingsAtServer</event>
+        <name>СписокПриСохраненииПользовательскихНастроекНаСервере</name>
       </handlers>
       <autoRefreshPeriod>60</autoRefreshPeriod>
       <period>
@@ -2122,6 +2149,10 @@
   <handlers>
     <event>NotificationProcessing</event>
     <name>ОбработкаОповещения</name>
+  </handlers>
+  <handlers>
+    <event>OnLoadDataFromSettingsAtServer</event>
+    <name>ПриЗагрузкеДанныхИзНастроекНаСервере</name>
   </handlers>
   <handlers>
     <event>OnCreateAtServer</event>
@@ -2315,7 +2346,7 @@
     <name>ОткрытьВходящийЗапросФСС</name>
     <title>
       <key>ru</key>
-      <value>Входящий запрос ФСС</value>
+      <value>Входящий запрос</value>
     </title>
     <id>5</id>
     <toolTip>
@@ -2336,12 +2367,12 @@
     <name>ОткрытьОтветНаЗапросФСС</name>
     <title>
       <key>ru</key>
-      <value>Ответ на запрос ФСС</value>
+      <value>Ответ на запрос</value>
     </title>
     <id>6</id>
     <toolTip>
       <key>ru</key>
-      <value>Открыть ответ на запрос ФСС</value>
+      <value>Открыть ответ на запрос</value>
     </toolTip>
     <use>
       <common>true</common>

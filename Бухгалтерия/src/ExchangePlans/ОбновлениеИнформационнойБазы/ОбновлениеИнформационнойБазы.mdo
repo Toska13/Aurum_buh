@@ -1058,6 +1058,9 @@
     <mdObject>InformationRegister.СервисСверкиРасчетовОчередьЗапросов</mdObject>
   </content>
   <content>
+    <mdObject>InformationRegister.СобытияЭксплуатацииТСПИоТ</mdObject>
+  </content>
+  <content>
     <mdObject>Catalog.НазначенияИспользованияНоменклатуры</mdObject>
   </content>
   <content>
@@ -2711,6 +2714,9 @@
     <mdObject>Constant.ВестиУчетПоДоговорам</mdObject>
   </content>
   <content>
+    <mdObject>InformationRegister.ДанныеВоинскогоУчетаОрганизаций</mdObject>
+  </content>
+  <content>
     <mdObject>Document.УдалитьРасчетЕСН</mdObject>
   </content>
   <content>
@@ -2802,6 +2808,9 @@
   </content>
   <content>
     <mdObject>InformationRegister.ПлатежныеДокументыПеречисленияЗарплаты</mdObject>
+  </content>
+  <content>
+    <mdObject>InformationRegister.Отчетность24БРОЗапросы</mdObject>
   </content>
   <content>
     <mdObject>InformationRegister.СтруктураСтоимостиЗапасов</mdObject>
@@ -3128,6 +3137,9 @@
     <mdObject>InformationRegister.УсловияДоговораГПХ</mdObject>
   </content>
   <content>
+    <mdObject>Catalog.ПоступлениеИзПереработкиПрисоединенныеФайлы</mdObject>
+  </content>
+  <content>
     <mdObject>InformationRegister.СредняяЗарплатаПоРегионамИОКВЭД</mdObject>
   </content>
   <content>
@@ -3299,6 +3311,9 @@
     <mdObject>InformationRegister.ОтложенноеОткрытиеЛицевыхСчетовСотрудников</mdObject>
   </content>
   <content>
+    <mdObject>Constant.СекретШиныОтчетности</mdObject>
+  </content>
+  <content>
     <mdObject>InformationRegister.СчетчикСобытийОценкаПриложения</mdObject>
   </content>
   <content>
@@ -3321,6 +3336,9 @@
   </content>
   <content>
     <mdObject>Document.РасходыПредпринимателя</mdObject>
+  </content>
+  <content>
+    <mdObject>Constant.КлиентШиныОтчетности</mdObject>
   </content>
   <content>
     <mdObject>Document.ФормированиеЗаписейКнигиПокупок</mdObject>
@@ -5087,6 +5105,9 @@
     <mdObject>InformationRegister.СклоненияПредставленийОбъектов</mdObject>
   </content>
   <content>
+    <mdObject>InformationRegister.Отчетность24БРОСоответствиеСсылок</mdObject>
+  </content>
+  <content>
     <mdObject>Catalog.Справки2ЕГАИС</mdObject>
   </content>
   <content>
@@ -5106,6 +5127,9 @@
   </content>
   <content>
     <mdObject>InformationRegister.ПубличныеИдентификаторыСинхронизируемыхОбъектов</mdObject>
+  </content>
+  <content>
+    <mdObject>Document.ЭлектроннаяЭкспедиторскаяРасписка</mdObject>
   </content>
   <content>
     <mdObject>InformationRegister.СправочникиШаблоновОтчетовСтатистики</mdObject>
@@ -5391,6 +5415,9 @@
   </content>
   <content>
     <mdObject>InformationRegister.РасчетОтложенногоНалога</mdObject>
+  </content>
+  <content>
+    <mdObject>InformationRegister.Отчетность24БРОНастройкиПодтверждения</mdObject>
   </content>
   <content>
     <mdObject>Constant.АдресСервисаНаправленийСдачиОтчетности</mdObject>
@@ -6869,6 +6896,9 @@
     <mdObject>Document.ПриказОПрекращенииБронирования</mdObject>
   </content>
   <content>
+    <mdObject>InformationRegister.Отчетность24БРОПодключения</mdObject>
+  </content>
+  <content>
     <mdObject>Constant.НастройкиОбменаВЕТИС</mdObject>
   </content>
   <content>
@@ -7232,6 +7262,9 @@
     <mdObject>InformationRegister.ДокументыСОшибкамиПроверкиКонтрагентов</mdObject>
   </content>
   <content>
+    <mdObject>InformationRegister.Отчетность24БРООграниченияПоОрганизациям</mdObject>
+  </content>
+  <content>
     <mdObject>InformationRegister.УдалитьИдентификаторыОплатыSWiP</mdObject>
   </content>
   <content>
@@ -7277,6 +7310,9 @@
     <mdObject>Catalog.ЗначенияСвойствОбъектов</mdObject>
   </content>
   <content>
+    <mdObject>InformationRegister.АутентификацияПользователяПИоТ</mdObject>
+  </content>
+  <content>
     <mdObject>InformationRegister.ОчередьРегламентныхОпераций</mdObject>
   </content>
   <content>
@@ -7320,6 +7356,9 @@
   </content>
   <content>
     <mdObject>Catalog.ОбщиеНастройкиАвторизацииИнтернетСервисов</mdObject>
+  </content>
+  <content>
+    <mdObject>Document.УведомлениеОбОтсутствииОтветаСЭДО</mdObject>
   </content>
   <content>
     <mdObject>InformationRegister.СтатусыОформленияКРасчетуИС</mdObject>
@@ -7722,6 +7761,9 @@
   </content>
   <content>
     <mdObject>InformationRegister.МетодыОпределенияПрямыхРасходовПроизводстваВНУ</mdObject>
+  </content>
+  <content>
+    <mdObject>Document.ЭлектроннаяCкладскаяРасписка</mdObject>
   </content>
   <content>
     <mdObject>Constant.ИспользоватьРазделениеДокументовПоОтветственнымЭДО</mdObject>
@@ -8370,6 +8412,9 @@
   </content>
   <content>
     <mdObject>Catalog.РегистрацияТрудовойДеятельностиПрисоединенныеФайлы</mdObject>
+  </content>
+  <content>
+    <mdObject>Document.ЭлектронноеПоручениеЭкспедитору</mdObject>
   </content>
   <content>
     <mdObject>Constant.ИспользоватьФискальныйРегистратор</mdObject>
@@ -9167,6 +9212,9 @@
     <mdObject>Document.ВедомостьНаВыплатуЗарплаты</mdObject>
   </content>
   <content>
+    <mdObject>Catalog.УведомлениеОбОтсутствииОтветаСЭДОПрисоединенныеФайлы</mdObject>
+  </content>
+  <content>
     <mdObject>Catalog.ИсторияПроверкиИКорректировкиДанных</mdObject>
   </content>
   <content>
@@ -9437,6 +9485,9 @@
     <mdObject>Document.УдалитьУвольнениеИзОрганизаций</mdObject>
   </content>
   <content>
+    <mdObject>InformationRegister.ЗагруженныеБанковскиеВыписки</mdObject>
+  </content>
+  <content>
     <mdObject>InformationRegister.ДомаЗданияСтроения</mdObject>
   </content>
   <content>
@@ -9525,6 +9576,9 @@
   </content>
   <content>
     <mdObject>InformationRegister.ОплатаВедомостейНаВыплатуЗарплаты</mdObject>
+  </content>
+  <content>
+    <mdObject>InformationRegister.ОперацииЗагруженныхБанковскихВыписок</mdObject>
   </content>
   <content>
     <mdObject>Catalog.УдалитьЭлектронныеПредставленияРегламентированныхОтчетов</mdObject>
@@ -10100,6 +10154,9 @@
     <mdObject>Document.ПлатежнаяСсылкаСБП</mdObject>
   </content>
   <content>
+    <mdObject>Constant.СуществуетВнутреннийТСПИоТ</mdObject>
+  </content>
+  <content>
     <mdObject>Document.ТТНВходящаяЕГАИС</mdObject>
   </content>
   <content>
@@ -10272,6 +10329,9 @@
   </content>
   <content>
     <mdObject>Constant.ПараметрыПереходаСРедакции20</mdObject>
+  </content>
+  <content>
+    <mdObject>InformationRegister.Отчетность24БРОПараметрыШины</mdObject>
   </content>
   <content>
     <mdObject>InformationRegister.АктивностьСеансовПользователей</mdObject>
@@ -10472,6 +10532,9 @@
     <mdObject>Constant.ИспользоватьДатуНачалаЗадач</mdObject>
   </content>
   <content>
+    <mdObject>Catalog.ДоверенностьПрисоединенныеФайлы</mdObject>
+  </content>
+  <content>
     <mdObject>InformationRegister.МестаПримененияЭлементовКонструктораВидовПродукцииИС</mdObject>
   </content>
   <content>
@@ -10567,6 +10630,21 @@
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
+  <attributes uuid="8583ca82-a4f5-4f2a-9b9a-7807b4560e85">
+    <name>Временная</name>
+    <synonym>
+      <key>ru</key>
+      <value>Временная</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
   <attributes uuid="5371672a-c8e0-4c12-834e-f23dd885b49a">
     <name>Очередь</name>
     <synonym>
@@ -10578,21 +10656,6 @@
       <numberQualifiers>
         <precision>10</precision>
       </numberQualifiers>
-    </type>
-    <minValue xsi:type="core:UndefinedValue"/>
-    <maxValue xsi:type="core:UndefinedValue"/>
-    <fillValue xsi:type="core:UndefinedValue"/>
-    <fullTextSearch>Use</fullTextSearch>
-    <dataHistory>Use</dataHistory>
-  </attributes>
-  <attributes uuid="8583ca82-a4f5-4f2a-9b9a-7807b4560e85">
-    <name>Временная</name>
-    <synonym>
-      <key>ru</key>
-      <value>Временная</value>
-    </synonym>
-    <type>
-      <types>Boolean</types>
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>

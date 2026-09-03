@@ -467,6 +467,10 @@
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Организация</name>
+        <field>0:ef9be3f9-28d3-435c-a717-17644235a408</field>
+      </choiceParameterLinks>
       <fillValue xsi:type="core:UndefinedValue"/>
     </attributes>
   </tabularSections>
@@ -1731,6 +1735,10 @@
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Организация</name>
+        <field>0:ef9be3f9-28d3-435c-a717-17644235a408</field>
+      </choiceParameterLinks>
       <fillValue xsi:type="core:UndefinedValue"/>
     </attributes>
     <attributes uuid="8d60d2b3-27cd-4f7a-8278-45ce0b3b039a">
@@ -2668,6 +2676,10 @@
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Организация</name>
+        <field>0:ef9be3f9-28d3-435c-a717-17644235a408</field>
+      </choiceParameterLinks>
       <fillValue xsi:type="core:UndefinedValue"/>
     </attributes>
     <attributes uuid="8b5219a7-fe13-4454-976c-77d5daee159c">
@@ -2958,6 +2970,10 @@
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
       <choiceParameterLinks>
+        <name>Отбор.Организация</name>
+        <field>0:ef9be3f9-28d3-435c-a717-17644235a408</field>
+      </choiceParameterLinks>
+      <choiceParameterLinks>
         <name>Отбор.Владелец</name>
         <field>DataProcessor.ВводНачальныхОстатков.TabularSection.ОсновныеСредства.Attribute.Контрагент</field>
       </choiceParameterLinks>
@@ -2980,6 +2996,10 @@
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Организация</name>
+        <field>0:20b2dafe-0547-408b-b4e5-4b3d6e7212c9</field>
+      </choiceParameterLinks>
       <fillValue xsi:type="core:UndefinedValue"/>
     </attributes>
     <attributes uuid="fe84ee91-abc3-42e2-94a3-a6d5e6207d13">

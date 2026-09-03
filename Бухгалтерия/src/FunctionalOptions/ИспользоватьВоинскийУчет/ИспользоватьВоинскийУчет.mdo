@@ -7,15 +7,15 @@
   </synonym>
   <location>InformationRegister.НастройкиВоинскогоУчета.Resource.ИспользоватьВоинскийУчет</location>
   <privilegedGetMode>true</privilegedGetMode>
-  <content>Enum.ОтношениеКВоинскомуУчету</content>
-  <content>Enum.ГодностьКВоеннойСлужбе</content>
-  <content>Document.ЛистокСообщенияДляВоенкомата</content>
-  <content>Subsystem.ЗарплатаКадрыПриложения.Subsystem.КадровыйУчет.Subsystem.ВоинскийУчет</content>
-  <content>Catalog.Военкоматы</content>
   <content>Document.ИзмененияСведенийСотрудниковДляВоенкомата</content>
-  <content>Catalog.ЗванияГражданскогоВоинскогоУчета</content>
-  <content>Enum.ОтношениеКВоинскойОбязанности</content>
+  <content>Catalog.Военкоматы</content>
+  <content>Subsystem.ЗарплатаКадрыПриложения.Subsystem.КадровыйУчет.Subsystem.ВоинскийУчет</content>
+  <content>Document.ЛистокСообщенияДляВоенкомата</content>
+  <content>Enum.ГодностьКВоеннойСлужбе</content>
+  <content>Enum.ОтношениеКВоинскомуУчету</content>
   <content>Catalog.Должности.Attribute.КатегорияВоинскогоУчета</content>
+  <content>Enum.ОтношениеКВоинскойОбязанности</content>
+  <content>Catalog.ЗванияГражданскогоВоинскогоУчета</content>
   <content>Enum.КатегорииЗапасаВоеннообязанных</content>
   <content>Document.СообщениеОНеСостоящихНаВоинскомУчетеГражданах</content>
   <content>Catalog.СоставыВоеннослужащих</content>
@@ -36,4 +36,5 @@
   <content>Document.ПервоначальнаяПостановкаНаВоинскийУчет</content>
   <content>DocumentJournal.СведенияДляВоенкоматов</content>
   <content>DocumentJournal.ДокументыВоинскогоУчета</content>
+  <content>InformationRegister.ДанныеВоинскогоУчетаОрганизаций</content>
 </mdclass:FunctionalOption>

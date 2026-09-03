@@ -181,6 +181,13 @@
         <value></value>
       </code>
     </items>
+    <items id="c0f6e87a-b5d9-4e39-a631-089f4673f9d2">
+      <name>УдалитьДокумент_ОтражениеДОППВДекларацииПоКосвеннымНалогам</name>
+      <description>(Не используется) Документ &quot;Отражение ДОПП в декларации по косвенным налогам&quot;</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
     <items id="2c8ad6a5-4825-4902-93bd-3da851e9f139">
       <name>Удалить_Документ_ОтражениеЗарплатыВУчете</name>
       <description>(Не используется) Документ &quot;Отражение зарплаты в учете&quot;</description>
@@ -877,13 +884,6 @@
     <items id="302afa56-d59b-4c70-8626-1c569320e3a4">
       <name>УдалитьДокумент_Отпуск</name>
       <description>Документ &quot;Отпуск&quot;</description>
-      <code xsi:type="core:StringValue">
-        <value></value>
-      </code>
-    </items>
-    <items id="c0f6e87a-b5d9-4e39-a631-089f4673f9d2">
-      <name>Документ_ОтражениеДОППВДекларацииПоКосвеннымНалогам</name>
-      <description>Документ &quot;Отражение ДОПП в декларации по косвенным налогам&quot;</description>
       <code xsi:type="core:StringValue">
         <value></value>
       </code>

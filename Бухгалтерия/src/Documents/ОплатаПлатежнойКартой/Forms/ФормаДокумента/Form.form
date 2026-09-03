@@ -2204,62 +2204,6 @@
             <autoMaxHeight>true</autoMaxHeight>
           </extInfo>
         </items>
-        <items xsi:type="form:FormField">
-          <name>РасшифровкаПлатежаУслугаНПД</name>
-          <id>744</id>
-          <visible>true</visible>
-          <enabled>true</enabled>
-          <userVisible>
-            <common>true</common>
-          </userVisible>
-          <dataPath xsi:type="form:DataPath">
-            <segments>Объект.РасшифровкаПлатежа.УслугаНПД</segments>
-          </dataPath>
-          <handlers>
-            <event>OnChange</event>
-            <name>РасшифровкаПлатежаУслугаНПДПриИзменении</name>
-          </handlers>
-          <extendedTooltip>
-            <name>РасшифровкаПлатежаУслугаНПДРасширеннаяПодсказка</name>
-            <id>746</id>
-            <type>Label</type>
-            <autoMaxWidth>true</autoMaxWidth>
-            <autoMaxHeight>true</autoMaxHeight>
-            <extInfo xsi:type="form:LabelDecorationExtInfo">
-              <horizontalAlign>Left</horizontalAlign>
-            </extInfo>
-          </extendedTooltip>
-          <contextMenu>
-            <name>РасшифровкаПлатежаУслугаНПДКонтекстноеМеню</name>
-            <id>745</id>
-            <autoFill>true</autoFill>
-          </contextMenu>
-          <type>InputField</type>
-          <editMode>EnterOnInput</editMode>
-          <showInHeader>true</showInHeader>
-          <headerHorizontalAlign>Left</headerHorizontalAlign>
-          <showInFooter>true</showInFooter>
-          <extInfo xsi:type="form:InputFieldExtInfo">
-            <handlers>
-              <event>AutoComplete</event>
-              <name>РасшифровкаПлатежаУслугаНПДАвтоПодбор</name>
-            </handlers>
-            <handlers>
-              <event>TextEditEnd</event>
-              <name>РасшифровкаПлатежаУслугаНПДОкончаниеВводаТекста</name>
-            </handlers>
-            <handlers>
-              <event>ChoiceProcessing</event>
-              <name>РасшифровкаПлатежаУслугаНПДОбработкаВыбора</name>
-            </handlers>
-            <autoMaxWidth>true</autoMaxWidth>
-            <autoMaxHeight>true</autoMaxHeight>
-            <wrap>true</wrap>
-            <chooseType>true</chooseType>
-            <typeDomainEnabled>true</typeDomainEnabled>
-            <textEdit>true</textEdit>
-          </extInfo>
-        </items>
         <items xsi:type="form:FormGroup">
           <name>РасшифровкаПлатежаГруппаДоговор</name>
           <id>306</id>
@@ -2366,6 +2310,153 @@
           <extInfo xsi:type="form:ColumnGroupExtInfo">
             <group>Vertical</group>
             <showTitle>true</showTitle>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>РасшифровкаПлатежаСчетНаОплатуНПД</name>
+          <id>794</id>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>Объект.РасшифровкаПлатежа.СчетНаОплату</segments>
+          </dataPath>
+          <handlers>
+            <event>OnChange</event>
+            <name>РасшифровкаПлатежаСчетНаОплатуНПДПриИзменении</name>
+          </handlers>
+          <extendedTooltip>
+            <name>РасшифровкаПлатежаСчетНаОплатуНПДРасширеннаяПодсказка</name>
+            <id>796</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>РасшифровкаПлатежаСчетНаОплатуНПДКонтекстноеМеню</name>
+            <id>795</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>InputField</type>
+          <editMode>EnterOnInput</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:InputFieldExtInfo">
+            <width>16</width>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <wrap>true</wrap>
+            <chooseType>true</chooseType>
+            <typeDomainEnabled>true</typeDomainEnabled>
+            <textEdit>true</textEdit>
+            <choiceParameterLinks>
+              <name>Отбор.Контрагент</name>
+              <datapath xsi:type="form:DataPath">
+                <segments>Объект.Контрагент</segments>
+              </datapath>
+            </choiceParameterLinks>
+            <choiceParameterLinks>
+              <name>Отбор.Организация</name>
+              <datapath xsi:type="form:DataPath">
+                <segments>Объект.Организация</segments>
+              </datapath>
+            </choiceParameterLinks>
+            <choiceParameterLinks>
+              <name>Отбор.ДоговорКонтрагента</name>
+              <changeMode>DontChange</changeMode>
+              <datapath xsi:type="form:DataPath">
+                <segments>Items.РасшифровкаПлатежа.CurrentData.ДоговорКонтрагента</segments>
+              </datapath>
+            </choiceParameterLinks>
+            <choiceParameters>
+              <name>Отбор.Оплата</name>
+              <value xsi:type="form:FormChoiceListDesTimeValue">
+                <value xsi:type="core:FixedArrayValue">
+                  <values xsi:type="form:FormChoiceListDesTimeValue">
+                    <value xsi:type="core:ReferenceValue">
+                      <value>Enum.СтатусОплатыСчета.EmptyRef</value>
+                    </value>
+                  </values>
+                  <values xsi:type="form:FormChoiceListDesTimeValue">
+                    <value xsi:type="core:ReferenceValue">
+                      <value>Enum.СтатусОплатыСчета.EnumValue.Оплачен</value>
+                    </value>
+                  </values>
+                  <values xsi:type="form:FormChoiceListDesTimeValue">
+                    <value xsi:type="core:ReferenceValue">
+                      <value>Enum.СтатусОплатыСчета.EnumValue.ОплаченЧастично</value>
+                    </value>
+                  </values>
+                  <values xsi:type="form:FormChoiceListDesTimeValue">
+                    <value xsi:type="core:ReferenceValue">
+                      <value>Enum.СтатусОплатыСчета.EnumValue.НеОплачен</value>
+                    </value>
+                  </values>
+                </value>
+              </value>
+            </choiceParameters>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormField">
+          <name>РасшифровкаПлатежаУслугаНПД</name>
+          <id>744</id>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <dataPath xsi:type="form:DataPath">
+            <segments>Объект.РасшифровкаПлатежа.УслугаНПД</segments>
+          </dataPath>
+          <handlers>
+            <event>OnChange</event>
+            <name>РасшифровкаПлатежаУслугаНПДПриИзменении</name>
+          </handlers>
+          <extendedTooltip>
+            <name>РасшифровкаПлатежаУслугаНПДРасширеннаяПодсказка</name>
+            <id>746</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <contextMenu>
+            <name>РасшифровкаПлатежаУслугаНПДКонтекстноеМеню</name>
+            <id>745</id>
+            <autoFill>true</autoFill>
+          </contextMenu>
+          <type>InputField</type>
+          <editMode>EnterOnInput</editMode>
+          <showInHeader>true</showInHeader>
+          <headerHorizontalAlign>Left</headerHorizontalAlign>
+          <showInFooter>true</showInFooter>
+          <extInfo xsi:type="form:InputFieldExtInfo">
+            <handlers>
+              <event>AutoComplete</event>
+              <name>РасшифровкаПлатежаУслугаНПДАвтоПодбор</name>
+            </handlers>
+            <handlers>
+              <event>TextEditEnd</event>
+              <name>РасшифровкаПлатежаУслугаНПДОкончаниеВводаТекста</name>
+            </handlers>
+            <handlers>
+              <event>ChoiceProcessing</event>
+              <name>РасшифровкаПлатежаУслугаНПДОбработкаВыбора</name>
+            </handlers>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <wrap>true</wrap>
+            <chooseType>true</chooseType>
+            <typeDomainEnabled>true</typeDomainEnabled>
+            <textEdit>true</textEdit>
           </extInfo>
         </items>
         <items xsi:type="form:FormField">
@@ -4188,7 +4279,7 @@
       </userVisible>
       <title>
         <key>ru</key>
-        <value>Чек (НПД)</value>
+        <value>Чек НПД</value>
       </title>
       <extendedTooltip>
         <name>ГруппаЧекНПДКнопкаРасширеннаяПодсказка</name>
@@ -4357,7 +4448,7 @@
     </userVisible>
     <title>
       <key>ru</key>
-      <value>Чек (НПД)</value>
+      <value>Чек НПД</value>
     </title>
     <extendedTooltip>
       <name>ГруппаЧекНПДРасширеннаяПодсказка</name>
@@ -6062,6 +6153,23 @@
       <common>true</common>
     </edit>
   </attributes>
+  <attributes>
+    <name>ЕстьУслугиНПД</name>
+    <title>
+      <key>ru</key>
+      <value>Есть услуги НПД</value>
+    </title>
+    <id>38</id>
+    <valueType>
+      <types>Boolean</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
   <formCommands>
     <name>ПоказатьКонтекстныеНовости</name>
     <title>
@@ -6217,7 +6325,7 @@
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3</command>
         <userVisible/>
       </cmiFragmentRecord>
     </navigationPanel>

@@ -164,6 +164,7 @@
   <subsystems>БухгалтерскаяОтчетность</subsystems>
   <subsystems>ЕдиныйНалоговыйСчет</subsystems>
   <subsystems>ЗадачиБухгалтера</subsystems>
+  <subsystems>ИнтеграцияСОтчетность24</subsystems>
   <subsystems>ЛьготныеКредиты2020</subsystems>
   <subsystems>НалоговаяОтчетность</subsystems>
   <subsystems>ОнлайнСервисыРегламентированнойОтчетности</subsystems>

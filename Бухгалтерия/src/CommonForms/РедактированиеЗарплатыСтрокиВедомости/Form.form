@@ -781,6 +781,7 @@
       <edit>
         <common>true</common>
       </edit>
+      <functionalOptions>66518700-c529-4f3e-a7d2-e34760e1d36c</functionalOptions>
     </columns>
     <columns>
       <name>ДокументОснование</name>

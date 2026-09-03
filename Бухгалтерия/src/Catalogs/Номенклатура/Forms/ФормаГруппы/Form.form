@@ -259,7 +259,7 @@
         </userVisible>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:4ca2ef81-03af-4b69-9c24-7cb057a58d33</command>
         <group>FormNavigationPanelGoTo</group>
         <index>4</index>
         <userVisible/>
@@ -314,6 +314,12 @@
         <command>InformationRegister.НоменклатураИнтернетМагазина.Command.ОбменСИнтернетМагазином</command>
         <group>FormNavigationPanelGoTo</group>
         <index>8</index>
+        <userVisible/>
+      </cmiFragmentRecord>
+      <cmiFragmentRecord>
+        <command>InformationRegister.НоменклатураМаркетплейсов.Command.ИдентификаторыНоменклатуры</command>
+        <group>FormNavigationPanelGoTo</group>
+        <index>14</index>
         <userVisible/>
       </cmiFragmentRecord>
     </navigationPanel>

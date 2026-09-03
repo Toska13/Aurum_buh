@@ -44,11 +44,33 @@
     <usePurposes>PersonalComputer</usePurposes>
     <usePurposes>MobileDevice</usePurposes>
   </forms>
+  <forms uuid="bb6d852e-ff0d-4037-aaec-5fd851fd9482">
+    <name>ФормаОтчета2026Кв3</name>
+    <synonym>
+      <key>ru</key>
+      <value>3-НДФЛ (с 2025 года)</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
   <templates uuid="6640332f-3d79-4b69-b39e-5da2f7f05e5a">
     <name>МБ_1151020_5_20000_26_tif</name>
     <synonym>
       <key>ru</key>
       <value>1151020_5.20000_26.tif</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+  <templates uuid="a212c786-182e-464b-8207-15e9ef9d8c01">
+    <name>МБ_1151020_5_21000_29_tif</name>
+    <synonym>
+      <key>ru</key>
+      <value>1151020_5.21000_29.tif</value>
     </synonym>
     <templateType>BinaryData</templateType>
   </templates>
@@ -60,11 +82,27 @@
     </synonym>
     <templateType>TextDocument</templateType>
   </templates>
+  <templates uuid="375c5a2c-4dd6-4e27-8c74-7d30728b829c">
+    <name>НастройкиЗагрузкиXML2026Кв3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки загрузки из файла XML 2026 (кв.3)</value>
+    </synonym>
+    <templateType>TextDocument</templateType>
+  </templates>
   <templates uuid="28b974aa-b9d9-4834-a40b-b052aaf10d16">
     <name>НастройкиСравнения2025Кв4</name>
     <synonym>
       <key>ru</key>
       <value>Настройки сравнения отчетов 2025 (кв.4)</value>
+    </synonym>
+    <templateType>TextDocument</templateType>
+  </templates>
+  <templates uuid="f4b28e85-9d3b-4258-a93c-e20577f469a2">
+    <name>НастройкиСравнения2026Кв3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Настройки сравнения отчетов 2026 (кв.3)</value>
     </synonym>
     <templateType>TextDocument</templateType>
   </templates>
@@ -180,8 +218,127 @@
       <value>Титульный</value>
     </synonym>
   </templates>
+  <templates uuid="929a5eac-4163-4e92-9bae-33d544872c6e">
+    <name>ПечатныйБланк2026Кв3_Приложение1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приложение 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="85ffe2bd-c5c3-41ce-bcd4-473a550339c9">
+    <name>ПечатныйБланк2026Кв3_Приложение1Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Расчет к Приложению 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="2ed8e401-fac3-44cc-8808-ae64ddb2171a">
+    <name>ПечатныйБланк2026Кв3_Приложение2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приложение 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="a2876783-635e-4926-89e2-20a4c0793cbd">
+    <name>ПечатныйБланк2026Кв3_Приложение3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приложение 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="224b0f2a-ccb2-4818-acaf-55dda76365c6">
+    <name>ПечатныйБланк2026Кв3_Приложение3Продолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приложение 3 (продолжение)</value>
+    </synonym>
+  </templates>
+  <templates uuid="442f03b0-e0f9-46c2-8221-f106b35baa52">
+    <name>ПечатныйБланк2026Кв3_Приложение4</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приложение 4</value>
+    </synonym>
+  </templates>
+  <templates uuid="3ccd2ff1-6835-4e9f-8880-38b9c9860f3d">
+    <name>ПечатныйБланк2026Кв3_Приложение5</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приложение 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="60930869-853c-4d90-b25c-be2fb772f3bb">
+    <name>ПечатныйБланк2026Кв3_Приложение5Продолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приложение 5 (продолжение)</value>
+    </synonym>
+  </templates>
+  <templates uuid="6b8a1cc4-6303-4a6a-812d-39b245b6873f">
+    <name>ПечатныйБланк2026Кв3_Приложение5Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Расчет к Приложению 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="b9b539f3-d33b-447a-9c3c-d9354bad5c0e">
+    <name>ПечатныйБланк2026Кв3_Приложение6</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приложение 6</value>
+    </synonym>
+  </templates>
+  <templates uuid="2fb552cd-8940-494e-8836-90dc726ed566">
+    <name>ПечатныйБланк2026Кв3_Приложение7</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приложение 7</value>
+    </synonym>
+  </templates>
+  <templates uuid="15e419ba-703b-427a-9390-e3ce2b5b4c6b">
+    <name>ПечатныйБланк2026Кв3_Приложение8</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приложение 8</value>
+    </synonym>
+  </templates>
+  <templates uuid="6419d55b-7467-48df-aa24-87b9fa44a723">
+    <name>ПечатныйБланк2026Кв3_Раздел1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Раздел 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="a3b4795c-279a-4cd9-814c-d25abc40c2a2">
+    <name>ПечатныйБланк2026Кв3_Раздел1Приложение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приложение к Разделу 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="ae91a045-679a-41ec-b053-e03615009aa7">
+    <name>ПечатныйБланк2026Кв3_Раздел2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Раздел 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="adff6754-460f-42f2-beb3-efadadae5719">
+    <name>ПечатныйБланк2026Кв3_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Титульный</value>
+    </synonym>
+  </templates>
   <templates uuid="d135551c-e5d9-4849-8d7b-df2d57c2e777">
     <name>СпискиВыбора2025Кв4</name>
+    <synonym>
+      <key>ru</key>
+      <value>Списки выбора значений</value>
+    </synonym>
+  </templates>
+  <templates uuid="e7198549-6e64-4387-93f2-62ea4e1c62c3">
+    <name>СпискиВыбора2026Кв3</name>
     <synonym>
       <key>ru</key>
       <value>Списки выбора значений</value>
@@ -192,6 +349,13 @@
     <synonym>
       <key>ru</key>
       <value>Схема выгрузки, версия 5.20</value>
+    </synonym>
+  </templates>
+  <templates uuid="90ac862d-7f0e-466c-86f6-ccc1223d0843">
+    <name>СхемаВыгрузки521</name>
+    <synonym>
+      <key>ru</key>
+      <value>Схема выгрузки, версия 5.21</value>
     </synonym>
   </templates>
   <templates uuid="6ecbee14-9c04-47ed-822d-90dd0a32424f">
@@ -294,6 +458,111 @@
   </templates>
   <templates uuid="b5096721-7fb5-4c68-a286-c1be96d8c440">
     <name>ФормаОтчета2025Кв4_Титульный</name>
+    <synonym>
+      <key>ru</key>
+      <value>Титульный лист</value>
+    </synonym>
+  </templates>
+  <templates uuid="5adf7071-1c5e-4312-8e85-d1932183ba01">
+    <name>ФормаОтчета2026Кв3_Приложение1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приложение 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="05b16991-c834-4178-aa97-73f0c819ac6d">
+    <name>ФормаОтчета2026Кв3_Приложение1Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Расчет к Приложению 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="86d62eaf-540c-4b97-93c0-863097e03535">
+    <name>ФормаОтчета2026Кв3_Приложение2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приложение 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="d2b74382-d905-4ea1-abbe-d2f440a6b0a0">
+    <name>ФормаОтчета2026Кв3_Приложение3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приложение 3</value>
+    </synonym>
+  </templates>
+  <templates uuid="bad008cf-eed6-4767-8bd6-e502c85116a6">
+    <name>ФормаОтчета2026Кв3_Приложение3Продолжение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приложение 3 (продолжение)</value>
+    </synonym>
+  </templates>
+  <templates uuid="cfc3b00c-123b-4e34-9ebc-4e2516ab6765">
+    <name>ФормаОтчета2026Кв3_Приложение4</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приложение 4</value>
+    </synonym>
+  </templates>
+  <templates uuid="e7afc918-70cd-4a50-8173-a29ea0504cf6">
+    <name>ФормаОтчета2026Кв3_Приложение5</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приложение 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="c7ac6d42-09c0-47f7-a670-641ab27be4ec">
+    <name>ФормаОтчета2026Кв3_Приложение5Расчет</name>
+    <synonym>
+      <key>ru</key>
+      <value>Расчет к Приложению 5</value>
+    </synonym>
+  </templates>
+  <templates uuid="1ba137b4-0225-4836-9f25-8ecedc3427df">
+    <name>ФормаОтчета2026Кв3_Приложение6</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приложение 6</value>
+    </synonym>
+  </templates>
+  <templates uuid="f27b41d4-531d-4dfa-baef-f8d14962ee70">
+    <name>ФормаОтчета2026Кв3_Приложение7</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приложение 7</value>
+    </synonym>
+  </templates>
+  <templates uuid="c4f829bc-59c6-432b-a4e0-861e92c30894">
+    <name>ФормаОтчета2026Кв3_Приложение8</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приложение 8</value>
+    </synonym>
+  </templates>
+  <templates uuid="07e4b49d-8165-4ab8-8d1b-7837a1283883">
+    <name>ФормаОтчета2026Кв3_Раздел1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Раздел 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="9080e147-f225-4f1b-b6f8-c364775b95cb">
+    <name>ФормаОтчета2026Кв3_Раздел1Приложение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Приложение к Разделу 1</value>
+    </synonym>
+  </templates>
+  <templates uuid="aa328ace-320f-4666-85db-b43353c3f674">
+    <name>ФормаОтчета2026Кв3_Раздел2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Раздел 2</value>
+    </synonym>
+  </templates>
+  <templates uuid="8db98778-979c-4a38-8c7f-9cce7147bc80">
+    <name>ФормаОтчета2026Кв3_Титульный</name>
     <synonym>
       <key>ru</key>
       <value>Титульный лист</value>

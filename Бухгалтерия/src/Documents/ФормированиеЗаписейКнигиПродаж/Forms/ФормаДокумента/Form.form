@@ -1524,6 +1524,18 @@
               <chooseType>true</chooseType>
               <typeDomainEnabled>true</typeDomainEnabled>
               <textEdit>true</textEdit>
+              <choiceParameterLinks>
+                <name>Отбор.ДоговорКонтрагента</name>
+                <datapath xsi:type="form:DataPath">
+                  <segments>51:02023637-7868-4a5f-8576-835a76e0c9ba/0:87dea0e8-c235-41bc-8a87-28af5b211dff</segments>
+                </datapath>
+              </choiceParameterLinks>
+              <choiceParameterLinks>
+                <name>Отбор.Контрагент</name>
+                <datapath xsi:type="form:DataPath">
+                  <segments>51:02023637-7868-4a5f-8576-835a76e0c9ba/0:33387e27-573e-43e8-bab5-cb7889ac0ce9</segments>
+                </datapath>
+              </choiceParameterLinks>
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
@@ -2170,6 +2182,12 @@
                 <name>Отбор.Организация</name>
                 <datapath xsi:type="form:DataPath">
                   <segments>Объект.Организация</segments>
+                </datapath>
+              </choiceParameterLinks>
+              <choiceParameterLinks>
+                <name>Отбор.Владелец</name>
+                <datapath xsi:type="form:DataPath">
+                  <segments>79:02023637-7868-4a5f-8576-835a76e0c9ba/0:fc9e204a-0c24-4f99-b9c0-2bd1da6eeea2</segments>
                 </datapath>
               </choiceParameterLinks>
             </extInfo>
@@ -6086,15 +6104,15 @@
   <commandInterface>
     <navigationPanel>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>4:6f8ff56e-98a0-46d1-b6a6-c71f0265a4e3</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3</command>
         <userVisible/>
       </cmiFragmentRecord>
     </navigationPanel>

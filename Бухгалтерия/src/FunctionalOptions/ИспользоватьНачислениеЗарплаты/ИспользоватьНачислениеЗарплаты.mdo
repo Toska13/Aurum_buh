@@ -9,73 +9,74 @@
   <privilegedGetMode>true</privilegedGetMode>
   <content>Enum.ХарактерВыплатыЗарплаты</content>
   <content>Document.ВедомостьУплатыАДВ_11</content>
-  <content>Document.ОперацияНалоговогоУчетаПоНДФЛ</content>
-  <content>Catalog.ПачкаДокументовАДВ_2ПрисоединенныеФайлы</content>
   <content>Catalog.УдалитьВидыДоходовПоСтраховымВзносам</content>
   <content>Document.УведомлениеОПравеНаИмущественныйВычетДляНДФЛ</content>
+  <content>Document.ОперацияНалоговогоУчетаПоНДФЛ</content>
+  <content>Catalog.ПачкаДокументовАДВ_2ПрисоединенныеФайлы</content>
+  <content>AccumulationRegister.РасчетыНалогоплательщиковСБюджетомПоНДФЛ</content>
   <content>Document.УведомлениеОПрекращенииОтпускаПоУходуЗаРебенком</content>
   <content>Document.ОперацияУчетаПоСтраховымВзносам</content>
   <content>AccumulationRegister.ИсчисленныеСтраховыеВзносы</content>
-  <content>AccumulationRegister.РасчетыНалогоплательщиковСБюджетомПоНДФЛ</content>
-  <content>Enum.ВидыТрудовогоСтажа</content>
   <content>Document.ПачкаДокументовАДВ_2</content>
+  <content>Enum.ВидыТрудовогоСтажа</content>
   <content>Document.ВозвратНДФЛ</content>
-  <content>Enum.НДФЛСтавки</content>
-  <content>Document.ОписьПачекСЗВ_6</content>
-  <content>Report.КарточкаУчетаПоСтраховымВзносам</content>
-  <content>InformationRegister.СправкиНДФЛДляИФНССведенияОДоходах</content>
-  <content>InformationRegister.ДопустимыеСочетанияКодовГруппСтажа</content>
-  <content>InformationRegister.МинимальнаяОплатаТрудаРФ</content>
   <content>Document.ВедомостьНаВыплатуЗарплатыВБанк</content>
+  <content>InformationRegister.МинимальнаяОплатаТрудаРФ</content>
+  <content>InformationRegister.ДопустимыеСочетанияКодовГруппСтажа</content>
+  <content>InformationRegister.СправкиНДФЛДляИФНССведенияОДоходах</content>
+  <content>Report.КарточкаУчетаПоСтраховымВзносам</content>
+  <content>Document.ОписьПачекСЗВ_6</content>
+  <content>Enum.НДФЛСтавки</content>
   <content>Document.ПачкаДокументовАДВ_1</content>
-  <content>Document.СправкаНДФЛ</content>
   <content>Document.ПачкаДокументовАДВ_3</content>
-  <content>Document.ПачкаДокументовДСВ_1</content>
-  <content>Enum.НДФЛСтавкиНалогообложенияРезидента</content>
-  <content>Enum.РазделыАДВ11</content>
-  <content>Document.ЗаявлениеНаПредоставлениеСтандартныхВычетовПоНДФЛ</content>
+  <content>Document.СправкаНДФЛ</content>
   <content>InformationRegister.ДоходыПредыдущегоМестаРаботыНДФЛ</content>
-  <content>Document.ВходящийЗапросФССДляРасчетаПособия</content>
+  <content>Document.ЗаявлениеНаПредоставлениеСтандартныхВычетовПоНДФЛ</content>
+  <content>Enum.РазделыАДВ11</content>
+  <content>Enum.НДФЛСтавкиНалогообложенияРезидента</content>
+  <content>Document.ПачкаДокументовДСВ_1</content>
   <content>Document.ПачкаДокументовСЗВ_К</content>
+  <content>Document.ВходящийЗапросФССДляРасчетаПособия</content>
   <content>Document.ПачкаДокументовСПВ_1</content>
-  <content>Enum.ВидыОбязательногоСтрахованияСотрудников</content>
-  <content>AccumulationRegister.НДФЛПеречисленный</content>
   <content>Document.РеестрДСВ_3</content>
-  <content>Document.СправкиНДФЛДляПередачиВНалоговыйОрган</content>
-  <content>InformationRegister.ТекущиеКадровыеДанныеСотрудников.Resource.ДатаУвольнения</content>
-  <content>Catalog.ПачкаДокументовСПВ_2ПрисоединенныеФайлы</content>
-  <content>InformationRegister.СведенияОбИнвалидностиФизическихЛиц</content>
+  <content>AccumulationRegister.НДФЛПеречисленный</content>
+  <content>Enum.ВидыОбязательногоСтрахованияСотрудников</content>
   <content>Report.АнализНачисленийИУдержаний</content>
-  <content>Catalog.УдалитьВидыОбщественноПолезнойДеятельностиСЗВК</content>
-  <content>Enum.ОсобенностиИсчисленияНДФЛ</content>
-  <content>CommonForm.ПроверкаФайловОтчетностиПерсУчетаПФР</content>
+  <content>InformationRegister.СведенияОбИнвалидностиФизическихЛиц</content>
+  <content>Catalog.ПачкаДокументовСПВ_2ПрисоединенныеФайлы</content>
+  <content>InformationRegister.ТекущиеКадровыеДанныеСотрудников.Resource.ДатаУвольнения</content>
+  <content>Document.СправкиНДФЛДляПередачиВНалоговыйОрган</content>
   <content>Enum.ВидыОсобыхНачисленийИУдержаний</content>
+  <content>CommonForm.ПроверкаФайловОтчетностиПерсУчетаПФР</content>
+  <content>Enum.ОсобенностиИсчисленияНДФЛ</content>
+  <content>Catalog.УдалитьВидыОбщественноПолезнойДеятельностиСЗВК</content>
   <content>Catalog.УдалитьВидыВычетовНДФЛ</content>
-  <content>Catalog.УдалитьВидыДоходовНДФЛ</content>
   <content>Document.УведомлениеОСтатусеВыплатыПособия</content>
-  <content>DocumentJournal.ПерсонифицированныйУчет</content>
-  <content>Catalog.РеестрСведенийНеобходимыхДляНазначенияИВыплатыПособийПрисоединенныеФайлы</content>
+  <content>Catalog.УдалитьВидыДоходовНДФЛ</content>
   <content>InformationRegister.ГражданствоФизическихЛиц</content>
-  <content>Enum.ПереченьПособийСоциальногоСтрахования</content>
-  <content>InformationRegister.РедактируемыеРеквизитыВидаВычетаНДФЛ</content>
-  <content>DocumentJournal.ЗаявленияОписиИРеестрыНаВыплатуПособий</content>
-  <content>DocumentJournal.ДобровольноеПенсионноеСтрахованиеПФР</content>
+  <content>Catalog.РеестрСведенийНеобходимыхДляНазначенияИВыплатыПособийПрисоединенныеФайлы</content>
+  <content>DocumentJournal.ПерсонифицированныйУчет</content>
   <content>InformationRegister.СтандартныеВычетыФизическихЛицНДФЛ</content>
+  <content>DocumentJournal.ДобровольноеПенсионноеСтрахованиеПФР</content>
+  <content>DocumentJournal.ЗаявленияОписиИРеестрыНаВыплатуПособий</content>
+  <content>InformationRegister.РедактируемыеРеквизитыВидаВычетаНДФЛ</content>
+  <content>Enum.ПереченьПособийСоциальногоСтрахования</content>
   <content>Enum.ВидыСЗВ_К</content>
-  <content>Report.НачисленныеИПолученныеДоходыВОтчетахПоНДФЛ</content>
-  <content>Catalog.СправкиНДФЛДляПередачиВНалоговыйОрганПрисоединенныеФайлы</content>
   <content>Enum.ОснованияФинансированияПособияФедеральнымБюджетом</content>
-  <content>Catalog.ЗаявлениеОПодтвержденииПраваНаЗачетАвансовПоНДФЛПрисоединенныеФайлы</content>
-  <content>Enum.КатегорииЗастрахованныхЛицДляПФР</content>
+  <content>Catalog.СправкиНДФЛДляПередачиВНалоговыйОрганПрисоединенныеФайлы</content>
+  <content>Report.НачисленныеИПолученныеДоходыВОтчетахПоНДФЛ</content>
   <content>Report.ЗаявлениеДСВ1</content>
+  <content>Enum.КатегорииЗастрахованныхЛицДляПФР</content>
+  <content>Catalog.ЗаявлениеОПодтвержденииПраваНаЗачетАвансовПоНДФЛПрисоединенныеФайлы</content>
   <content>Enum.ПорядокФормированияСправкиОДоходахФизическогоЛица</content>
-  <content>InformationRegister.ПлановыеАвансы</content>
-  <content>Enum.ТипыСведенийСЗВ</content>
   <content>InformationRegister.ПрименениеСтандартныхВычетовПоНДФЛ</content>
+  <content>Enum.ТипыСведенийСЗВ</content>
+  <content>InformationRegister.ПлановыеАвансы</content>
   <content>Document.ПерерасчетНДФЛ</content>
   <content>Catalog.Организации.Attribute.ПрименятьСевернуюНадбавку</content>
   <content>AccumulationRegister.ПредоставленныеСтандартныеИСоциальныеВычетыНДФЛ</content>
   <content>InformationRegister.СтавкаВзносаНаСтрахованиеОтНесчастныхСлучаев</content>
+  <content>CommonCommand.ВыплатыПриИспользованииАУСНПростойИнтерфейс</content>
   <content>InformationRegister.УчетнаяПолитикаПоНДФЛ</content>
   <content>AccumulationRegister.ЗарплатаКВыплате</content>
   <content>AccumulationRegister.ВзаиморасчетыССотрудниками</content>
@@ -247,5 +248,6 @@
   <content>Document.ОтказВВозмещенииВыплатРодителямДетейИнвалидов</content>
   <content>Document.ДанныеСФРДляРасчетаПособия</content>
   <content>DataProcessor.ПанелиПростойИнтерфейс.Command.Пособия</content>
-  <content>CommonCommand.ВыплатыПриИспользованииАУСНПростойИнтерфейс</content>
+  <content>Catalog.УведомлениеОбОтсутствииОтветаСЭДОПрисоединенныеФайлы</content>
+  <content>Document.УведомлениеОбОтсутствииОтветаСЭДО</content>
 </mdclass:FunctionalOption>

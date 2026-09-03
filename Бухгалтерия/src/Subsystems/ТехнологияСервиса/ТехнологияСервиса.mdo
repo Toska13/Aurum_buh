@@ -26,21 +26,21 @@
   <content>Constant.НачалоИнтервалаВремениПриоритетаОбработкиДанных</content>
   <content>Constant.ОкончаниеИнтервалаВремениПриоритетаОбработкиДанных</content>
   <subsystems>АвтоматизацияПроцессов</subsystems>
-  <subsystems>ОплатаСервиса</subsystems>
-  <subsystems>ВыгрузкаЗагрузкаДанных</subsystems>
+  <subsystems>АсинхронноеПолучениеДанных</subsystems>
   <subsystems>БазоваяФункциональность</subsystems>
+  <subsystems>ВидыПриложений</subsystems>
+  <subsystems>ВнешнийПрограммныйИнтерфейс</subsystems>
+  <subsystems>ВыгрузкаЗагрузкаДанных</subsystems>
+  <subsystems>ВыгрузкаЗагрузкаОбластейДанных</subsystems>
+  <subsystems>ИнтеграцияОбъектовОбластейДанных</subsystems>
   <subsystems>ИнтеграцияССистемойВзаимодействия</subsystems>
   <subsystems>ИнформационныйЦентр</subsystems>
-  <subsystems>ВыгрузкаЗагрузкаОбластейДанных</subsystems>
   <subsystems>ЛичныйКабинет</subsystems>
-  <subsystems>ВидыПриложений</subsystems>
-  <subsystems>МиграцияПриложений</subsystems>
-  <subsystems>АсинхронноеПолучениеДанных</subsystems>
-  <subsystems>ОповещениеПользователейБТС</subsystems>
-  <subsystems>ВнешнийПрограммныйИнтерфейс</subsystems>
   <subsystems>МетрикиСистемы</subsystems>
+  <subsystems>МиграцияПриложений</subsystems>
   <subsystems>ОбменСообщениями</subsystems>
-  <subsystems>ИнтеграцияОбъектовОбластейДанных</subsystems>
+  <subsystems>ОплатаСервиса</subsystems>
+  <subsystems>ОповещениеПользователейБТС</subsystems>
   <subsystems>ОчередьЗаданий</subsystems>
   <subsystems>ОчередьЗаданийВнешнийИнтерфейс</subsystems>
   <subsystems>ПередачаДанных</subsystems>

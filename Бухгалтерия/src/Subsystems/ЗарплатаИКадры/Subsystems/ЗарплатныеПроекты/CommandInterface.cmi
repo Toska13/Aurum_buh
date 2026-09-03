@@ -6,6 +6,10 @@
       <visible/>
     </visibilityFragments>
     <visibilityFragments>
+      <command>0:4db88f24-1056-4acf-bcc2-ca757e8e2a27</command>
+      <visible/>
+    </visibilityFragments>
+    <visibilityFragments>
       <command>Document.ПодтверждениеЗачисленияЗарплаты.StandardCommand.OpenList</command>
       <visible/>
     </visibilityFragments>
@@ -14,6 +18,12 @@
       <visible/>
     </visibilityFragments>
   </commandsVisibility>
+  <commandsPlacement>
+    <placementFragments>
+      <group>NavigationPanelOrdinary</group>
+      <commands>0:4db88f24-1056-4acf-bcc2-ca757e8e2a27</commands>
+    </placementFragments>
+  </commandsPlacement>
   <commandsOrder>
     <orderFragments>
       <group>NavigationPanelOrdinary</group>
@@ -22,6 +32,7 @@
       <commands>DocumentJournal.ДокументыОбменаСБанкамиПоЗарплатнымПроектам.StandardCommand.OpenList</commands>
       <commands>DataProcessor.ОбменСБанкамиПоЗарплатнымПроектам.Command.ВводЛицевыхСчетов</commands>
       <commands>CommonCommand.ЛицевыеСчетаСотрудниковОрганизации</commands>
+      <commands>0:4db88f24-1056-4acf-bcc2-ca757e8e2a27</commands>
       <commands>Document.ПодтверждениеЗачисленияЗарплаты.StandardCommand.OpenList</commands>
       <commands>Document.ПодтверждениеОткрытияЛицевыхСчетовСотрудников.StandardCommand.OpenList</commands>
     </orderFragments>

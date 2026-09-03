@@ -709,6 +709,10 @@
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
+    <choiceParameterLinks>
+      <name>Отбор.Владелец</name>
+      <field>0:e724d3de-9ab1-4689-a5ac-0c8dddf1aec2</field>
+    </choiceParameterLinks>
     <choiceParameters>
       <name>Отбор.ЭтоНациональныйПлатежныйИнструмент</name>
       <value xsi:type="core:BooleanValue">

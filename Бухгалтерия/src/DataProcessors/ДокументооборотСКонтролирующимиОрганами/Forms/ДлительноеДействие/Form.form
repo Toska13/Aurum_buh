@@ -1795,6 +1795,24 @@
         <common>true</common>
       </edit>
     </columns>
+    <columns>
+      <name>ПредставлениеПериода</name>
+      <title>
+        <key>ru</key>
+        <value>Период</value>
+      </title>
+      <id>20</id>
+      <valueType>
+        <types>String</types>
+        <stringQualifiers/>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
   </attributes>
   <attributes>
     <name>ЭтоОбменИзФормы1СОтчетность</name>

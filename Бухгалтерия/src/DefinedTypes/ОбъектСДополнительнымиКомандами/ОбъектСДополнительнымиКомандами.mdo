@@ -212,6 +212,7 @@
     <types>DocumentRef.ВедомостьНаВыплатуЗарплатыВБанк</types>
     <types>DocumentRef.СведенияДляИсчисленияДоплатыКПенсииСЗВ_ДСО</types>
     <types>DocumentRef.ЦепочкаСозданияСтоимостиКонтролируемойСделки</types>
+    <types>DocumentRef.УведомлениеОбОтсутствииОтветаСЭДО</types>
     <types>DocumentRef.ПачкаДокументовСПВ_1</types>
     <types>DocumentRef.ЗаявлениеОЗачетеВСчетПредстоящейОбязанности</types>
     <types>DocumentRef.РегистрацияСведенийОЗастрахованномЛицеФСС</types>

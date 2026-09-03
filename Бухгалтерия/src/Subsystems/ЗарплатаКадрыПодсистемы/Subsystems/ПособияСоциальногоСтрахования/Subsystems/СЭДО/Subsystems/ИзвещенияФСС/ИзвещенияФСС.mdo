@@ -3,7 +3,7 @@
   <name>ИзвещенияФСС</name>
   <synonym>
     <key>ru</key>
-    <value>Извещения ФСС</value>
+    <value>Извещения СФР</value>
   </synonym>
   <content>Role.ДобавлениеИзменениеИзвещенийФСС</content>
   <content>Role.ЧтениеИзвещенийФСС</content>

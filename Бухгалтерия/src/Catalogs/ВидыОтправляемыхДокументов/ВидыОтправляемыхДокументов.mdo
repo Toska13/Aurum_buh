@@ -2324,6 +2324,20 @@
           <value>000000782</value>
         </code>
       </content>
+      <content id="950b42ca-a2ae-497f-87b4-c73616f0199b">
+        <name>ГОЗФорма11</name>
+        <description>Форма 11</description>
+        <code xsi:type="core:StringValue">
+          <value>000000805</value>
+        </code>
+      </content>
+      <content id="e06db099-0aec-4460-bfe7-367d05aa5080">
+        <name>ГОЗФорма13</name>
+        <description>Форма 13</description>
+        <code xsi:type="core:StringValue">
+          <value>000000804</value>
+        </code>
+      </content>
       <content id="f0cb7b85-7d33-421b-b401-b2e38f0cdb86">
         <name>ГОЗФорма14</name>
         <description>Форма 14</description>
@@ -2331,11 +2345,25 @@
           <value>000000795</value>
         </code>
       </content>
+      <content id="08a36e17-59a9-4784-aa47-a0a464abe871">
+        <name>ГОЗФорма16</name>
+        <description>Форма 16</description>
+        <code xsi:type="core:StringValue">
+          <value>000000803</value>
+        </code>
+      </content>
       <content id="9f7ea48d-9f0d-4348-af6f-6453162e1f48">
         <name>ГОЗФорма19д</name>
         <description>Форма 19 (19д)</description>
         <code xsi:type="core:StringValue">
           <value>000000796</value>
+        </code>
+      </content>
+      <content id="016efdc3-6014-48b5-94cc-1bd838b427ba">
+        <name>ГОЗФорма2</name>
+        <description>Форма 2</description>
+        <code xsi:type="core:StringValue">
+          <value>000000806</value>
         </code>
       </content>
       <content id="6e7a0080-e62d-4259-9000-d24fae2bb2e9">
@@ -2364,6 +2392,20 @@
         <description>Форма 20 (20д)</description>
         <code xsi:type="core:StringValue">
           <value>000000789</value>
+        </code>
+      </content>
+      <content id="fd31e260-da36-4bc9-8ca5-8a86b3b72e0d">
+        <name>ГОЗФорма21</name>
+        <description>Форма 21</description>
+        <code xsi:type="core:StringValue">
+          <value>000000802</value>
+        </code>
+      </content>
+      <content id="04e85965-a5c8-45b3-9896-ce7b961d8073">
+        <name>ГОЗФорма23</name>
+        <description>Форма 23</description>
+        <code xsi:type="core:StringValue">
+          <value>000000801</value>
         </code>
       </content>
       <content id="6645e2dc-10c7-4550-a0fc-ae3fcb3b4c5d">
@@ -2434,6 +2476,27 @@
         <description>Форма ОН-0003</description>
         <code xsi:type="core:StringValue">
           <value>000000521</value>
+        </code>
+      </content>
+      <content id="242a39b7-81ee-4148-9491-ec474431d968">
+        <name>ГОЗФорма4д</name>
+        <description>Форма 4д</description>
+        <code xsi:type="core:StringValue">
+          <value>000000808</value>
+        </code>
+      </content>
+      <content id="ce087b80-3044-4610-810e-e60a209dc9c8">
+        <name>ГОЗФорма5д</name>
+        <description>Форма 5д</description>
+        <code xsi:type="core:StringValue">
+          <value>000000809</value>
+        </code>
+      </content>
+      <content id="31f032b3-cbb9-4558-89e2-6e6712184190">
+        <name>ГОЗФорма6д</name>
+        <description>Форма 6д</description>
+        <code xsi:type="core:StringValue">
+          <value>000000810</value>
         </code>
       </content>
     </items>
@@ -4665,6 +4728,13 @@
         <description>Аудиторское заключение о консолидированной финансовой отчетности</description>
         <code xsi:type="core:StringValue">
           <value>000000779</value>
+        </code>
+      </content>
+      <content id="a5960209-9e9e-4592-97b3-b3b3960cc428">
+        <name>Возражения</name>
+        <description>Возражения и подтверждающие документы</description>
+        <code xsi:type="core:StringValue">
+          <value>000000807</value>
         </code>
       </content>
       <content id="dc23bd62-c136-4121-8e9c-27725a4fc5bd">

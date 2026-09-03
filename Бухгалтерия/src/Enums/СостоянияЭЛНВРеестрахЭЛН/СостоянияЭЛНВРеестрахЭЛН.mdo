@@ -32,14 +32,14 @@
     <name>ПринятФСС</name>
     <synonym>
       <key>ru</key>
-      <value>Принят ФСС</value>
+      <value>Принят Фондом</value>
     </synonym>
   </enumValues>
   <enumValues uuid="394605be-5685-4981-a43f-8022a9f888cb">
     <name>НеПринятФСС</name>
     <synonym>
       <key>ru</key>
-      <value>Не принят ФСС</value>
+      <value>Не принят Фондом</value>
     </synonym>
   </enumValues>
 </mdclass:Enum>

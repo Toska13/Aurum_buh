@@ -42,4 +42,11 @@
       <value>Версия V2</value>
     </synonym>
   </enumValues>
+  <enumValues uuid="09421ab3-87c7-4c69-9632-56920f48b371">
+    <name>ВерсияV3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Версия V3</value>
+    </synonym>
+  </enumValues>
 </mdclass:Enum>

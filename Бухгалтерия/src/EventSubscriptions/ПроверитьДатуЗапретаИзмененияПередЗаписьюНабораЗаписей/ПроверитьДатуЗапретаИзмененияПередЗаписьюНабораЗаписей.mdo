@@ -90,6 +90,7 @@
     <types>AccumulationRegisterRecordSet.КнигаУчетаДоходовИРасходовРаздел4</types>
     <types>InformationRegisterRecordSet.НастройкиУчетаУСН</types>
     <types>AccumulationRegisterRecordSet.НДСКосвенныеРасходы</types>
+    <types>InformationRegisterRecordSet.ЗагруженныеБанковскиеВыписки</types>
     <types>InformationRegisterRecordSet.КрупнейшийНалогоплательщикИсторияРегистрацийВНалоговомОргане</types>
     <types>InformationRegisterRecordSet.УдалитьСчетаУчетаВНТТ</types>
     <types>InformationRegisterRecordSet.НастройкиУчетаНДФЛ</types>
@@ -137,6 +138,7 @@
     <types>InformationRegisterRecordSet.НастройкиУчетаНДС</types>
     <types>AccumulationRegisterRecordSet.БюджетРасходы</types>
     <types>InformationRegisterRecordSet.ИПСтандартныеВычетыНаДетей</types>
+    <types>InformationRegisterRecordSet.ОперацииЗагруженныхБанковскихВыписок</types>
     <types>InformationRegisterRecordSet.УменьшениеНалогаНаВзносыПодлежащиеУплате</types>
     <types>AccumulationRegisterRecordSet.НДСЗаписиРаздела7Декларации</types>
     <types>InformationRegisterRecordSet.ЭлементыАмортизацииНМАБухгалтерскийУчет</types>

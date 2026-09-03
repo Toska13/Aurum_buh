@@ -17,6 +17,7 @@
     <types>DocumentObject.СведенияОТрудовойДеятельностиРаботниковСЗВ_ТД</types>
     <types>DocumentObject.ПерерасчетСтраховыхВзносов</types>
     <types>DocumentObject.ПриемНаРаботу</types>
+    <types>DocumentObject.РегистрацияОблагаемойБазыРуководителя</types>
     <types>DocumentObject.ДепонированиеЗарплаты</types>
     <types>DocumentObject.Увольнение</types>
   </source>

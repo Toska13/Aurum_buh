@@ -1883,14 +1883,18 @@
     <navigationPanel/>
     <commandBar>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:82b28ff9-63ce-47a2-9bcb-ab2839a77d77</command>
+        <group>0395d4d7-261d-4ec5-8dd0-27035b3a6284</group>
+        <index>0</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:9408f92c-d2fe-4e06-961a-6f89010d0e42</command>
+        <group>0395d4d7-261d-4ec5-8dd0-27035b3a6284</group>
         <index>3</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:dc3a4a7a-2e8c-4040-b0a8-7356275a37f5</command>
+        <group>0395d4d7-261d-4ec5-8dd0-27035b3a6284</group>
         <index>2</index>
       </cmiFragmentRecord>
     </commandBar>

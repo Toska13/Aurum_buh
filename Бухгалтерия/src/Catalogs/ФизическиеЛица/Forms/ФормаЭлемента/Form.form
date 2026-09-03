@@ -5037,12 +5037,12 @@
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:85bb78fc-9314-442d-8196-1f7ec5eaf389</command>
         <group>FormNavigationPanelImportant</group>
         <index>1</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:fb64cdfc-caff-4685-9289-760e9d327434</command>
         <group>FormNavigationPanelImportant</group>
         <index>0</index>
       </cmiFragmentRecord>
@@ -5063,7 +5063,7 @@
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:2d2bc347-0284-4f32-81e1-1e20f808c858</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
@@ -5071,19 +5071,19 @@
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:5da0061b-55a8-419e-9862-b8cbe19106d0</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:c46f6ddb-08ce-43e2-8a59-e6ddee21b7dc</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:477d0855-4638-4461-9dbc-7dca6799c022</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:561cbff7-35f8-45ea-94a2-64770385363d</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
@@ -5117,11 +5117,11 @@
     </navigationPanel>
     <commandBar>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:2baf6d7a-12ed-4f22-ad96-92bb31b747ff</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:17a50950-6091-4306-9f15-2a621a29c1a0</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>

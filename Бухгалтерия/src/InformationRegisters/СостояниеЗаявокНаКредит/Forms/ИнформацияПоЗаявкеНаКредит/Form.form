@@ -1509,7 +1509,7 @@
   <commandInterface>
     <navigationPanel>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:68896b46-3a1c-4a47-a6d3-6eb88efcb0a2</command>
         <type>Added</type>
         <commandParameter xsi:type="form:DataPath">
           <segments>Запись.ЗаявкаНаКредит</segments>

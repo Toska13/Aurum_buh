@@ -1583,7 +1583,7 @@
     <name>ПособиеВыплачиваетсяФСС</name>
     <synonym>
       <key>ru</key>
-      <value>Пособие выплачивается ФСС</value>
+      <value>Пособие выплачивается СФР</value>
     </synonym>
     <type>
       <types>Boolean</types>
@@ -2847,7 +2847,7 @@
     <name>СреднийЗаработокФСС</name>
     <synonym>
       <key>ru</key>
-      <value>Средний заработок ФСС</value>
+      <value>Средний заработок СФР</value>
     </synonym>
     <standardAttributes>
       <dataHistory>Use</dataHistory>
@@ -2933,7 +2933,7 @@
     <name>ОтработанноеВремяДляСреднегоФСС</name>
     <synonym>
       <key>ru</key>
-      <value>Отработанное время для среднего ФСС</value>
+      <value>Отработанное время для среднего СФР</value>
     </synonym>
     <standardAttributes>
       <dataHistory>Use</dataHistory>
@@ -3910,7 +3910,7 @@
       <name>КодСвязи</name>
       <synonym>
         <key>ru</key>
-        <value>Код родственной связи ФСС</value>
+        <value>Код родственной связи СФР</value>
       </synonym>
       <type>
         <types>String</types>

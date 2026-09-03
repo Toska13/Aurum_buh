@@ -117,6 +117,10 @@
       <command>DataProcessor.ПанелиПростойИнтерфейс.Command.Лиды</command>
       <visible/>
     </visibilityFragments>
+    <visibilityFragments>
+      <command>0:05b013e2-83a6-428b-b88e-112920e8ea9c</command>
+      <visible/>
+    </visibilityFragments>
   </commandsVisibility>
   <commandsOrder>
     <orderFragments>

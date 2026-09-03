@@ -391,5 +391,7 @@
   <content>Constant.РазрешитьДоступКИнтернетСервисам</content>
   <content>FunctionalOption.РазрешитьДоступКИнтернетСервисам</content>
   <content>InformationRegister.БезопасноеХранилищеДанныхОбластейДанных</content>
+  <content>CommonPicture.РазмещениеТекстаАвто</content>
+  <content>CommonPicture.РазмещениеТекстаПереносить</content>
   <parentSubsystem>Subsystem.СтандартныеПодсистемы</parentSubsystem>
 </mdclass:Subsystem>

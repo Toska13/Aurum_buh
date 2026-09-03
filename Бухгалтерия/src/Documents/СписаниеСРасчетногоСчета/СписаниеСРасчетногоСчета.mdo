@@ -1127,6 +1127,10 @@
       <changeMode>DontChange</changeMode>
       <field>Document.СписаниеСРасчетногоСчета.StandardAttribute.Date</field>
     </choiceParameterLinks>
+    <choiceParameterLinks>
+      <name>Организация</name>
+      <field>0:a7967afc-2183-486b-88ae-ed4a9f769f55</field>
+    </choiceParameterLinks>
     <choiceParameters>
       <name>Отбор.ВАрхиве</name>
       <value xsi:type="core:BooleanValue"/>

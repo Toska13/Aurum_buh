@@ -876,7 +876,7 @@
     <navigationPanel/>
     <commandBar>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>2:5e84f940-c919-4387-92e3-b4325c07eacb</command>
         <group>FormCommandBarCreateBasedOn</group>
         <index>0</index>
         <userVisible/>

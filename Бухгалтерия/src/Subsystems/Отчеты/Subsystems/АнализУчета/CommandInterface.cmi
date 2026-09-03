@@ -5,6 +5,10 @@
       <command>Report.РасходыУСН.StandardCommand.Open</command>
       <visible/>
     </visibilityFragments>
+    <visibilityFragments>
+      <command>Report.СверкаБанковскойВыписки.StandardCommand.Open</command>
+      <visible/>
+    </visibilityFragments>
   </commandsVisibility>
   <commandsOrder>
     <orderFragments>
@@ -16,7 +20,9 @@
       <commands>Report.РасходыУСН.Command.РасходыУСН</commands>
       <commands>CommonCommand.НаличиеСчетовФактур</commands>
       <commands>CommonCommand.ОценкаРискаНалоговойПроверки</commands>
+      <commands>CommonCommand.СверкаБанковскойВыписки</commands>
       <commands>CommonCommand.СверкаДокументовСКонтрагентами</commands>
+      <commands>CommonCommand.СверкаДекларацийПрибыльНДС</commands>
     </orderFragments>
   </commandsOrder>
 </cmi:CommandInterface>

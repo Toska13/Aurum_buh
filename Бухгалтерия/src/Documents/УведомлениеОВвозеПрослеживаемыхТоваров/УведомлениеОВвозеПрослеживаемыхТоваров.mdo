@@ -275,6 +275,18 @@
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillChecking>ShowError</fillChecking>
+    <choiceParameterLinks>
+      <name>КодТНВЭД</name>
+      <field>0:efece150-e7ef-4c67-856e-c4ab6926d5e1</field>
+    </choiceParameterLinks>
+    <choiceParameterLinks>
+      <name>Организация</name>
+      <field>0:8ef64dd9-9cb5-45a4-b690-d0e9ac75a02c</field>
+    </choiceParameterLinks>
+    <choiceParameterLinks>
+      <name>ПервичныйДокумент</name>
+      <field>0:1948a590-7671-4462-971a-8bc70470f98e</field>
+    </choiceParameterLinks>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
@@ -324,6 +336,14 @@
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillChecking>ShowError</fillChecking>
+    <choiceParameterLinks>
+      <name>Организация</name>
+      <field>0:8ef64dd9-9cb5-45a4-b690-d0e9ac75a02c</field>
+    </choiceParameterLinks>
+    <choiceParameterLinks>
+      <name>ПервичныйДокумент</name>
+      <field>0:1948a590-7671-4462-971a-8bc70470f98e</field>
+    </choiceParameterLinks>
     <choiceForm>Catalog.КлассификаторТНВЭД.Form.ФормаВыбора</choiceForm>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
@@ -341,6 +361,14 @@
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillChecking>ShowError</fillChecking>
+    <choiceParameterLinks>
+      <name>Организация</name>
+      <field>0:8ef64dd9-9cb5-45a4-b690-d0e9ac75a02c</field>
+    </choiceParameterLinks>
+    <choiceParameterLinks>
+      <name>ПервичныйДокумент</name>
+      <field>0:1948a590-7671-4462-971a-8bc70470f98e</field>
+    </choiceParameterLinks>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>

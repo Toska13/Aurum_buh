@@ -42,7 +42,5 @@
   <content>Enum.ХарактерДеятельности</content>
   <content>Document.РегистрацияОплатыОсновныхСредствДляИП</content>
   <content>InformationRegister.ВидыДеятельностиПредпринимателей</content>
-  <content>Enum.ПособияНаСоциальноеСтрахованиеСамозанятых</content>
-  <content>Enum.СлучаиСоциальногоСтрахованияСамозанятых</content>
   <parentSubsystem>Subsystem.БухгалтерияПредприятияПодсистемы.Subsystem.УчетнаяПолитикаНалогиИОтчеты.Subsystem.СистемаНалогообложения</parentSubsystem>
 </mdclass:Subsystem>

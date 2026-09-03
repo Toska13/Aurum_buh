@@ -7,6 +7,8 @@
   </synonym>
   <includeHelpInContents>true</includeHelpInContents>
   <includeInCommandInterface>true</includeInCommandInterface>
+  <content>9378a2bb-f32b-410e-afdf-c8b908ce97d9</content>
+  <content>e39f4954-10f7-457b-ab0b-a565d9d28236</content>
   <content>CommonCommand.Интерфейс77СправочникиТарифыСтраховыхВзносов</content>
   <parentSubsystem>Subsystem.Интерфейс77Справочники</parentSubsystem>
 </mdclass:Subsystem>

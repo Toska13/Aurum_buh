@@ -1432,7 +1432,7 @@
       <id>109</id>
       <title>
         <key>ru</key>
-        <value>&lt;link e1cib/command/Обработка.ПанелиПростойИнтерфейс.Команда.Отчетность>1С-Отчетность&lt;/></value>
+        <value>&lt;link e1cib/command/Обработка.ПанелиПростойИнтерфейс.Команда.Отчетность>1С-&lt;/>&lt;link e1cib/command/ОбщаяКоманда.ОткрытьФорму1СОтчетностьНаОтчетахПростойИнтерфейс>Отчетность&lt;/></value>
       </title>
       <visible>true</visible>
       <enabled>true</enabled>

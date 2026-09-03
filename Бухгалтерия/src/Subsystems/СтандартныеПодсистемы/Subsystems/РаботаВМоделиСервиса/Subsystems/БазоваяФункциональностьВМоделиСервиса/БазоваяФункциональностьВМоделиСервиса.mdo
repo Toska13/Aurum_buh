@@ -14,5 +14,9 @@
   <content>EventSubscription.КонтрольНеразделенныхНаборовЗаписейПриЗаписи</content>
   <content>EventSubscription.КонтрольНеразделенныхОбъектовПриЗаписи</content>
   <content>CommonModule.РаботаВМоделиСервисаБСП</content>
+  <content>CommonModule.СообщенияОткрытаяАвторизацияПочтовогоСервисаИнтерфейс</content>
+  <content>CommonModule.СообщенияОткрытаяАвторизацияПочтовогоСервисаИнтерфейсСлужебный</content>
+  <content>XDTOPackage.ОткрытаяАвторизацияПочтовогоСервиса_1_0_0_1</content>
+  <content>CommonModule.СообщенияОткрытаяАвторизацияПочтовогоСервисаОбработчикСообщения_1_0_0_1</content>
   <parentSubsystem>Subsystem.СтандартныеПодсистемы.Subsystem.РаботаВМоделиСервиса</parentSubsystem>
 </mdclass:Subsystem>

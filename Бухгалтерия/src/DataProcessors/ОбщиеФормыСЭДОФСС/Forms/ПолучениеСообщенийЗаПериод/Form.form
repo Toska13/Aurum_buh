@@ -327,7 +327,7 @@
       <id>34</id>
       <title>
         <key>ru</key>
-        <value>Получить сообщения СЭДО ФСС за период с</value>
+        <value>Получить сообщения СЭДО за период с</value>
       </title>
       <visible>true</visible>
       <enabled>true</enabled>

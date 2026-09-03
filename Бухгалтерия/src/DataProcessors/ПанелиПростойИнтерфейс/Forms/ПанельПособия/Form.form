@@ -128,16 +128,16 @@
       <shapeRepresentation>None</shapeRepresentation>
     </items>
     <items xsi:type="form:Button">
-      <name>ИзвещенияФСС</name>
-      <id>37</id>
+      <name>УведомленияОВыплатеПособий</name>
+      <id>64</id>
       <visible>true</visible>
       <enabled>true</enabled>
       <userVisible>
         <common>true</common>
       </userVisible>
       <extendedTooltip>
-        <name>ИзвещенияФССРасширеннаяПодсказка</name>
-        <id>38</id>
+        <name>УведомленияОВыплатеПособийРасширеннаяПодсказка</name>
+        <id>65</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -146,7 +146,7 @@
         </extInfo>
       </extendedTooltip>
       <type>UsualButton</type>
-      <commandName>Form.Command.ИзвещенияФСС</commandName>
+      <commandName>Form.Command.УведомленияОВыплатеПособий</commandName>
       <representation>Auto</representation>
       <autoMaxWidth>true</autoMaxWidth>
       <autoMaxHeight>true</autoMaxHeight>
@@ -398,36 +398,6 @@
       <shapeRepresentation>None</shapeRepresentation>
     </items>
     <items xsi:type="form:Button">
-      <name>УведомленияОВыплатеПособий</name>
-      <id>64</id>
-      <visible>true</visible>
-      <enabled>true</enabled>
-      <userVisible>
-        <common>true</common>
-      </userVisible>
-      <extendedTooltip>
-        <name>УведомленияОВыплатеПособийРасширеннаяПодсказка</name>
-        <id>65</id>
-        <type>Label</type>
-        <autoMaxWidth>true</autoMaxWidth>
-        <autoMaxHeight>true</autoMaxHeight>
-        <extInfo xsi:type="form:LabelDecorationExtInfo">
-          <horizontalAlign>Left</horizontalAlign>
-        </extInfo>
-      </extendedTooltip>
-      <type>UsualButton</type>
-      <commandName>Form.Command.УведомленияОВыплатеПособий</commandName>
-      <representation>Auto</representation>
-      <autoMaxWidth>true</autoMaxWidth>
-      <autoMaxHeight>true</autoMaxHeight>
-      <placementArea>UserCmds</placementArea>
-      <textColor xsi:type="core:ColorRef">
-        <color>Style.ЦветГиперссылки</color>
-      </textColor>
-      <representationInContextMenu>Auto</representationInContextMenu>
-      <shapeRepresentation>None</shapeRepresentation>
-    </items>
-    <items xsi:type="form:Button">
       <name>ТекущиеДелаПоСЭДО</name>
       <id>66</id>
       <visible>true</visible>
@@ -549,24 +519,6 @@
     <action xsi:type="form:FormCommandHandlerContainer">
       <handler>
         <name>ОтветыНаЗапросыФССДляРасчетаПособий</name>
-      </handler>
-    </action>
-    <functionalOptions>FunctionalOption.ИспользоватьНачислениеЗарплаты</functionalOptions>
-    <currentRowUse>Auto</currentRowUse>
-  </formCommands>
-  <formCommands>
-    <name>ИзвещенияФСС</name>
-    <title>
-      <key>ru</key>
-      <value>Извещения СЭДО СФР</value>
-    </title>
-    <id>11</id>
-    <use>
-      <common>true</common>
-    </use>
-    <action xsi:type="form:FormCommandHandlerContainer">
-      <handler>
-        <name>ИзвещенияФСС</name>
       </handler>
     </action>
     <functionalOptions>FunctionalOption.ИспользоватьНачислениеЗарплаты</functionalOptions>
@@ -737,7 +689,7 @@
     <name>УведомленияОВыплатеПособий</name>
     <title>
       <key>ru</key>
-      <value>Уведомления СФР о выплате пособий</value>
+      <value>Извещения СФР и уведомления о выплате пособий</value>
     </title>
     <id>20</id>
     <use>

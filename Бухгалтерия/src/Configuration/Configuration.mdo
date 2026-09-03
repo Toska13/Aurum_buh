@@ -20,7 +20,7 @@
   <defaultRoles>Role.АдминистраторСистемы</defaultRoles>
   <defaultRoles>Role.ИнтерактивноеОткрытиеВнешнихОтчетовИОбработок</defaultRoles>
   <vendor>Фирма &quot;1С&quot;</vendor>
-  <version>3.0.203.24</version>
+  <version>3.0.205.22</version>
   <updateCatalogAddress>http://downloads.v8.1c.ru/tmplts/</updateCatalogAddress>
   <useManagedFormInOrdinaryApplication>true</useManagedFormInOrdinaryApplication>
   <useOrdinaryFormInManagedApplication>true</useOrdinaryFormInManagedApplication>
@@ -1041,6 +1041,8 @@
   <commonPictures>CommonPicture.ВыравниваниеПоШирине</commonPictures>
   <commonPictures>CommonPicture.ВысотаСтроки</commonPictures>
   <commonPictures>CommonPicture.ГалкаНазад</commonPictures>
+  <commonPictures>CommonPicture.ГалкаУспешноЗеленаяАнимированная</commonPictures>
+  <commonPictures>CommonPicture.ГалкаУспешноЗеленаяСтатичная</commonPictures>
   <commonPictures>CommonPicture.ГербПФРСиний</commonPictures>
   <commonPictures>CommonPicture.ГербРосстатаСиний</commonPictures>
   <commonPictures>CommonPicture.ГербФНССиний</commonPictures>
@@ -1500,6 +1502,7 @@
   <commonPictures>CommonPicture.ЛоготипМегамаркет</commonPictures>
   <commonPictures>CommonPicture.ЛоготипМинобороны</commonPictures>
   <commonPictures>CommonPicture.ЛоготипНациональныйКаталог48</commonPictures>
+  <commonPictures>CommonPicture.ЛоготипОбменСОтчетностью</commonPictures>
   <commonPictures>CommonPicture.ЛоготипОзонПэй</commonPictures>
   <commonPictures>CommonPicture.ЛоготипОзонПэйЧБ</commonPictures>
   <commonPictures>CommonPicture.ЛоготипОнлайнЗаказы</commonPictures>
@@ -1841,10 +1844,10 @@
   <commonPictures>CommonPicture.ОтборПоСтатусуПодготовлен</commonPictures>
   <commonPictures>CommonPicture.ОтборПоСтатусуСдан</commonPictures>
   <commonPictures>CommonPicture.Отборы</commonPictures>
+  <commonPictures>CommonPicture.АУ_Аурум</commonPictures>
   <commonPictures>CommonPicture.ОтборыГосИС</commonPictures>
   <commonPictures>CommonPicture.ОтветитьВсем</commonPictures>
   <commonPictures>CommonPicture.ОтветитьНаПисьмо</commonPictures>
-  <commonPictures>CommonPicture.АУ_Аурум</commonPictures>
   <commonPictures>CommonPicture.ОтветитьНаЭлектронноеПисьмо</commonPictures>
   <commonPictures>CommonPicture.ОтветитьНаЭлектронноеПисьмоВсем</commonPictures>
   <commonPictures>CommonPicture.ОтветНаЗапрос</commonPictures>
@@ -2032,6 +2035,7 @@
   <commonPictures>CommonPicture.ПодключениеБЭД</commonPictures>
   <commonPictures>CommonPicture.ПодключениеБЭДЖелтая</commonPictures>
   <commonPictures>CommonPicture.ПодключениеБЭДЗеленая</commonPictures>
+  <commonPictures>CommonPicture.ПодключениеБЭДКоллекция</commonPictures>
   <commonPictures>CommonPicture.ПодключениеБЭДСерая</commonPictures>
   <commonPictures>CommonPicture.ПодключениеОбсуждений</commonPictures>
   <commonPictures>CommonPicture.Подменю</commonPictures>
@@ -2489,6 +2493,7 @@
   <commonPictures>CommonPicture.СостояниеСверкиОтправленЗапрос</commonPictures>
   <commonPictures>CommonPicture.СостояниеСверкиПолученОтвет</commonPictures>
   <commonPictures>CommonPicture.СостояниеСвязанногоДокументаРаспознаванияДокументов</commonPictures>
+  <commonPictures>CommonPicture.СостоянияВводаПинКодаОблачнойОтчетности</commonPictures>
   <commonPictures>CommonPicture.СостоянияДелХраненияДокументов24</commonPictures>
   <commonPictures>CommonPicture.СостоянияДокумента</commonPictures>
   <commonPictures>CommonPicture.СостоянияДокументовБЭД</commonPictures>
@@ -2665,6 +2670,8 @@
   <commonPictures>CommonPicture.ТребуетВниманияБЭД</commonPictures>
   <commonPictures>CommonPicture.ТребуетВниманияЖелтыйШарБЭД</commonPictures>
   <commonPictures>CommonPicture.ТрекерСервисДоставки</commonPictures>
+  <commonPictures>CommonPicture.ТреугольникВниманиеОранжевыйАнимированный</commonPictures>
+  <commonPictures>CommonPicture.ТреугольникВниманиеОранжевыйСтатичный</commonPictures>
   <commonPictures>CommonPicture.УведомлениеСервиса</commonPictures>
   <commonPictures>CommonPicture.УвеличитьШрифт</commonPictures>
   <commonPictures>CommonPicture.УдалитьВсеСтраницы</commonPictures>
@@ -3186,6 +3193,7 @@
   <roles>Role.ДобавлениеИзменениеТорговыеПредложения</roles>
   <roles>Role.ДобавлениеИзменениеТранспортныхНакладныхЕГАИС</roles>
   <roles>Role.ДобавлениеИзменениеТребованийНакладных</roles>
+  <roles>Role.ДобавлениеИзменениеТСПИоТ</roles>
   <roles>Role.ДобавлениеИзменениеУведомленийОбОтгрузкеМаркированныхТоваровГИСМ</roles>
   <roles>Role.ДобавлениеИзменениеУведомленийОПланируемомИмпортеЕГАИС</roles>
   <roles>Role.ДобавлениеИзменениеУведомленийОПоступленииМаркированныхТоваровГИСМ</roles>
@@ -3332,6 +3340,7 @@
   <roles>Role.ПодсистемаПростойИнтерфейсТовары</roles>
   <roles>Role.ПодсистемаСклад</roles>
   <roles>Role.ПодсистемаСправочники</roles>
+  <roles>Role.ПодтверждениеОтправкиДанныхВОтчетность24</roles>
   <roles>Role.ПоискТорговыхПредложенийБизнесСеть</roles>
   <roles>Role.ПолныеПрава</roles>
   <roles>Role.ПолучениеОбновленийВнешнихКомпонент</roles>
@@ -3385,21 +3394,22 @@
   <roles>Role.ПросмотрРасчетовСКонтрагентами</roles>
   <roles>Role.ПросмотрСвязанныеДокументы</roles>
   <roles>Role.ПубликацияРасчетныхЛистков</roles>
-  <roles>Role.РаботаСЗаявкамиНаЛьготныйКредит</roles>
-  <roles>Role.РаботаСЭлектроннойПочтойБП</roles>
   <roles>Role.АУ_БазовыеПрава</roles>
   <roles>Role.АУ_РедактированиеНовойНСИ</roles>
+  <roles>Role.РаботаСЗаявкамиНаЛьготныйКредит</roles>
+  <roles>Role.РаботаСЭлектроннойПочтойБП</roles>
   <roles>Role.РазрешитьКодыМаркировкиСОшибкамиПроверкиНаККТ</roles>
   <roles>Role.РаспознаваниеДокументов</roles>
   <roles>Role.РасшифровкаДанных</roles>
   <roles>Role.РедактированиеКалькуляцииРасходов</roles>
   <roles>Role.РедактированиеНовостей</roles>
   <roles>Role.РедактированиеПечатныхФорм</roles>
+  <roles>Role.АУ_РаботаСОновнымиСредствамиИТ</roles>
   <roles>Role.РедактированиеРеквизитовОбъектов</roles>
   <roles>Role.РежимТехническогоСпециалиста</roles>
-  <roles>Role.АУ_РаботаСОновнымиСредствамиИТ</roles>
   <roles>Role.СкрытиеНоменклатуры</roles>
   <roles>Role.СозданиеЗаказовНаДоставку</roles>
+  <roles>Role.СозданиеНастроекПодключенияКОтчетность24</roles>
   <roles>Role.СозданиеРезервнойКопииВОблачномАрхиве</roles>
   <roles>Role.СохранениеДанныхПользователя</roles>
   <roles>Role.УдалениеЭлектронныхПодписей</roles>
@@ -3424,10 +3434,10 @@
   <roles>Role.ЧтениеАнкетПерсУчета</roles>
   <roles>Role.ЧтениеБанковскихКарт</roles>
   <roles>Role.ЧтениеБанковскихСчетов</roles>
+  <roles>Role.АУ_Бухгалтер</roles>
   <roles>Role.ЧтениеБухгалтерскогоУчетаЗарплаты</roles>
   <roles>Role.ЧтениеВариантовОтчетов</roles>
   <roles>Role.ЧтениеВедомостейНаВыплатуЗарплатыВнешних</roles>
-  <roles>Role.АУ_Бухгалтер</roles>
   <roles>Role.ЧтениеВерсийОбъектов</roles>
   <roles>Role.ЧтениеВетеринарноСопроводительныхДокументовВЕТИС</roles>
   <roles>Role.ЧтениеВидыОплатОрганизаций</roles>
@@ -3603,10 +3613,10 @@
   <roles>Role.ЧтениеСогласийНаПрисоединениеКЭДОБЗК</roles>
   <roles>Role.ЧтениеСоответствияНоменклатурыВЕТИС</roles>
   <roles>Role.ЧтениеСостоянийОригиналовПервичныхДокументов</roles>
+  <roles>Role.АУ_Аудитор</roles>
   <roles>Role.ЧтениеСписаниеКодовМаркировкиИСМП</roles>
   <roles>Role.ЧтениеСписаниеПартийЗЕРНО</roles>
   <roles>Role.ЧтениеСписанийТоваров</roles>
-  <roles>Role.АУ_Аудитор</roles>
   <roles>Role.ЧтениеСпискаЗадач</roles>
   <roles>Role.ЧтениеСпискаФизическихЛиц</roles>
   <roles>Role.ЧтениеСпособовДоставки</roles>
@@ -3619,6 +3629,7 @@
   <roles>Role.ЧтениеТорговыеПредложения</roles>
   <roles>Role.ЧтениеТранспортныхНакладныхЕГАИС</roles>
   <roles>Role.ЧтениеТребованийНакладных</roles>
+  <roles>Role.ЧтениеТСПИоТ</roles>
   <roles>Role.ЧтениеУведомленийОбОтгрузкеМаркированныхТоваровГИСМ</roles>
   <roles>Role.ЧтениеУведомленийОПланируемомИмпортеЕГАИС</roles>
   <roles>Role.ЧтениеУведомленийОПоступленииМаркированныхТоваровГИСМ</roles>
@@ -3732,6 +3743,7 @@
   <commonTemplates>CommonTemplate.КомпонентаПоискаСтрок</commonTemplates>
   <commonTemplates>CommonTemplate.КомпонентаРутокенМобильногоЭДО</commonTemplates>
   <commonTemplates>CommonTemplate.КомпонентаСканированияДокументов_3_0_1_1033</commonTemplates>
+  <commonTemplates>CommonTemplate.КомпонентаШиныОтчетности</commonTemplates>
   <commonTemplates>CommonTemplate.КонтролируемыеСделкиСпискиКодов</commonTemplates>
   <commonTemplates>CommonTemplate.МакетОтображенияКартинкиДокумента</commonTemplates>
   <commonTemplates>CommonTemplate.МакетОформленияКомпоновкиДанныхРеестра</commonTemplates>
@@ -3864,6 +3876,7 @@
   <commonTemplates>CommonTemplate.СведенияИзСчетовФактур</commonTemplates>
   <commonTemplates>CommonTemplate.СведенияИзСчетовФактур2025Кв1</commonTemplates>
   <commonTemplates>CommonTemplate.СервисСверкиРасчетовЗаявлениеОПереключенииЛогинаИТС</commonTemplates>
+  <commonTemplates>CommonTemplate.Сертификаты1СТСПИоТ_ru</commonTemplates>
   <commonTemplates>CommonTemplate.СклоненияДолжностейЛицСПравомПодписи</commonTemplates>
   <commonTemplates>CommonTemplate.СоответствиеТэговОбщимФормам</commonTemplates>
   <commonTemplates>CommonTemplate.СписокДокументов</commonTemplates>
@@ -4531,7 +4544,6 @@
   <commonModules>CommonModule.ИнтеграцияБСПБЭДКлиент</commonModules>
   <commonModules>CommonModule.ИнтеграцияБСПБЭДКлиентСервер</commonModules>
   <commonModules>CommonModule.ИнтеграцияБСПБЭДПовтИсп</commonModules>
-  <commonModules>CommonModule.ИнтеграцияБСПБЭДСлужебный</commonModules>
   <commonModules>CommonModule.ИнтеграцияБСПБЭДСлужебныйВызовСервера</commonModules>
   <commonModules>CommonModule.ИнтеграцияБСПБЭДСлужебныйКлиент</commonModules>
   <commonModules>CommonModule.ИнтеграцияБСПБЭДСлужебныйКлиентСервер</commonModules>
@@ -4692,6 +4704,11 @@
   <commonModules>CommonModule.ИнтеграцияСКоннект</commonModules>
   <commonModules>CommonModule.ИнтеграцияСКоннектВызовСервера</commonModules>
   <commonModules>CommonModule.ИнтеграцияСКоннектКлиент</commonModules>
+  <commonModules>CommonModule.ИнтеграцияСОтчетность24</commonModules>
+  <commonModules>CommonModule.ИнтеграцияСОтчетность24ВызовСервера</commonModules>
+  <commonModules>CommonModule.ИнтеграцияСОтчетность24Клиент</commonModules>
+  <commonModules>CommonModule.ИнтеграцияСОтчетность24КлиентСервер</commonModules>
+  <commonModules>CommonModule.ИнтеграцияСОтчетность24ПовтИсп</commonModules>
   <commonModules>CommonModule.ИнтеграцияСПлатежнымиСистемамиБП</commonModules>
   <commonModules>CommonModule.ИнтеграцияСПлатежнымиСистемамиБПВызовСервера</commonModules>
   <commonModules>CommonModule.ИнтеграцияСПлатежнымиСистемамиБПКлиент</commonModules>
@@ -5092,6 +5109,9 @@
   <commonModules>CommonModule.МенеджерОборудованияМаркировкаСлужебныйКлиентСервер</commonModules>
   <commonModules>CommonModule.МенеджерОборудованияПовтИсп</commonModules>
   <commonModules>CommonModule.МенеджерОборудованияТСПИоТ</commonModules>
+  <commonModules>CommonModule.МенеджерОборудованияТСПИоТВызовСервера</commonModules>
+  <commonModules>CommonModule.МенеджерОборудованияТСПИоТКлиент</commonModules>
+  <commonModules>CommonModule.МенеджерОборудованияТСПИоТПереопределяемый</commonModules>
   <commonModules>CommonModule.МенеджерОфлайнОборудования</commonModules>
   <commonModules>CommonModule.МенеджерОфлайнОборудованияWebСервис</commonModules>
   <commonModules>CommonModule.МенеджерОфлайнОборудованияВызовСервера</commonModules>
@@ -5128,6 +5148,7 @@
   <commonModules>CommonModule.МобильныйКлиентБПФормаСписка</commonModules>
   <commonModules>CommonModule.МобильныйЭДО</commonModules>
   <commonModules>CommonModule.МобильныйЭДОКлиент</commonModules>
+  <commonModules>CommonModule.МобильныйЭДОСлужебный</commonModules>
   <commonModules>CommonModule.МобильныйЭДОСлужебныйВызовСервера</commonModules>
   <commonModules>CommonModule.МобильныйЭДОСлужебныйКлиент</commonModules>
   <commonModules>CommonModule.МоиЗадачи</commonModules>
@@ -5778,6 +5799,15 @@
   <commonModules>CommonModule.ОтражениеЗарплатыВУчетеБазовый</commonModules>
   <commonModules>CommonModule.ОтражениеЗарплатыВУчетеВнутренний</commonModules>
   <commonModules>CommonModule.ОтражениеЗарплатыВУчетеПовтИсп</commonModules>
+  <commonModules>CommonModule.Отчетность24БРО</commonModules>
+  <commonModules>CommonModule.Отчетность24БРОКлиент</commonModules>
+  <commonModules>CommonModule.Отчетность24БРОКлиентПереопределяемый</commonModules>
+  <commonModules>CommonModule.Отчетность24БРОКлиентСервер</commonModules>
+  <commonModules>CommonModule.Отчетность24БРОСериализация</commonModules>
+  <commonModules>CommonModule.Отчетность24БРОСериализацияПовтИсп</commonModules>
+  <commonModules>CommonModule.Отчетность24БРОШинаСлужебный</commonModules>
+  <commonModules>CommonModule.Отчетность24БРОШинаУведомления</commonModules>
+  <commonModules>CommonModule.Отчетность24БРОШинаУведомленияВызовСервера</commonModules>
   <commonModules>CommonModule.ОтчетностьВБанкиГлобальный</commonModules>
   <commonModules>CommonModule.ОтчетностьВБанкиСлужебный</commonModules>
   <commonModules>CommonModule.ОтчетностьВБанкиСлужебныйВызовСервера</commonModules>
@@ -6214,6 +6244,7 @@
   <commonModules>CommonModule.РаботаВБезопасномРежимеПереопределяемый</commonModules>
   <commonModules>CommonModule.РаботаВБезопасномРежимеСлужебный</commonModules>
   <commonModules>CommonModule.РаботаВБезопасномРежимеСлужебныйВМоделиСервиса</commonModules>
+  <commonModules>CommonModule.АУ_ОбщиеПроцедурыИФункцииВызовСервера</commonModules>
   <commonModules>CommonModule.РаботаВМоделиСервиса</commonModules>
   <commonModules>CommonModule.РаботаВМоделиСервисаБИП</commonModules>
   <commonModules>CommonModule.РаботаВМоделиСервисаБРО</commonModules>
@@ -6232,7 +6263,6 @@
   <commonModules>CommonModule.РаботаСАбонентамиЭДОКлиентСервер</commonModules>
   <commonModules>CommonModule.РаботаСАбонентамиЭДОСлужебный</commonModules>
   <commonModules>CommonModule.РаботаСАдресами</commonModules>
-  <commonModules>CommonModule.АУ_ОбщиеПроцедурыИФункцииВызовСервера</commonModules>
   <commonModules>CommonModule.РаботаСАдресамиКлиент</commonModules>
   <commonModules>CommonModule.РаботаСАдресамиКлиентСервер</commonModules>
   <commonModules>CommonModule.РаботаСАдресамиПовтИсп</commonModules>
@@ -6573,8 +6603,11 @@
   <commonModules>CommonModule.РегламентыЭПД_ЭЗЗ</commonModules>
   <commonModules>CommonModule.РегламентыЭПД_ЭЗН</commonModules>
   <commonModules>CommonModule.РегламентыЭПД_ЭПЛ</commonModules>
+  <commonModules>CommonModule.РегламентыЭПД_ЭПЭ</commonModules>
   <commonModules>CommonModule.РегламентыЭПД_ЭСВ</commonModules>
+  <commonModules>CommonModule.РегламентыЭПД_ЭСР</commonModules>
   <commonModules>CommonModule.РегламентыЭПД_ЭТрН</commonModules>
+  <commonModules>CommonModule.РегламентыЭПД_ЭЭР</commonModules>
   <commonModules>CommonModule.РегулярнаяОтправкаСотрудников</commonModules>
   <commonModules>CommonModule.РегулярнаяОтправкаСотрудниковБазовый</commonModules>
   <commonModules>CommonModule.РегулярнаяОтправкаСотрудниковВнутренний</commonModules>
@@ -6668,6 +6701,7 @@
   <commonModules>CommonModule.СервисEDIКлиент</commonModules>
   <commonModules>CommonModule.СервисEDIСлужебный</commonModules>
   <commonModules>CommonModule.СервисEDIСлужебныйКлиент</commonModules>
+  <commonModules>CommonModule.СервисEDIСлужебныйКлиентСервер</commonModules>
   <commonModules>CommonModule.СервисВзаимодействияМПЭПД</commonModules>
   <commonModules>CommonModule.СервисВзаимодействияМПЭПДВызовСервера</commonModules>
   <commonModules>CommonModule.СервисВзаимодействияМПЭПДКлиент</commonModules>
@@ -6794,6 +6828,8 @@
   <commonModules>CommonModule.СобытияФормСАТУРНПереопределяемый</commonModules>
   <commonModules>CommonModule.СовместноеИспользование</commonModules>
   <commonModules>CommonModule.СовместноеИспользованиеБПКлиент</commonModules>
+  <commonModules>CommonModule.АУ_ПолучениеДанныхСервис</commonModules>
+  <commonModules>CommonModule.АУ_ПолучениеДанныхСервер</commonModules>
   <commonModules>CommonModule.СовместноеИспользованиеВебСервис</commonModules>
   <commonModules>CommonModule.СовместноеИспользованиеВызовСервера</commonModules>
   <commonModules>CommonModule.СовместноеИспользованиеКлиент</commonModules>
@@ -6816,8 +6852,6 @@
   <commonModules>CommonModule.СообщенияАдминистрированиеОбменаДаннымиУправлениеИнтерфейс</commonModules>
   <commonModules>CommonModule.СообщенияАдминистрированиеОбменаДаннымиУправлениеОбработчикСообщения_2_1_2_1</commonModules>
   <commonModules>CommonModule.СообщенияАдминистрированиеОбменаДаннымиУправлениеОбработчикСообщения_3_0_1_1</commonModules>
-  <commonModules>CommonModule.АУ_ПолучениеДанныхСервис</commonModules>
-  <commonModules>CommonModule.АУ_ПолучениеДанныхСервер</commonModules>
   <commonModules>CommonModule.СообщенияАдминистрированиеОбменаДаннымиУправлениеТрансляция_2_1_2_1</commonModules>
   <commonModules>CommonModule.СообщенияАдминистрированиеСводныеПриложенияКонтрольИнтерфейс</commonModules>
   <commonModules>CommonModule.СообщенияАдминистрированиеСводныеПриложенияУправлениеИнтерфейс</commonModules>
@@ -7247,6 +7281,7 @@
   <commonModules>CommonModule.УчетНДФЛДокументы</commonModules>
   <commonModules>CommonModule.УчетНДФЛДокументыБазовый</commonModules>
   <commonModules>CommonModule.УчетНДФЛДокументыВнутренний</commonModules>
+  <commonModules>CommonModule.АУ_СозданиеЭлементовФормы</commonModules>
   <commonModules>CommonModule.УчетНДФЛЗаполнениеОтчетности</commonModules>
   <commonModules>CommonModule.УчетНДФЛКлиент</commonModules>
   <commonModules>CommonModule.УчетНДФЛКлиентБазовый</commonModules>
@@ -7269,7 +7304,6 @@
   <commonModules>CommonModule.УчетныеЗаписиЭДО</commonModules>
   <commonModules>CommonModule.УчетныеЗаписиЭДОИнтеграцияЦентраЭДО</commonModules>
   <commonModules>CommonModule.УчетныеЗаписиЭДОИнтеграцияЦентраЭДОВызовСервера</commonModules>
-  <commonModules>CommonModule.АУ_СозданиеЭлементовФормы</commonModules>
   <commonModules>CommonModule.УчетныеЗаписиЭДОИнтеграцияЦентраЭДОКлиент</commonModules>
   <commonModules>CommonModule.УчетныеЗаписиЭДОИнтеграцияЦентраЭДОКлиентСервер</commonModules>
   <commonModules>CommonModule.УчетныеЗаписиЭДОКлиент</commonModules>
@@ -7825,6 +7859,7 @@
   <xDTOPackages>XDTOPackage.EnterpriseData_1_21_1</xDTOPackages>
   <xDTOPackages>XDTOPackage.EnterpriseData_1_22_1</xDTOPackages>
   <xDTOPackages>XDTOPackage.EnterpriseData_1_23_1</xDTOPackages>
+  <xDTOPackages>XDTOPackage.EnterpriseData_1_25_1</xDTOPackages>
   <xDTOPackages>XDTOPackage.EnterpriseData_1_3_20</xDTOPackages>
   <xDTOPackages>XDTOPackage.EnterpriseData_1_4_20</xDTOPackages>
   <xDTOPackages>XDTOPackage.EnterpriseData_1_5_22</xDTOPackages>
@@ -8681,6 +8716,7 @@
   <scheduledJobs>ScheduledJob.ПолучениеРезультатовИзСервисаМобильнойПодписи</scheduledJobs>
   <scheduledJobs>ScheduledJob.ПолучениеРезультатовОтправкиОтчетности</scheduledJobs>
   <scheduledJobs>ScheduledJob.ПолучениеСобытийМПЭПД</scheduledJobs>
+  <scheduledJobs>ScheduledJob.ПолучениеСообщенийИзОтчетность24</scheduledJobs>
   <scheduledJobs>ScheduledJob.ПолучениеСпискаТребуемыхСтатФорм</scheduledJobs>
   <scheduledJobs>ScheduledJob.ПолучениеСтатусовСамозанятых</scheduledJobs>
   <scheduledJobs>ScheduledJob.ПолучениеСтатусовЭлектронныхПисем</scheduledJobs>
@@ -9132,7 +9168,14 @@
   <functionalOptions>FunctionalOption.ОтображатьПодсистемуЗарплата</functionalOptions>
   <functionalOptions>FunctionalOption.ОтображатьПодсистемуЗарплатаИКадры</functionalOptions>
   <functionalOptions>FunctionalOption.ОтображатьПодсистемуСотрудники</functionalOptions>
+  <functionalOptions>FunctionalOption.ОтображатьРазделАУСНПоТекущимЗадачам</functionalOptions>
+  <functionalOptions>FunctionalOption.ОтображатьРазделНДСПоТекущимЗадачам</functionalOptions>
+  <functionalOptions>FunctionalOption.ОтображатьРазделНДФЛИППоТекущимЗадачам</functionalOptions>
+  <functionalOptions>FunctionalOption.ОтображатьРазделНПДПоТекущимЗадачам</functionalOptions>
+  <functionalOptions>FunctionalOption.ОтображатьРазделПрибыльПоТекущимЗадачам</functionalOptions>
+  <functionalOptions>FunctionalOption.ОтображатьРазделПСНПоТекущимЗадачам</functionalOptions>
   <functionalOptions>FunctionalOption.ОтображатьРазделТовары</functionalOptions>
+  <functionalOptions>FunctionalOption.ОтображатьРазделУСНПоТекущимЗадачам</functionalOptions>
   <functionalOptions>FunctionalOption.ОтображатьРазделыДокументыТоварыКонтрагенты</functionalOptions>
   <functionalOptions>FunctionalOption.ОтображатьРасчетыНДФЛАУСН</functionalOptions>
   <functionalOptions>FunctionalOption.ОтправлятьПисьмаВФорматеHTML</functionalOptions>
@@ -9238,6 +9281,7 @@
   <functionalOptions>FunctionalOption.СтандартныеПодсистемыВАвтономномРежиме</functionalOptions>
   <functionalOptions>FunctionalOption.СтандартныеПодсистемыВЛокальномРежиме</functionalOptions>
   <functionalOptions>FunctionalOption.СтандартныеПодсистемыВМоделиСервиса</functionalOptions>
+  <functionalOptions>FunctionalOption.СуществуетВнутреннийТСПИоТ</functionalOptions>
   <functionalOptions>FunctionalOption.ТехнологияСервисаВАвтономномРежиме</functionalOptions>
   <functionalOptions>FunctionalOption.ТехнологияСервисаВЛокальномРежиме</functionalOptions>
   <functionalOptions>FunctionalOption.ТехнологияСервисаВЛокальномРежимеПростойИнтерфейс</functionalOptions>
@@ -9375,6 +9419,7 @@
   <definedTypes>DefinedType.ДоговорКонтрагентаИС</definedTypes>
   <definedTypes>DefinedType.ДоговорСКонтрагентомЭДО</definedTypes>
   <definedTypes>DefinedType.ДоговорыБРД</definedTypes>
+  <definedTypes>DefinedType.ДоговорЭПД</definedTypes>
   <definedTypes>DefinedType.ДокументЗачисленияЗарплаты</definedTypes>
   <definedTypes>DefinedType.ДокументИнформированияГИСМ</definedTypes>
   <definedTypes>DefinedType.ДокументОбъектПоступленияМаркированныхТоваровГИСМ</definedTypes>
@@ -9425,8 +9470,11 @@
   <definedTypes>DefinedType.ДокументыОснованияЭЗЗ_ЭПД</definedTypes>
   <definedTypes>DefinedType.ДокументыОснованияЭЗН_ЭПД</definedTypes>
   <definedTypes>DefinedType.ДокументыОснованияЭПЛ_ЭПД</definedTypes>
+  <definedTypes>DefinedType.ДокументыОснованияЭПЭ_ЭПД</definedTypes>
   <definedTypes>DefinedType.ДокументыОснованияЭСВ_ЭПД</definedTypes>
+  <definedTypes>DefinedType.ДокументыОснованияЭСР_ЭПД</definedTypes>
   <definedTypes>DefinedType.ДокументыОснованияЭТрН_ЭПД</definedTypes>
+  <definedTypes>DefinedType.ДокументыОснованияЭЭР_ЭПД</definedTypes>
   <definedTypes>DefinedType.ДокументыПоддерживающиеОтложенныеРасчетыСКонтрагентами</definedTypes>
   <definedTypes>DefinedType.ДокументыПоЗаявкамКабинетСотрудника</definedTypes>
   <definedTypes>DefinedType.ДокументыРемонтаОС</definedTypes>
@@ -9737,6 +9785,7 @@
   <definedTypes>DefinedType.СтатусыОбработкиДокументовЕГАИС</definedTypes>
   <definedTypes>DefinedType.СтатусыОбработкиДокументовИСМП</definedTypes>
   <definedTypes>DefinedType.СторонаМЧД</definedTypes>
+  <definedTypes>DefinedType.СтранаЭПД</definedTypes>
   <definedTypes>DefinedType.Строка200ЕГАИС</definedTypes>
   <definedTypes>DefinedType.СтрокаВЕТИС</definedTypes>
   <definedTypes>DefinedType.СтрокаЕГАИС</definedTypes>
@@ -10371,6 +10420,7 @@
   <commonCommands>CommonCommand.РеквизитыОрганизации</commonCommands>
   <commonCommands>CommonCommand.РолиИИсполнителиЗадач</commonCommands>
   <commonCommands>CommonCommand.СведенияОПользователе</commonCommands>
+  <commonCommands>CommonCommand.СверкаБанковскойВыписки</commonCommands>
   <commonCommands>CommonCommand.СверкаДанныхУчетаНДС</commonCommands>
   <commonCommands>CommonCommand.СверкаДанныхУчетаНДСПростойИнтерфейс</commonCommands>
   <commonCommands>CommonCommand.СверкаДекларацийПрибыльНДС</commonCommands>
@@ -10933,6 +10983,7 @@
   <constants>Constant.КаталогСообщенийОбменаДаннымиДляLinux</constants>
   <constants>Constant.КаталогСообщенийОбменаДаннымиДляWindows</constants>
   <constants>Constant.КлассификаторОшибокКриптографии</constants>
+  <constants>Constant.КлиентШиныОтчетности</constants>
   <constants>Constant.КлючДоступаКСервисуЭДО</constants>
   <constants>Constant.КлючОбластиДанных</constants>
   <constants>Constant.КлючПодписиТокенаДоступа1СДокументооборот</constants>
@@ -11051,8 +11102,8 @@
   <constants>Constant.ПараметрыИтоговИАгрегатов</constants>
   <constants>Constant.ПараметрыПереходаСРедакции20</constants>
   <constants>Constant.ПараметрыРезервногоКопирования</constants>
-  <constants>Constant.ПараметрыРезервногоКопированияВОблачныйАрхив20</constants>
   <constants>Constant.АУ_ИмяФайлаОбменаЗагрузкиИзЗУП</constants>
+  <constants>Constant.ПараметрыРезервногоКопированияВОблачныйАрхив20</constants>
   <constants>Constant.ПараметрыСеансаЗагрузкиРаспознанныхДокументов</constants>
   <constants>Constant.ПараметрыТестированияУниверсальногоОбменаСБанками</constants>
   <constants>Constant.ПараметрыХраненияФайловВИБ</constants>
@@ -11142,6 +11193,7 @@
   <constants>Constant.СведенияОбОбновленииИБ</constants>
   <constants>Constant.СвойстваИсправленийПередОбновлениемИБ</constants>
   <constants>Constant.СвойстваСПАРКРиски</constants>
+  <constants>Constant.СекретШиныОтчетности</constants>
   <constants>Constant.СервисКабинетСотрудникаВЛокальнойСети</constants>
   <constants>Constant.СервисПереводаТекста</constants>
   <constants>Constant.СинхронизироватьДанныеСПриложениемВИнтернетеПриЗавершенииРаботыПрограммы</constants>
@@ -11178,6 +11230,7 @@
   <constants>Constant.СтандартныеПодсистемыВАвтономномРежиме</constants>
   <constants>Constant.СтатусОбновленияКонфигурации</constants>
   <constants>Constant.СтатусСверткиИнформационнойБазы</constants>
+  <constants>Constant.СуществуетВнутреннийТСПИоТ</constants>
   <constants>Constant.ТекстИнформированияПользователяОНедоступностиФайлаВАрхиве</constants>
   <constants>Constant.ТехнологияСервисаВЛокальномРежимеПростойИнтерфейс</constants>
   <constants>Constant.ТехнологияСервисаВМоделиСервисаПростойИнтерфейс</constants>
@@ -11417,6 +11470,7 @@
   <commonForms>CommonForm.МаркетплейсыЗагрузкаФайлов</commonForms>
   <commonForms>CommonForm.МашиночитаемыеДоверенности</commonForms>
   <commonForms>CommonForm.МножественныйОтборСписка</commonForms>
+  <commonForms>CommonForm.МобильныйКлиентПросмотрРегОтчетности</commonForms>
   <commonForms>CommonForm.МониторОсновныхПоказателей</commonForms>
   <commonForms>CommonForm.МониторСинхронизацииДанныхВМоделиСервиса</commonForms>
   <commonForms>CommonForm.НалогиИОтчеты</commonForms>
@@ -11451,8 +11505,8 @@
   <commonForms>CommonForm.НастройкиЗарплаты</commonForms>
   <commonForms>CommonForm.НастройкиПлатежныхПорученийТребований</commonForms>
   <commonForms>CommonForm.НастройкиПолученияВременныхПаролей</commonForms>
-  <commonForms>CommonForm.НастройкиПравОбъектов</commonForms>
   <commonForms>CommonForm.НастройкиСканированияКодовМаркировки</commonForms>
+  <commonForms>CommonForm.НастройкиПравОбъектов</commonForms>
   <commonForms>CommonForm.НастройкиПроверкиКонтрагентов</commonForms>
   <commonForms>CommonForm.НастройкиРегистрацииСобытийДоступаКДанным</commonForms>
   <commonForms>CommonForm.НастройкиРегистрацииСобытийДоступаКПерсональнымДанным</commonForms>
@@ -11811,6 +11865,7 @@
   <catalogs>Catalog.ДенежныеДокументы</catalogs>
   <catalogs>Catalog.ДепонированиеЗарплатыПрисоединенныеФайлы</catalogs>
   <catalogs>Catalog.ДоверенностиНалогоплательщика</catalogs>
+  <catalogs>Catalog.ДоверенностьПрисоединенныеФайлы</catalogs>
   <catalogs>Catalog.ДоговорРаботыУслугиПрисоединенныеФайлы</catalogs>
   <catalogs>Catalog.ДоговорыКонтрагентов</catalogs>
   <catalogs>Catalog.ДоговорыКонтрагентовПрисоединенныеФайлы</catalogs>
@@ -12157,16 +12212,17 @@
   <catalogs>Catalog.Пользователи</catalogs>
   <catalogs>Catalog.ПользователиВЕТИС</catalogs>
   <catalogs>Catalog.ПользовательскиеНастройкиОтчетов</catalogs>
-  <catalogs>Catalog.ПоляФормСтатистики</catalogs>
   <catalogs>Catalog.АУ_ВидыДеятельности</catalogs>
   <catalogs>Catalog.АУ_Объекты</catalogs>
   <catalogs>Catalog.АУ_ОсновныеСредстваИТ</catalogs>
+  <catalogs>Catalog.ПоляФормСтатистики</catalogs>
   <catalogs>Catalog.ПоставляемыеДанные</catalogs>
   <catalogs>Catalog.ПоставляемыеДополнительныеОтчетыИОбработки</catalogs>
   <catalogs>Catalog.ПоставляемыеРасширения</catalogs>
   <catalogs>Catalog.ПоставщикиУслугСервиса</catalogs>
   <catalogs>Catalog.ПоступлениеВАрендуПрисоединенныеФайлы</catalogs>
   <catalogs>Catalog.ПоступлениеДопРасходовПрисоединенныеФайлы</catalogs>
+  <catalogs>Catalog.ПоступлениеИзПереработкиПрисоединенныеФайлы</catalogs>
   <catalogs>Catalog.ПоступлениеНаРасчетныйСчетПрисоединенныеФайлы</catalogs>
   <catalogs>Catalog.ПоступлениеНМАПрисоединенныеФайлы</catalogs>
   <catalogs>Catalog.ПоступлениеТоваровУслугПрисоединенныеФайлы</catalogs>
@@ -12348,7 +12404,6 @@
   <catalogs>Catalog.ТранзакцииОбменаСБанкамиСодержимоеПрисоединенныеФайлы</catalogs>
   <catalogs>Catalog.ТранспортноеСообщениеКонтейнерыПрисоединенныеФайлы</catalogs>
   <catalogs>Catalog.ТранспортноеСообщениеПрисоединенныеФайлы</catalogs>
-  <catalogs>Catalog.ПоступлениеИзПереработкиПрисоединенныеФайлы</catalogs>
   <catalogs>Catalog.ТранспортныеСредства</catalogs>
   <catalogs>Catalog.ТранспортныеСредстваПрисоединенныеФайлы</catalogs>
   <catalogs>Catalog.ТранспортныйКонтейнерЭДОПрисоединенныеФайлы</catalogs>
@@ -12357,6 +12412,7 @@
   <catalogs>Catalog.ТСПИоТ</catalogs>
   <catalogs>Catalog.УбыткиПрошлыхЛет</catalogs>
   <catalogs>Catalog.УведомлениеОбИзмененииРасчетаПособияПрисоединенныеФайлы</catalogs>
+  <catalogs>Catalog.УведомлениеОбОтсутствииОтветаСЭДОПрисоединенныеФайлы</catalogs>
   <catalogs>Catalog.УведомлениеОПравеНаИмущественныйВычетДляНДФЛПрисоединенныеФайлы</catalogs>
   <catalogs>Catalog.УведомлениеОПрекращенииОтпускаПоУходуЗаРебенкомПрисоединенныеФайлы</catalogs>
   <catalogs>Catalog.УведомлениеОСпецрежимахНалогообложенияПрисоединенныеФайлы</catalogs>
@@ -12825,6 +12881,7 @@
   <documents>Document.УведомлениеОбИсчисленныхСуммахНалогов</documents>
   <documents>Document.УведомлениеОбОстаткахПрослеживаемыхТоваров</documents>
   <documents>Document.УведомлениеОбОтгрузкеМаркированныхТоваровГИСМ</documents>
+  <documents>Document.УведомлениеОбОтсутствииОтветаСЭДО</documents>
   <documents>Document.УведомлениеОбУменьшенииНалогаПоПатенту</documents>
   <documents>Document.УведомлениеОВвозеМаркированныхТоваровИзЕАЭСГИСМ</documents>
   <documents>Document.УведомлениеОВвозеПрослеживаемыхТоваров</documents>
@@ -12909,10 +12966,13 @@
   <documents>Document.ЧекЕГАИС</documents>
   <documents>Document.ЧекЕГАИСВозврат</documents>
   <documents>Document.ЧерновикЭлектронногоДокументаЭДО</documents>
+  <documents>Document.ЭлектроннаяCкладскаяРасписка</documents>
   <documents>Document.ЭлектроннаяСопроводительнаяВедомость</documents>
   <documents>Document.ЭлектроннаяТранспортнаяНакладная</documents>
+  <documents>Document.ЭлектроннаяЭкспедиторскаяРасписка</documents>
   <documents>Document.ЭлектронноеПисьмоВходящее</documents>
   <documents>Document.ЭлектронноеПисьмоИсходящее</documents>
+  <documents>Document.ЭлектронноеПоручениеЭкспедитору</documents>
   <documents>Document.ЭлектронныйДоговорФрахтования</documents>
   <documents>Document.ЭлектронныйДокументВходящийЭДО</documents>
   <documents>Document.ЭлектронныйДокументИсходящийЭДО</documents>
@@ -12961,7 +13021,6 @@
   <documentJournals>DocumentJournal.СкладскиеДокументы</documentJournals>
   <documentJournals>DocumentJournal.СогласияНаОбработкуПерсональныхДанных</documentJournals>
   <documentJournals>DocumentJournal.УведомленияОВыплатеПособий</documentJournals>
-  <documentJournals>DocumentJournal.ЭлектронныеПеревозочныеДокументы</documentJournals>
   <documentJournals>DocumentJournal.ЭлектронныеТрудовыеКнижки</documentJournals>
   <enums>Enum.CMSИнтернетМагазина</enums>
   <enums>Enum.SMSАвторизацияОбменСБанками</enums>
@@ -13033,6 +13092,7 @@
   <enums>Enum.ВариантыФормированияАТКИСМП</enums>
   <enums>Enum.ВариантыФормированияКорректирующихСведенийВПФР</enums>
   <enums>Enum.ВариантыФормированияФайлаОтветаЗаявкиСотрудника</enums>
+  <enums>Enum.ВерсииAPIТСПИоТ</enums>
   <enums>Enum.ВерсииПодсистемыОбменаДанными</enums>
   <enums>Enum.ВерсииРегламентаОбмена1С</enums>
   <enums>Enum.ВерсииФорматаОбменаЛокальногоМодуляИСМП</enums>
@@ -13338,6 +13398,7 @@
   <enums>Enum.ИПТарифыФиксированныхВзносов</enums>
   <enums>Enum.ИсточникиДанныхСтатистическихПоказателей</enums>
   <enums>Enum.ИсточникиДоходовФизическихЛиц</enums>
+  <enums>Enum.ИсточникиЗагрузкиБанковскихВыписок</enums>
   <enums>Enum.ИсточникиПолученияФайлов</enums>
   <enums>Enum.ИсточникиПравилДляОбменаДанными</enums>
   <enums>Enum.ИсточникиРазметкиАУСН</enums>
@@ -13406,7 +13467,6 @@
   <enums>Enum.ОперацииКорректировкиСДИЗ</enums>
   <enums>Enum.ОперацииМаркировкиГИСМ</enums>
   <enums>Enum.ОперацииОбменаГИСМ</enums>
-  <enums>Enum.ОперацииРутокенМобильногоЭДО</enums>
   <enums>Enum.ОрганГосРегистрацииТС</enums>
   <enums>Enum.ОснованияДляДоначисленияСтраховыхВзносов</enums>
   <enums>Enum.ОснованияДляПредставленияСправок2НДФЛ</enums>
@@ -14344,6 +14404,7 @@
   <reports>Report.Расшифровка4ФСС</reports>
   <reports>Report.Расшифровка6_НДФЛ</reports>
   <reports>Report.Расшифровка6НДФЛ</reports>
+  <reports>Report.РасшифровкаБанковскойВыписки</reports>
   <reports>Report.РасшифровкаЗадолженности</reports>
   <reports>Report.РасшифровкаПерсонифицированныеСведенияОФизическихЛицах</reports>
   <reports>Report.РасшифровкаПлатежейВБюджет</reports>
@@ -14394,7 +14455,6 @@
   <reports>Report.РегламентированноеУведомлениеЗачетПошлиныФСРАР</reports>
   <reports>Report.РегламентированноеУведомлениеЗаявительныйПорядокВозмещенияНДС</reports>
   <reports>Report.РегламентированноеУведомлениеЗаявлениеОПоручительстве</reports>
-  <reports>Report.РегламентированноеУведомлениеИзменениеПараметраУСН</reports>
   <reports>Report.РегламентированноеУведомлениеИзменениеРегиональныхНалогов</reports>
   <reports>Report.РегламентированноеУведомлениеИзъятиеТС</reports>
   <reports>Report.РегламентированноеУведомлениеИсключениеПроверки</reports>
@@ -14443,7 +14503,6 @@
   <reports>Report.РегламентированноеУведомлениеПрекращениеНалогообложенияУгон</reports>
   <reports>Report.РегламентированноеУведомлениеПрекращениеПатент</reports>
   <reports>Report.РегламентированноеУведомлениеПрекращениеСтраховыеВзносы</reports>
-  <reports>Report.РегламентированноеУведомлениеПрекращениеУСН</reports>
   <reports>Report.РегламентированноеУведомлениеПриобретениеСтатусаМХК</reports>
   <reports>Report.РегламентированноеУведомлениеПриостановлениеВозобновлениеПониженныхТарифов</reports>
   <reports>Report.РегламентированноеУведомлениеРаботаИностранцев</reports>
@@ -14544,12 +14603,22 @@
   <reports>Report.РегламентированныйОтчетВода</reports>
   <reports>Report.РегламентированныйОтчетВодныеБиоресурсы</reports>
   <reports>Report.РегламентированныйОтчетВодныеБиоресурсыПрилов</reports>
+  <reports>Report.РегламентированныйОтчетГОЗФорма11</reports>
+  <reports>Report.РегламентированныйОтчетГОЗФорма13</reports>
+  <reports>Report.РегламентированныйОтчетГОЗФорма14</reports>
+  <reports>Report.РегламентированныйОтчетГОЗФорма16</reports>
+  <reports>Report.РегламентированныйОтчетГОЗФорма19д</reports>
   <reports>Report.РегламентированныйОтчетГОЗФорма1д</reports>
+  <reports>Report.РегламентированныйОтчетГОЗФорма2</reports>
   <reports>Report.РегламентированныйОтчетГОЗФорма20д</reports>
+  <reports>Report.РегламентированныйОтчетГОЗФорма21</reports>
+  <reports>Report.РегламентированныйОтчетГОЗФорма23</reports>
   <reports>Report.РегламентированныйОтчетГОЗФорма2д</reports>
   <reports>Report.РегламентированныйОтчетГОЗФорма3д</reports>
   <reports>Report.РегламентированныйОтчетГОЗФорма4</reports>
+  <reports>Report.РегламентированныйОтчетГОЗФорма4д</reports>
   <reports>Report.РегламентированныйОтчетГОЗФорма5</reports>
+  <reports>Report.РегламентированныйОтчетГОЗФорма5д</reports>
   <reports>Report.РегламентированныйОтчетГОЗФорма6</reports>
   <reports>Report.РегламентированныйОтчетГОЗФорма7</reports>
   <reports>Report.РегламентированныйОтчетГОЗФорма9</reports>
@@ -14675,6 +14744,7 @@
   <reports>Report.РегламентированныйОтчетСтатистикаПрочиеФормы</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма1</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма11</reports>
+  <reports>Report.АУ_ОтчетПоОсновнымСредствамУСотрудников</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма11К</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма11НА</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма11Сделка</reports>
@@ -14686,7 +14756,6 @@
   <reports>Report.РегламентированныйОтчетСтатистикаФорма14ФОМС</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма18КС</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма1Автотранс</reports>
-  <reports>Report.АУ_ОтчетПоОсновнымСредствамУСотрудников</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма1Алкоголь</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма1АлкогольОпт</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма1Вывоз</reports>
@@ -14697,24 +14766,24 @@
   <reports>Report.РегламентированныйОтчетСтатистикаФорма1Закупки</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма1Здрав</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма1И</reports>
+  <reports>Report.АУ_ОбъектыПерегруженныеИзУТ</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма1ИПАвтогруз</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма1ИПмес</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма1ИПсвед</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма1ИПторговля</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма1ИПуслуги</reports>
+  <reports>Report.АУ_ОстаткиОсновныхСредствПоБУиПоУПР</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма1Кадры</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма1Конъюнктура</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма1КонъюнктураОпт</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма1КСР</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма1КСРКраткая</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма1КСРОсновныеИндикаторы</reports>
-  <reports>Report.АУ_ОбъектыПерегруженныеИзУТ</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма1КХ</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма1Лицензия</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма1ЛХ</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма1НАНО</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма1НатураБМ</reports>
-  <reports>Report.АУ_ОстаткиОсновныхСредствПоБУиПоУПР</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма1НКО</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма1П</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФорма1ППриложениеТЗВ</reports>
@@ -14800,6 +14869,7 @@
   <reports>Report.РегламентированныйОтчетСтатистикаФормаИЖС</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФормаМГОЗ</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФормаМПм</reports>
+  <reports>Report.АУ_СравнениеОстатковНаСкладеМеждуБухИУТ</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФормаМПмикронатура</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФормаМПмсх</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФормаМПСП</reports>
@@ -14811,7 +14881,6 @@
   <reports>Report.РегламентированныйОтчетСтатистикаФормаП2инв</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФормаП2к</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФормаП3</reports>
-  <reports>Report.АУ_СравнениеОстатковНаСкладеМеждуБухИУТ</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФормаП4</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФормаП4НЗ</reports>
   <reports>Report.РегламентированныйОтчетСтатистикаФормаП5М</reports>
@@ -14849,6 +14918,7 @@
   <reports>Report.СведенияОбОтклоненияхИСМП</reports>
   <reports>Report.СведенияОПользователях</reports>
   <reports>Report.СведенияПоТекущемуТрафикуЭДО</reports>
+  <reports>Report.СверкаБанковскойВыписки</reports>
   <reports>Report.СверкаДекларацийПрибыльНДС</reports>
   <reports>Report.СверкаРасчетовСКонтрагентами</reports>
   <reports>Report.СводныеПроводки</reports>
@@ -15133,6 +15203,7 @@
   <dataProcessors>DataProcessor.ПерезаполнениеРегистрацийВНалоговомОргане</dataProcessors>
   <dataProcessors>DataProcessor.ПереносДанныхИзИнформационныхБаз1СПредприятия77</dataProcessors>
   <dataProcessors>DataProcessor.ПереносНастроекВОнлайнЗаказы</dataProcessors>
+  <dataProcessors>DataProcessor.ПереносСправочниковБРО</dataProcessors>
   <dataProcessors>DataProcessor.ПереносФайлов</dataProcessors>
   <dataProcessors>DataProcessor.ПеренумерацияДокументов</dataProcessors>
   <dataProcessors>DataProcessor.ПереходНаОКТМО</dataProcessors>
@@ -15174,11 +15245,11 @@
   <dataProcessors>DataProcessor.ПодключениеКОФД</dataProcessors>
   <dataProcessors>DataProcessor.ПодключениеКПлатежнымСистемам</dataProcessors>
   <dataProcessors>DataProcessor.ПодключениеКСБП</dataProcessors>
-  <dataProcessors>DataProcessor.ПодключениеОбсуждений</dataProcessors>
   <dataProcessors>DataProcessor.ФБ_РаспределениеСчета68041ПоПодразделениям</dataProcessors>
+  <dataProcessors>DataProcessor.ПодключениеОбсуждений</dataProcessors>
   <dataProcessors>DataProcessor.ПодключениеСервисовСопровождения</dataProcessors>
   <dataProcessors>DataProcessor.ПодключенныеКассы</dataProcessors>
-  <dataProcessors>DataProcessor.ПодписаниеДанныхВМобильномЭДО</dataProcessors>
+  <dataProcessors>DataProcessor.ПодписаниеИШифрованиеДанныхВМобильномЭДО</dataProcessors>
   <dataProcessors>DataProcessor.ПодтверждениеПоступившихКиЗГИСМ</dataProcessors>
   <dataProcessors>DataProcessor.ПоискИУдалениеДублей</dataProcessors>
   <dataProcessors>DataProcessor.ПолнотекстовыйПоискВДанных</dataProcessors>
@@ -15281,8 +15352,8 @@
   <dataProcessors>DataProcessor.ТранспортныеКонтейнерыЭДО</dataProcessors>
   <dataProcessors>DataProcessor.ТранспортСообщенийОбменаCOM</dataProcessors>
   <dataProcessors>DataProcessor.ТранспортСообщенийОбменаEMAIL</dataProcessors>
-  <dataProcessors>DataProcessor.ТранспортСообщенийОбменаESB1C</dataProcessors>
   <dataProcessors>DataProcessor.АУ_СохранениеПрикрепленныхФайлов</dataProcessors>
+  <dataProcessors>DataProcessor.ТранспортСообщенийОбменаESB1C</dataProcessors>
   <dataProcessors>DataProcessor.ТранспортСообщенийОбменаFILE</dataProcessors>
   <dataProcessors>DataProcessor.ТранспортСообщенийОбменаFTP</dataProcessors>
   <dataProcessors>DataProcessor.ТранспортСообщенийОбменаGoogleDrive</dataProcessors>
@@ -15291,8 +15362,8 @@
   <dataProcessors>DataProcessor.ТранспортСообщенийОбменаWS</dataProcessors>
   <dataProcessors>DataProcessor.ТранспортСообщенийОбменаПассивныйРежим</dataProcessors>
   <dataProcessors>DataProcessor.ТранспортСообщенийОбменаЯндексДиск</dataProcessors>
-  <dataProcessors>DataProcessor.УдалениеПомеченныхОбъектов</dataProcessors>
   <dataProcessors>DataProcessor.АУ_ФормированиеИРассылкаАктовСверки</dataProcessors>
+  <dataProcessors>DataProcessor.УдалениеПомеченныхОбъектов</dataProcessors>
   <dataProcessors>DataProcessor.УниверсальныйОбменДаннымиXML</dataProcessors>
   <dataProcessors>DataProcessor.УничтожениеПерсональныхДанных</dataProcessors>
   <dataProcessors>DataProcessor.УправлениеИтогамиИАгрегатами</dataProcessors>
@@ -15334,6 +15405,7 @@
   <informationRegisters>InformationRegister.АрхивДанныхРегламентированнойОтчетности</informationRegisters>
   <informationRegisters>InformationRegister.АрхивЛоговДрайверовОборудования</informationRegisters>
   <informationRegisters>InformationRegister.АрхивСообщенийОбменов</informationRegisters>
+  <informationRegisters>InformationRegister.АутентификацияПользователяПИоТ</informationRegisters>
   <informationRegisters>InformationRegister.БазаРаспределенияНДС</informationRegisters>
   <informationRegisters>InformationRegister.БанкиАУСН</informationRegisters>
   <informationRegisters>InformationRegister.БанковскиеДокументыАУСН</informationRegisters>
@@ -15401,6 +15473,7 @@
   <informationRegisters>InformationRegister.ДампыПлатформы</informationRegisters>
   <informationRegisters>InformationRegister.ДанныеRFIDИСМП</informationRegisters>
   <informationRegisters>InformationRegister.ДанныеБизнесПроцессов</informationRegisters>
+  <informationRegisters>InformationRegister.ДанныеВоинскогоУчетаОрганизаций</informationRegisters>
   <informationRegisters>InformationRegister.ДанныеДокументовЭлектронногоАктированияЕИС</informationRegisters>
   <informationRegisters>InformationRegister.ДанныеЗаказовСервисДоставки</informationRegisters>
   <informationRegisters>InformationRegister.ДанныеЗаявокКабинетСотрудника</informationRegisters>
@@ -15491,6 +15564,7 @@
   <informationRegisters>InformationRegister.ЗаблокированныеДляОбработкиУчетныеЗаписиРаспознаваниеДокументов</informationRegisters>
   <informationRegisters>InformationRegister.ЗаблокированныеДляПолученияУчетныеЗаписи</informationRegisters>
   <informationRegisters>InformationRegister.ЗависимостиПравДоступа</informationRegisters>
+  <informationRegisters>InformationRegister.ЗагруженныеБанковскиеВыписки</informationRegisters>
   <informationRegisters>InformationRegister.ЗагруженныеВерсииАдресныхСведений</informationRegisters>
   <informationRegisters>InformationRegister.ЗадачиБухгалтера</informationRegisters>
   <informationRegisters>InformationRegister.ЗадачиБухгалтераНалоговыеПлатежи</informationRegisters>
@@ -15889,6 +15963,7 @@
   <informationRegisters>InformationRegister.ОграничениеСкоростиОтсылкиИнцидентов</informationRegisters>
   <informationRegisters>InformationRegister.ОжиданиеПодключенияМК</informationRegisters>
   <informationRegisters>InformationRegister.ОператорыЭДО</informationRegisters>
+  <informationRegisters>InformationRegister.ОперацииЗагруженныхБанковскихВыписок</informationRegisters>
   <informationRegisters>InformationRegister.ОперацииПроверкиКМ</informationRegisters>
   <informationRegisters>InformationRegister.ОперацииРегламентныхЗаданий</informationRegisters>
   <informationRegisters>InformationRegister.ОперацииРегламентныхЗаданийОбластейДанных</informationRegisters>
@@ -15932,6 +16007,12 @@
   <informationRegisters>InformationRegister.ОтправкиОтчетностиКОбработке</informationRegisters>
   <informationRegisters>InformationRegister.ОтправленныеСерверныеОповещения</informationRegisters>
   <informationRegisters>InformationRegister.ОтражениеВРегламентированномУчетеНастройкиОрганизаций</informationRegisters>
+  <informationRegisters>InformationRegister.Отчетность24БРОЗапросы</informationRegisters>
+  <informationRegisters>InformationRegister.Отчетность24БРОНастройкиПодтверждения</informationRegisters>
+  <informationRegisters>InformationRegister.Отчетность24БРООграниченияПоОрганизациям</informationRegisters>
+  <informationRegisters>InformationRegister.Отчетность24БРОПараметрыШины</informationRegisters>
+  <informationRegisters>InformationRegister.Отчетность24БРОПодключения</informationRegisters>
+  <informationRegisters>InformationRegister.Отчетность24БРОСоответствиеСсылок</informationRegisters>
   <informationRegisters>InformationRegister.ОтчетностьСНарушеннымСрокомПодачи</informationRegisters>
   <informationRegisters>InformationRegister.ОтчетыПереданныеВСПАРК</informationRegisters>
   <informationRegisters>InformationRegister.ОтчитывающиесяПоВзносамОрганизации</informationRegisters>
@@ -16161,6 +16242,7 @@
   <informationRegisters>InformationRegister.РасчетСписанияРБП</informationRegisters>
   <informationRegisters>InformationRegister.РасчетСтавкиНалогаНаПрибыльЗаМесяц</informationRegisters>
   <informationRegisters>InformationRegister.РасчетСтоимостиКомпонентовАмортизации</informationRegisters>
+  <informationRegisters>InformationRegister.АУ_ПерегруженныеОбъектыПоДатам</informationRegisters>
   <informationRegisters>InformationRegister.РасчетСтоимостиНалоговыхАктивовИОбязательств</informationRegisters>
   <informationRegisters>InformationRegister.РасчетСтоимостиНалоговыхАктивовИОбязательствПослеИзмененияСтавкиНалогаНаПрибыль</informationRegisters>
   <informationRegisters>InformationRegister.РасчетСтоимостиОставшихсяМатериаловПриСписанииОС</informationRegisters>
@@ -16171,7 +16253,6 @@
   <informationRegisters>InformationRegister.РасчетТранспортногоНалогаДо2020</informationRegisters>
   <informationRegisters>InformationRegister.РасчетыСКонтрагентамиОтложенноеПроведение</informationRegisters>
   <informationRegisters>InformationRegister.РасчетЭффектаИзмененияСтавокНалогаНаПрибыль</informationRegisters>
-  <informationRegisters>InformationRegister.АУ_ПерегруженныеОбъектыПоДатам</informationRegisters>
   <informationRegisters>InformationRegister.РасширенияИзменяющиеСтруктуруДанныхОжидаемыеПользователем</informationRegisters>
   <informationRegisters>InformationRegister.РасшифровкаКУДиР</informationRegisters>
   <informationRegisters>InformationRegister.РегиональныеОсобенностиЕНВД</informationRegisters>
@@ -16339,6 +16420,7 @@
   <informationRegisters>InformationRegister.СобытияОбменаУправлениеПерсоналом</informationRegisters>
   <informationRegisters>InformationRegister.СобытияОСОрганизаций</informationRegisters>
   <informationRegisters>InformationRegister.СобытияПрофиляПотребителяРекламы</informationRegisters>
+  <informationRegisters>InformationRegister.СобытияЭксплуатацииТСПИоТ</informationRegisters>
   <informationRegisters>InformationRegister.СовместимостьОператоровЭДО</informationRegisters>
   <informationRegisters>InformationRegister.СогласиеОПредоставленииИнформацииГИСМТ</informationRegisters>
   <informationRegisters>InformationRegister.СогласияНаОбработкуПерсональныхДанных</informationRegisters>

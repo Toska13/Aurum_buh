@@ -75,6 +75,7 @@
   <autonumbering>true</autonumbering>
   <defaultObjectForm>Document.СообщениеОбменСБанками.Form.ФормаДокумента</defaultObjectForm>
   <defaultListForm>Document.СообщениеОбменСБанками.Form.ФормаСписка</defaultListForm>
+  <defaultChoiceForm>Document.СообщениеОбменСБанками.Form.ФормаВыбора</defaultChoiceForm>
   <posting>Deny</posting>
   <postInPrivilegedMode>true</postInPrivilegedMode>
   <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
@@ -716,6 +717,15 @@
         <lang>ru</lang>
       </pages>
     </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="1ebeccc8-fd81-4753-ab07-7b60a3ab36b3">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
     <usePurposes>PersonalComputer</usePurposes>
     <usePurposes>MobileDevice</usePurposes>
   </forms>

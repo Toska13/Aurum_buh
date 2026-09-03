@@ -14,9 +14,9 @@
 	<valueType name="DigitalCode" base="xs:string" variety="Atomic" length="3">
 		<pattern>([0-9]{3})</pattern>
 	</valueType>
-	<objectType name="ContainerShare">
+	<objectType name="ContainerShare" open="true" ordered="false">
 		<property name="Card">
-			<typeDef xsi:type="ObjectType">
+			<typeDef xsi:type="ObjectType" open="true" ordered="false">
 				<property name="FormatVersion" nillable="false" form="Attribute">
 					<typeDef xsi:type="ValueType" base="xs:string" variety="Atomic" maxLength="10"/>
 				</property>
@@ -25,7 +25,7 @@
 				<property xmlns:d5p1="https://sh.1cfresh.com/files/docs/ContainerShare" name="TitleDocumentSender" type="d5p1:String150" form="Attribute"/>
 				<property xmlns:d5p1="https://sh.1cfresh.com/files/docs/ContainerShare" name="MetadataType" type="d5p1:String150" form="Attribute"/>
 				<property name="Description">
-					<typeDef xsi:type="ObjectType">
+					<typeDef xsi:type="ObjectType" open="true" ordered="false">
 						<property xmlns:d7p1="https://sh.1cfresh.com/files/docs/ContainerShare" name="TitleDocumentRecipient" type="d7p1:String150" form="Attribute"/>
 						<property name="Date" type="xs:dateTime" lowerBound="0" nillable="false" form="Attribute"/>
 						<property name="Number" lowerBound="0" nillable="false" form="Attribute">
@@ -42,7 +42,7 @@
 					</typeDef>
 				</property>
 				<property name="Sender">
-					<typeDef xsi:type="ObjectType">
+					<typeDef xsi:type="ObjectType" open="true" ordered="false">
 						<property xmlns:d7p1="https://sh.1cfresh.com/files/docs/ContainerShare" name="Name" type="d7p1:String255" form="Attribute"/>
 						<property xmlns:d7p1="https://sh.1cfresh.com/files/docs/ContainerShare" name="TIN" type="d7p1:TINType" form="Attribute"/>
 						<property xmlns:d7p1="https://sh.1cfresh.com/files/docs/ContainerShare" name="KPP" type="d7p1:KPPType" lowerBound="0" form="Attribute"/>
@@ -50,7 +50,7 @@
 					</typeDef>
 				</property>
 				<property name="Recipient">
-					<typeDef xsi:type="ObjectType">
+					<typeDef xsi:type="ObjectType" open="true" ordered="false">
 						<property xmlns:d7p1="https://sh.1cfresh.com/files/docs/ContainerShare" name="Name" type="d7p1:String255" form="Attribute"/>
 						<property xmlns:d7p1="https://sh.1cfresh.com/files/docs/ContainerShare" name="TIN" type="d7p1:TINType" lowerBound="0" form="Attribute"/>
 						<property xmlns:d7p1="https://sh.1cfresh.com/files/docs/ContainerShare" name="KPP" type="d7p1:KPPType" lowerBound="0" form="Attribute"/>
@@ -60,17 +60,17 @@
 			</typeDef>
 		</property>
 		<property name="Meta">
-			<typeDef xsi:type="ObjectType">
+			<typeDef xsi:type="ObjectType" open="true" ordered="false">
 				<property name="MainFile">
-					<typeDef xsi:type="ObjectType">
+					<typeDef xsi:type="ObjectType" open="true" ordered="false">
 						<property name="Path" form="Attribute"/>
 						<property name="AttachedFiles" type="xs:boolean" form="Attribute"/>
 					</typeDef>
 				</property>
 				<property name="FilesVisualization" form="Element">
-					<typeDef xsi:type="ObjectType">
+					<typeDef xsi:type="ObjectType" open="true" ordered="false">
 						<property name="File" upperBound="-1" form="Element">
-							<typeDef xsi:type="ObjectType">
+							<typeDef xsi:type="ObjectType" open="true" ordered="false">
 								<property name="Path" type="xs:string" form="Attribute"/>
 								<property name="Name" type="xs:string" form="Attribute"/>
 							</typeDef>

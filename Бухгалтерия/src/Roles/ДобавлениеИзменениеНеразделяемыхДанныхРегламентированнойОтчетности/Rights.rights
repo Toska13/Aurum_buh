@@ -165,17 +165,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Report.РегламентированноеУведомлениеИзменениеПараметраУСН</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>CommonForm.ОтчетностьВБанки</name>
 		<right>
 			<name>View</name>
@@ -307,6 +296,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Report.РегламентированныйОтчетГОЗФорма19д</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Report.РегламентированноеУведомлениеКонтролирующиеЛица</name>
 		<right>
 			<name>Use</name>
@@ -424,6 +424,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Report.РегламентированныйОтчетГОЗФорма2</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Report.РегламентированноеУведомлениеЗачетГоспошлины</name>
 		<right>
 			<name>Use</name>
@@ -520,6 +531,17 @@
 	</object>
 	<object>
 		<name>CommonCommand.ОткрытьФорму1СОтчетностьНаСверках</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Report.РегламентированныйОтчетГОЗФорма4д</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
 		<right>
 			<name>View</name>
 			<value>true</value>
@@ -731,6 +753,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Report.РегламентированныйОтчетГОЗФорма14</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Report.РегламентированныйОтчетРеестрНДСПриложение11</name>
 		<right>
 			<name>Use</name>
@@ -816,6 +849,17 @@
 	</object>
 	<object>
 		<name>Report.РегламентированноеУведомлениеЛьготаПоНалогуНаИмущество</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Report.РегламентированныйОтчетГОЗФорма16</name>
 		<right>
 			<name>Use</name>
 			<value>true</value>
@@ -2287,6 +2331,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Report.РегламентированныйОтчетГОЗФорма5д</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Report.РегламентированноеУведомлениеСозданиеОбособленныхПодразделений</name>
 		<right>
 			<name>Use</name>
@@ -2427,6 +2482,28 @@
 	</object>
 	<object>
 		<name>Report.РегламентированноеУведомлениеПорядокПредставленияДекларацииИмущество</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Report.РегламентированныйОтчетГОЗФорма23</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Report.РегламентированныйОтчетГОЗФорма11</name>
 		<right>
 			<name>Use</name>
 			<value>true</value>
@@ -2906,6 +2983,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Report.РегламентированныйОтчетГОЗФорма2д</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Report.РегламентированныйОтчетАлкоПриложение29</name>
 		<right>
 			<name>Use</name>
@@ -2918,6 +3006,17 @@
 	</object>
 	<object>
 		<name>Report.РегламентированныйОтчетРеестрСФПоБензинуИзСобственногоСырья</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Report.РегламентированныйОтчетГОЗФорма13</name>
 		<right>
 			<name>Use</name>
 			<value>true</value>
@@ -3772,6 +3871,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Report.РегламентированныйОтчетГОЗФорма3д</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Report.РегламентированныйОтчетАлкоПриложение2</name>
 		<right>
 			<name>Use</name>
@@ -4033,6 +4143,17 @@
 	</object>
 	<object>
 		<name>Report.РегламентированныйОтчетАлкоЗаявлениеОКорректировке</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Report.РегламентированныйОтчетГОЗФорма21</name>
 		<right>
 			<name>Use</name>
 			<value>true</value>
@@ -5152,17 +5273,6 @@
 		</right>
 	</object>
 	<object>
-		<name>Report.РегламентированноеУведомлениеПрекращениеУСН</name>
-		<right>
-			<name>Use</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>Report.РегламентированныйОтчетРасчетСовокупногоРазмераВыручки</name>
 		<right>
 			<name>Use</name>
@@ -5551,6 +5661,17 @@
 	</object>
 	<object>
 		<name>Report.РегламентированныйОтчетСтатистикаФорма1РЦ</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Report.РегламентированноеУведомлениеУСН</name>
 		<right>
 			<name>Use</name>
 			<value>true</value>

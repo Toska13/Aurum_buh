@@ -1846,6 +1846,7 @@
         <name>ДобавитьОплатуНаличными</name>
       </handler>
     </action>
+    <functionalOptions>da2ebc75-5e79-4973-b7d4-b73d9516bb02</functionalOptions>
     <currentRowUse>DontUse</currentRowUse>
   </formCommands>
   <formCommands>
@@ -1867,6 +1868,7 @@
         <name>ДобавитьОплатуЧерезБанк</name>
       </handler>
     </action>
+    <functionalOptions>da2ebc75-5e79-4973-b7d4-b73d9516bb02</functionalOptions>
     <currentRowUse>DontUse</currentRowUse>
   </formCommands>
   <parameters>

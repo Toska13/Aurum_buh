@@ -66,7 +66,9 @@
       <key>ru</key>
       <value>Контрагент предприятия, которому принадлежит номенклатурная позиция</value>
     </toolTip>
-    <fillValue xsi:type="core:ReferenceValue"/>
+    <fillValue xsi:type="core:ReferenceValue">
+      <value>9375d7b3-c19a-44b5-a384-626746618f32.00000000-0000-0000-0000-000000000000</value>
+    </fillValue>
     <fullTextSearch>Use</fullTextSearch>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>

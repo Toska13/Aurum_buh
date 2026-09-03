@@ -14,5 +14,6 @@
   <content>CommonModule.СервисEDIСлужебныйКлиент</content>
   <content>CommonForm.ВводНастроекОтправкиЧерезСервис1СEDI</content>
   <content>InformationRegister.СведенияОФайлахСообщенийЭДО</content>
+  <content>CommonModule.СервисEDIСлужебныйКлиентСервер</content>
   <parentSubsystem>Subsystem.ЭлектронноеВзаимодействие.Subsystem.ОбменСКонтрагентами</parentSubsystem>
 </mdclass:Subsystem>

@@ -10409,11 +10409,11 @@
   <commandInterface>
     <navigationPanel>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:54924448-891c-4b4e-a971-9e07afcea504</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:891099b9-fa14-4d6c-a741-bd6ec8e4a4ac</command>
         <userVisible/>
       </cmiFragmentRecord>
     </navigationPanel>

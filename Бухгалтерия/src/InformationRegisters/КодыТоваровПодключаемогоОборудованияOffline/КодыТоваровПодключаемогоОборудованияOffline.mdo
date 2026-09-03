@@ -71,14 +71,20 @@
     <choiceParameters>
       <name>Отбор.ТипНоменклатуры</name>
       <value xsi:type="core:FixedArrayValue">
-        <values xsi:type="core:ReferenceValue"/>
-        <values xsi:type="core:ReferenceValue"/>
+        <values xsi:type="core:ReferenceValue">
+          <value>3b49f41c-31ae-46c8-94af-4a8f8bdd9ad0.57507687-e857-4627-84a6-131b6dc5555a</value>
+        </values>
+        <values xsi:type="core:ReferenceValue">
+          <value>3b49f41c-31ae-46c8-94af-4a8f8bdd9ad0.898c017b-174f-4670-8146-5c6e75af51c1</value>
+        </values>
       </value>
     </choiceParameters>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
     <fillFromFillingValue>true</fillFromFillingValue>
-    <fillValue xsi:type="core:ReferenceValue"/>
+    <fillValue xsi:type="core:ReferenceValue">
+      <value>190a7469-3325-4d33-b5ec-28a63ac83b06.00000000-0000-0000-0000-000000000000</value>
+    </fillValue>
     <indexing>Index</indexing>
   </resources>
   <resources uuid="3f569bd7-6538-4c1c-8c47-028aee5fd245">

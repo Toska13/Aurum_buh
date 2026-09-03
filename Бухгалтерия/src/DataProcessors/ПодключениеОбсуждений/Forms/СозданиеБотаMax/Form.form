@@ -186,6 +186,10 @@
         <segments>Токен</segments>
       </dataPath>
       <toolTipRepresentation>Button</toolTipRepresentation>
+      <handlers>
+        <event>OnChange</event>
+        <name>ТокенПриИзменении</name>
+      </handlers>
       <extendedTooltip>
         <name>ТокенРасширеннаяПодсказка</name>
         <id>16</id>
@@ -207,9 +211,22 @@
       <headerHorizontalAlign>Left</headerHorizontalAlign>
       <showInFooter>true</showInFooter>
       <extInfo xsi:type="form:InputFieldExtInfo">
+        <handlers>
+          <event>EditTextChange</event>
+          <name>ТокенИзменениеТекстаРедактирования</name>
+        </handlers>
+        <handlers>
+          <event>StartChoice</event>
+          <name>ТокенНачалоВыбора</name>
+        </handlers>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
         <wrap>true</wrap>
+        <passwordMode>true</passwordMode>
+        <choiceButton>true</choiceButton>
+        <choiceButtonPicture xsi:type="core:PictureRef">
+          <picture>CommonPicture.ВводимыеСимволыВидны</picture>
+        </choiceButtonPicture>
         <chooseType>true</chooseType>
         <typeDomainEnabled>true</typeDomainEnabled>
         <textEdit>true</textEdit>
@@ -600,6 +617,19 @@
         <common>true</common>
       </edit>
     </columns>
+  </attributes>
+  <attributes>
+    <name>ТокенИзменен</name>
+    <id>5</id>
+    <valueType>
+      <types>Boolean</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
   </attributes>
   <formCommands>
     <name>Подобрать</name>

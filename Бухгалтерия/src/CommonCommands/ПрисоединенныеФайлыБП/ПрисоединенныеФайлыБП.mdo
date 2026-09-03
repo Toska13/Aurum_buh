@@ -28,6 +28,7 @@
     <types>DocumentRef.ТаможеннаяДекларацияЭкспорт</types>
     <types>DocumentRef.ЭлектронноеПисьмоИсходящее</types>
     <types>DocumentRef.ВыплатыСамозанятым</types>
+    <types>DocumentRef.Доверенность</types>
     <types>DocumentRef.ПринятиеКУчетуОС</types>
     <types>DocumentRef.ПоступлениеНаРасчетныйСчет</types>
     <types>DocumentRef.КорректировкаРеализации</types>
@@ -75,6 +76,7 @@
     <types>DocumentRef.ПоступлениеВАренду</types>
     <types>DocumentRef.ПриходныйКассовыйОрдер</types>
     <types>DocumentRef.РасходыПредпринимателя</types>
+    <types>DocumentRef.ПоступлениеИзПереработки</types>
     <types>CatalogRef.Контрагенты</types>
     <types>DocumentRef.ДокументацияПоКонтролируемымСделкам</types>
     <types>DocumentRef.ИнвентаризацияКассы</types>

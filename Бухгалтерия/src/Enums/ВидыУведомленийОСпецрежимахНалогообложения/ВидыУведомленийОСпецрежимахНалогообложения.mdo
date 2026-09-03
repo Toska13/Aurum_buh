@@ -1611,4 +1611,11 @@
       <value>Заявление о предоставлении льготы по транспортному/земельному налогу физлиц</value>
     </synonym>
   </enumValues>
+  <enumValues uuid="5143ddf4-dfce-4ac1-b46b-4b10802af4ba">
+    <name>Возражения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Возражения и подтверждающие документы</value>
+    </synonym>
+  </enumValues>
 </mdclass:Enum>

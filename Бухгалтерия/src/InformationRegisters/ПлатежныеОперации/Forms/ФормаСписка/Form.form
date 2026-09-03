@@ -44,13 +44,14 @@
     <dataPath xsi:type="form:DataPath">
       <segments>Список</segments>
     </dataPath>
-    <defaultItem>true</defaultItem>
     <titleLocation>None</titleLocation>
-    <excludedCommands>Copy</excludedCommands>
-    <excludedCommands>Create</excludedCommands>
     <items xsi:type="form:FormField">
       <name>ДокументОснование</name>
-      <id>16</id>
+      <id>18</id>
+      <title>
+        <key>ru</key>
+        <value>Основание</value>
+      </title>
       <visible>true</visible>
       <enabled>true</enabled>
       <userVisible>
@@ -59,10 +60,9 @@
       <dataPath xsi:type="form:DataPath">
         <segments>Список.ДокументОснование</segments>
       </dataPath>
-      <defaultItem>true</defaultItem>
       <extendedTooltip>
         <name>ДокументОснованиеРасширеннаяПодсказка</name>
-        <id>18</id>
+        <id>20</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -72,11 +72,11 @@
       </extendedTooltip>
       <contextMenu>
         <name>ДокументОснованиеКонтекстноеМеню</name>
-        <id>17</id>
+        <id>19</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>LabelField</type>
-      <editMode>Enter</editMode>
+      <editMode>EnterOnInput</editMode>
       <showInHeader>true</showInHeader>
       <headerHorizontalAlign>Left</headerHorizontalAlign>
       <showInFooter>true</showInFooter>
@@ -87,7 +87,11 @@
     </items>
     <items xsi:type="form:FormField">
       <name>ДатаЗапроса</name>
-      <id>19</id>
+      <id>38</id>
+      <title>
+        <key>ru</key>
+        <value>Дата</value>
+      </title>
       <visible>true</visible>
       <enabled>true</enabled>
       <userVisible>
@@ -96,10 +100,9 @@
       <dataPath xsi:type="form:DataPath">
         <segments>Список.ДатаЗапроса</segments>
       </dataPath>
-      <defaultItem>true</defaultItem>
       <extendedTooltip>
         <name>ДатаЗапросаРасширеннаяПодсказка</name>
-        <id>21</id>
+        <id>40</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -109,11 +112,11 @@
       </extendedTooltip>
       <contextMenu>
         <name>ДатаЗапросаКонтекстноеМеню</name>
-        <id>20</id>
+        <id>39</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>LabelField</type>
-      <editMode>Enter</editMode>
+      <editMode>EnterOnInput</editMode>
       <showInHeader>true</showInHeader>
       <headerHorizontalAlign>Left</headerHorizontalAlign>
       <showInFooter>true</showInFooter>
@@ -124,7 +127,11 @@
     </items>
     <items xsi:type="form:FormField">
       <name>ТипОперации</name>
-      <id>22</id>
+      <id>42</id>
+      <title>
+        <key>ru</key>
+        <value>Тип</value>
+      </title>
       <visible>true</visible>
       <enabled>true</enabled>
       <userVisible>
@@ -133,10 +140,9 @@
       <dataPath xsi:type="form:DataPath">
         <segments>Список.ТипОперации</segments>
       </dataPath>
-      <defaultItem>true</defaultItem>
       <extendedTooltip>
         <name>ТипОперацииРасширеннаяПодсказка</name>
-        <id>24</id>
+        <id>44</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -146,11 +152,11 @@
       </extendedTooltip>
       <contextMenu>
         <name>ТипОперацииКонтекстноеМеню</name>
-        <id>23</id>
+        <id>43</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>LabelField</type>
-      <editMode>Enter</editMode>
+      <editMode>EnterOnInput</editMode>
       <showInHeader>true</showInHeader>
       <headerHorizontalAlign>Left</headerHorizontalAlign>
       <showInFooter>true</showInFooter>
@@ -161,7 +167,11 @@
     </items>
     <items xsi:type="form:FormField">
       <name>СуммаОперации</name>
-      <id>25</id>
+      <id>46</id>
+      <title>
+        <key>ru</key>
+        <value>Сумма</value>
+      </title>
       <visible>true</visible>
       <enabled>true</enabled>
       <userVisible>
@@ -170,10 +180,9 @@
       <dataPath xsi:type="form:DataPath">
         <segments>Список.СуммаОперации</segments>
       </dataPath>
-      <defaultItem>true</defaultItem>
       <extendedTooltip>
         <name>СуммаОперацииРасширеннаяПодсказка</name>
-        <id>27</id>
+        <id>48</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -183,11 +192,11 @@
       </extendedTooltip>
       <contextMenu>
         <name>СуммаОперацииКонтекстноеМеню</name>
-        <id>26</id>
+        <id>47</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>LabelField</type>
-      <editMode>Enter</editMode>
+      <editMode>EnterOnInput</editMode>
       <showInHeader>true</showInHeader>
       <headerHorizontalAlign>Left</headerHorizontalAlign>
       <showInFooter>true</showInFooter>
@@ -198,7 +207,11 @@
     </items>
     <items xsi:type="form:FormField">
       <name>ОперацияВыполнена</name>
-      <id>28</id>
+      <id>50</id>
+      <title>
+        <key>ru</key>
+        <value>Результат</value>
+      </title>
       <visible>true</visible>
       <enabled>true</enabled>
       <userVisible>
@@ -207,10 +220,9 @@
       <dataPath xsi:type="form:DataPath">
         <segments>Список.ОперацияВыполнена</segments>
       </dataPath>
-      <defaultItem>true</defaultItem>
       <extendedTooltip>
         <name>ОперацияВыполненаРасширеннаяПодсказка</name>
-        <id>30</id>
+        <id>52</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -220,62 +232,21 @@
       </extendedTooltip>
       <contextMenu>
         <name>ОперацияВыполненаКонтекстноеМеню</name>
-        <id>29</id>
+        <id>51</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>CheckBoxField</type>
-      <editMode>Enter</editMode>
+      <editMode>EnterOnInput</editMode>
       <showInHeader>true</showInHeader>
       <headerHorizontalAlign>Left</headerHorizontalAlign>
       <showInFooter>true</showInFooter>
       <extInfo xsi:type="form:CheckBoxFieldExtInfo"/>
     </items>
-    <items xsi:type="form:FormField">
-      <name>ИдентификаторОперации</name>
-      <id>31</id>
-      <visible>true</visible>
-      <enabled>true</enabled>
-      <userVisible>
-        <common>true</common>
-      </userVisible>
-      <dataPath xsi:type="form:DataPath">
-        <segments>Список.ИдентификаторОперации</segments>
-      </dataPath>
-      <extendedTooltip>
-        <name>ИдентификаторОперацииРасширеннаяПодсказка</name>
-        <id>33</id>
-        <type>Label</type>
-        <autoMaxWidth>true</autoMaxWidth>
-        <autoMaxHeight>true</autoMaxHeight>
-        <extInfo xsi:type="form:LabelDecorationExtInfo">
-          <horizontalAlign>Left</horizontalAlign>
-        </extInfo>
-      </extendedTooltip>
-      <contextMenu>
-        <name>ИдентификаторОперацииКонтекстноеМеню</name>
-        <id>32</id>
-        <autoFill>true</autoFill>
-      </contextMenu>
-      <type>InputField</type>
-      <editMode>Enter</editMode>
-      <showInHeader>true</showInHeader>
-      <headerHorizontalAlign>Left</headerHorizontalAlign>
-      <showInFooter>true</showInFooter>
-      <extInfo xsi:type="form:InputFieldExtInfo">
-        <autoMaxWidth>true</autoMaxWidth>
-        <autoMaxHeight>true</autoMaxHeight>
-        <wrap>true</wrap>
-        <chooseType>true</chooseType>
-        <typeDomainEnabled>true</typeDomainEnabled>
-        <textEdit>true</textEdit>
-      </extInfo>
-    </items>
-    <commandBarLocation>None</commandBarLocation>
+    <commandBarLocation>Top</commandBarLocation>
     <autoCommandBar>
       <name>СписокКоманднаяПанель</name>
       <id>5</id>
       <horizontalAlign>Left</horizontalAlign>
-      <autoFill>true</autoFill>
     </autoCommandBar>
     <searchStringAddition>
       <name>СписокСтрокаПоиска</name>
@@ -363,7 +334,7 @@
       <id>4</id>
       <autoFill>true</autoFill>
     </contextMenu>
-    <changeRowSet>true</changeRowSet>
+    <representation>HierarchicalList</representation>
     <autoMaxWidth>true</autoMaxWidth>
     <autoMaxHeight>true</autoMaxHeight>
     <autoMaxRowsCount>true</autoMaxRowsCount>
@@ -372,12 +343,8 @@
     <footerHeight>1</footerHeight>
     <horizontalScrollBar>AutoUse</horizontalScrollBar>
     <verticalScrollBar>AutoUse</verticalScrollBar>
-    <horizontalLines>true</horizontalLines>
-    <verticalLines>true</verticalLines>
-    <useAlternationRowColor>true</useAlternationRowColor>
     <searchOnInput>Auto</searchOnInput>
     <initialListView>Auto</initialListView>
-    <initialTreeView>ExpandTopLevel</initialTreeView>
     <horizontalStretch>true</horizontalStretch>
     <verticalStretch>true</verticalStretch>
     <enableStartDrag>true</enableStartDrag>
@@ -394,7 +361,6 @@
       <topLevelParent xsi:type="core:UndefinedValue"/>
       <showRoot>true</showRoot>
       <allowGettingCurrentRowURL>true</allowGettingCurrentRowURL>
-      <userSettingsGroup>СписокКомпоновщикНастроекПользовательскиеНастройки</userSettingsGroup>
     </extInfo>
   </items>
   <autoCommandBar>

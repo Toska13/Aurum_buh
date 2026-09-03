@@ -65,7 +65,5 @@
   <content>CommonForm.ВыборОсновнойПечатнойФормы</content>
   <content>CommonPicture.РазмещениеТекстаЗабивать</content>
   <content>CommonPicture.РазмещениеТекстаОбрезать</content>
-  <content>CommonPicture.РазмещениеТекстаПереносить</content>
-  <content>CommonPicture.РазмещениеТекстаАвто</content>
   <parentSubsystem>Subsystem.СтандартныеПодсистемы</parentSubsystem>
 </mdclass:Subsystem>

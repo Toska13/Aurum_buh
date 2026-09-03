@@ -802,6 +802,7 @@
         <name>СтандартнаяЗаписать</name>
       </handler>
     </action>
+    <modifiesStoredData>true</modifiesStoredData>
     <currentRowUse>DontUse</currentRowUse>
   </formCommands>
   <formCommands>
@@ -826,6 +827,7 @@
         <name>СтандартнаяЗаписатьИЗакрыть</name>
       </handler>
     </action>
+    <modifiesStoredData>true</modifiesStoredData>
     <currentRowUse>DontUse</currentRowUse>
   </formCommands>
   <formCommands>
@@ -893,6 +895,7 @@
     <picture xsi:type="core:PictureRef">
       <picture>StdPicture.MarkToDelete</picture>
     </picture>
+    <modifiesStoredData>true</modifiesStoredData>
     <currentRowUse>DontUse</currentRowUse>
   </formCommands>
   <formCommands>

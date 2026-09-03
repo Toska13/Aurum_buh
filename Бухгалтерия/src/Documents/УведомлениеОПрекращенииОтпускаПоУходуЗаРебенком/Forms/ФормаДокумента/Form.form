@@ -4691,7 +4691,7 @@
         <id>132</id>
         <title>
           <key>ru</key>
-          <value>Наименование органа ФСС</value>
+          <value>Наименование органа ОСС</value>
         </title>
         <visible>true</visible>
         <enabled>true</enabled>
@@ -6127,7 +6127,7 @@
         <id>490</id>
         <title>
           <key>ru</key>
-          <value>Проверить наличие ответа ФСС</value>
+          <value>Проверить наличие ответа</value>
         </title>
         <visible>true</visible>
         <enabled>true</enabled>

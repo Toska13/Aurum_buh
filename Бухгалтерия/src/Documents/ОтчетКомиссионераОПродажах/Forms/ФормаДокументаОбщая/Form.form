@@ -6785,7 +6785,7 @@
                     <horizontalAlign>Left</horizontalAlign>
                   </extInfo>
                 </extendedTooltip>
-                <commandName>0</commandName>
+                <commandName>18:409b9a53-7f7e-4178-86c1-33176c7c7a7a</commandName>
                 <representation>Auto</representation>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -13947,16 +13947,19 @@
   <commandInterface>
     <navigationPanel>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:e7d51ada-f286-4519-bfae-ece95dd4d7b0</command>
         <userVisible/>
       </cmiFragmentRecord>
     </navigationPanel>
     <commandBar>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:8e1ce3a2-4149-4f65-b35c-cd5d2d823fbe</command>
+        <group>0395d4d7-261d-4ec5-8dd0-27035b3a6284</group>
+        <index>0</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:9408f92c-d2fe-4e06-961a-6f89010d0e42</command>
+        <group>0395d4d7-261d-4ec5-8dd0-27035b3a6284</group>
         <index>1</index>
       </cmiFragmentRecord>
     </commandBar>

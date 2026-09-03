@@ -6,8 +6,11 @@
     <value>Учет фактически полученных доходов</value>
   </synonym>
   <includeHelpInContents>true</includeHelpInContents>
+  <content>05072a66-7a8f-4aee-802d-9d5057f98dcc</content>
   <content>CommonModule.УчетФактическиПолученныхДоходов</content>
+  <content>b9426802-932d-436b-b891-9266ea24bbc1</content>
   <content>CommonModule.УчетФактическиПолученныхДоходовВнутренний</content>
   <content>CommonModule.УчетФактическиПолученныхДоходовБазовый</content>
+  <content>49bbd223-82b7-4085-ac6f-66b8c86d821e</content>
   <parentSubsystem>Subsystem.ЗарплатаКадрыПодсистемы</parentSubsystem>
 </mdclass:Subsystem>

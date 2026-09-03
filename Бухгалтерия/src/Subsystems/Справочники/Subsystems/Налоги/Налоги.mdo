@@ -8,6 +8,9 @@
   <includeHelpInContents>true</includeHelpInContents>
   <includeInCommandInterface>true</includeInCommandInterface>
   <content>InformationRegister.СтавкиНалогаНаПрибыльВБюджетСубъектовРФ</content>
+  <content>ab5cab32-ce67-4886-ab3b-71a811b45ee0</content>
+  <content>6c2935e1-ec77-48ea-8bad-8336534a65b8</content>
+  <content>0190ce0f-65ef-4ac9-a944-b87492058f67</content>
   <content>DataProcessor.ПанельТорговыйСбор</content>
   <content>Catalog.ВидыДеятельностиЕНВД</content>
   <content>CommonCommand.НалогНаПрибыль</content>

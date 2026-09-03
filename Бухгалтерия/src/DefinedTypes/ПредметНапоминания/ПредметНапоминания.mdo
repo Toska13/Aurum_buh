@@ -21,6 +21,7 @@
     <types>DocumentRef.УведомлениеОСтатусеВыплатыПособия</types>
     <types>DocumentRef.ЗапросНедостающихСведенийПособияСФР</types>
     <types>CatalogRef.СертификатыКлючейЭлектроннойПодписиИШифрования</types>
+    <types>DocumentRef.УведомлениеОбОтсутствииОтветаСЭДО</types>
     <types>DocumentRef.ОперацияСПатентом</types>
     <types>DocumentRef.ОтказВВозмещенииВыплатРодителямДетейИнвалидов</types>
     <types>DocumentRef.ДополнительныеСведенияДляОплатыОтпускаСФР</types>

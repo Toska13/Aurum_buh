@@ -2675,6 +2675,7 @@
         <name>СоздатьСчетФактуруАвансКомитента</name>
       </handler>
     </action>
+    <functionalOptions>1cd2b6ea-c6ba-4a80-a261-c140e701d1e7</functionalOptions>
     <currentRowUse>DontUse</currentRowUse>
   </formCommands>
   <formCommands>

@@ -867,6 +867,264 @@
         <currentRowUse>Auto</currentRowUse>
       </extInfo>
     </items>
+    <items xsi:type="form:FormGroup">
+      <name>ГруппаСФРИспользованиеКлюча1СО</name>
+      <id>2981</id>
+      <items xsi:type="form:Decoration">
+        <name>ВниманиеСФРИспользованиеКлюча1СО</name>
+        <id>2983</id>
+        <title>
+          <key>ru</key>
+          <value>Внимание</value>
+        </title>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <extendedTooltip>
+          <name>ВниманиеСФРИспользованиеКлюча1СОРасширеннаяПодсказка</name>
+          <id>2985</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>ВниманиеСФРИспользованиеКлюча1СОКонтекстноеМеню</name>
+          <id>2984</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:PictureDecorationExtInfo">
+          <picture xsi:type="core:PictureRef">
+            <picture>CommonPicture.КрасныйВосклицательныйЗнак</picture>
+          </picture>
+          <fileDragMode>AsFileRef</fileDragMode>
+        </extInfo>
+      </items>
+      <items xsi:type="form:Decoration">
+        <name>ПанельСФРИспользованиеКлюча1СО</name>
+        <id>2986</id>
+        <title>
+          <key>ru</key>
+          <value>Ваши &lt;link СФРИспользованиеКлючаПодготовитьЗаявления>сертификаты 1С-Отчетности&lt;/> не соответствуют новым требованиям СФР. Получите новые сертификаты и зарегистрируйте их в программе до 1 сентября. &lt;link https://sfr.gov.ru/employers/general_information/eflow/>Подробнее&lt;/></value>
+        </title>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <extendedTooltip>
+          <name>ПанельСФРИспользованиеКлюча1СОРасширеннаяПодсказка</name>
+          <id>2988</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>ПанельСФРИспользованиеКлюча1СОКонтекстноеМеню</name>
+          <id>2987</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <formatted>true</formatted>
+        <type>Label</type>
+        <autoMaxHeight>true</autoMaxHeight>
+        <horizontalStretch>true</horizontalStretch>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <handlers>
+            <event>URLProcessing</event>
+            <name>ПанельСФРИспользованиеКлючаОбработкаНавигационнойСсылки</name>
+          </handlers>
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </items>
+      <items xsi:type="form:Decoration">
+        <name>ПанельСФРИспользованиеКлючаСрокНаступил1СО</name>
+        <id>3004</id>
+        <title>
+          <key>ru</key>
+          <value>Ваши &lt;link СФРИспользованиеКлючаПодготовитьЗаявления>сертификаты 1С-Отчетности&lt;/> не соответствуют новым требованиям СФР. Получите новые сертификаты и зарегистрируйте их в программе. &lt;link https://sfr.gov.ru/employers/general_information/eflow/>Подробнее&lt;/></value>
+        </title>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <extendedTooltip>
+          <name>ПанельСФРИспользованиеКлючаСрокНаступил1СОРасширеннаяПодсказка</name>
+          <id>3006</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>ПанельСФРИспользованиеКлючаСрокНаступил1СОКонтекстноеМеню</name>
+          <id>3005</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <formatted>true</formatted>
+        <type>Label</type>
+        <autoMaxHeight>true</autoMaxHeight>
+        <horizontalStretch>true</horizontalStretch>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <handlers>
+            <event>URLProcessing</event>
+            <name>ПанельСФРИспользованиеКлючаОбработкаНавигационнойСсылки</name>
+          </handlers>
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </items>
+      <items xsi:type="form:Decoration">
+        <name>ПанельСФРИспользованиеКлючаОднаОрганизация1СО</name>
+        <id>2995</id>
+        <title>
+          <key>ru</key>
+          <value>Ваш &lt;link СФРИспользованиеКлючаПодготовитьЗаявления>сертификат 1С-Отчетности&lt;/> не соответствует новым требованиям СФР. Получите новый сертификат и зарегистрируйте его в программе до 1 сентября. &lt;link https://sfr.gov.ru/employers/general_information/eflow/>Подробнее&lt;/></value>
+        </title>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <extendedTooltip>
+          <name>ПанельСФРИспользованиеКлючаОднаОрганизация1СОРасширеннаяПодсказка</name>
+          <id>2997</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>ПанельСФРИспользованиеКлючаОднаОрганизация1СОКонтекстноеМеню</name>
+          <id>2996</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <formatted>true</formatted>
+        <type>Label</type>
+        <autoMaxHeight>true</autoMaxHeight>
+        <horizontalStretch>true</horizontalStretch>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <handlers>
+            <event>URLProcessing</event>
+            <name>ПанельСФРИспользованиеКлючаОбработкаНавигационнойСсылки</name>
+          </handlers>
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </items>
+      <items xsi:type="form:Decoration">
+        <name>ПанельСФРИспользованиеКлючаОднаОрганизацияСрокНаступил1СО</name>
+        <id>3007</id>
+        <title>
+          <key>ru</key>
+          <value>Ваш &lt;link СФРИспользованиеКлючаПодготовитьЗаявления>сертификат 1С-Отчетности&lt;/> не соответствует новым требованиям СФР. Получите новый сертификат и зарегистрируйте его в программе. &lt;link https://sfr.gov.ru/employers/general_information/eflow/>Подробнее&lt;/></value>
+        </title>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <extendedTooltip>
+          <name>ПанельСФРИспользованиеКлючаОднаОрганизацияСрокНаступил1СОРасширеннаяПодсказка</name>
+          <id>3009</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>ПанельСФРИспользованиеКлючаОднаОрганизацияСрокНаступил1СОКонтекстноеМеню</name>
+          <id>3008</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <formatted>true</formatted>
+        <type>Label</type>
+        <autoMaxHeight>true</autoMaxHeight>
+        <horizontalStretch>true</horizontalStretch>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <handlers>
+            <event>URLProcessing</event>
+            <name>ПанельСФРИспользованиеКлючаОбработкаНавигационнойСсылки</name>
+          </handlers>
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </items>
+      <items xsi:type="form:Decoration">
+        <name>ЗакрытьПанельСФРИспользованиеКлюча1СО</name>
+        <id>2989</id>
+        <title>
+          <key>ru</key>
+          <value>Закрыть</value>
+        </title>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <extendedTooltip>
+          <name>ЗакрытьПанельСФРИспользованиеКлюча1СОРасширеннаяПодсказка</name>
+          <id>2991</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>ЗакрытьПанельСФРИспользованиеКлюча1СОКонтекстноеМеню</name>
+          <id>2990</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <handlers>
+            <event>Click</event>
+            <name>ЗакрытьПанельСФРИспользованиеКлючаНажатие</name>
+          </handlers>
+          <hyperlink>true</hyperlink>
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </items>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <horizontalStretch>true</horizontalStretch>
+      <extendedTooltip>
+        <name>ГруппаСФРИспользованиеКлюча1СОРасширеннаяПодсказка</name>
+        <id>2982</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <type>UsualGroup</type>
+      <extInfo xsi:type="form:UsualGroupExtInfo">
+        <group>AlwaysHorizontal</group>
+        <showLeftMargin>true</showLeftMargin>
+        <united>true</united>
+        <backColor xsi:type="core:ColorRef">
+          <color>Style.ЦветФонаОшибкиОтправки</color>
+        </backColor>
+        <throughAlign>Auto</throughAlign>
+        <currentRowUse>Auto</currentRowUse>
+      </extInfo>
+    </items>
     <visible>true</visible>
     <enabled>true</enabled>
     <userVisible>
@@ -1034,6 +1292,264 @@
       <extendedTooltip>
         <name>ГруппаГОСТ34122018ДляФНСРасширеннаяПодсказка</name>
         <id>2947</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <type>UsualGroup</type>
+      <extInfo xsi:type="form:UsualGroupExtInfo">
+        <group>AlwaysHorizontal</group>
+        <showLeftMargin>true</showLeftMargin>
+        <united>true</united>
+        <backColor xsi:type="core:ColorRef">
+          <color>Style.ЦветФонаОшибкиОтправки</color>
+        </backColor>
+        <throughAlign>Auto</throughAlign>
+        <currentRowUse>Auto</currentRowUse>
+      </extInfo>
+    </items>
+    <items xsi:type="form:FormGroup">
+      <name>ГруппаСФРИспользованиеКлюча</name>
+      <id>2970</id>
+      <items xsi:type="form:Decoration">
+        <name>ВниманиеСФРИспользованиеКлюча</name>
+        <id>2972</id>
+        <title>
+          <key>ru</key>
+          <value>Внимание</value>
+        </title>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <extendedTooltip>
+          <name>ВниманиеСФРИспользованиеКлючаРасширеннаяПодсказка</name>
+          <id>2974</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>ВниманиеСФРИспользованиеКлючаКонтекстноеМеню</name>
+          <id>2973</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:PictureDecorationExtInfo">
+          <picture xsi:type="core:PictureRef">
+            <picture>CommonPicture.КрасныйВосклицательныйЗнак</picture>
+          </picture>
+          <fileDragMode>AsFileRef</fileDragMode>
+        </extInfo>
+      </items>
+      <items xsi:type="form:Decoration">
+        <name>ПанельСФРИспользованиеКлюча</name>
+        <id>2975</id>
+        <title>
+          <key>ru</key>
+          <value>Ваши &lt;link СФРИспользованиеКлючаПодготовитьЗаявления>сертификаты 1С-Отчетности&lt;/> не соответствуют новым требованиям СФР. Получите новые сертификаты и зарегистрируйте их в программе до 1 сентября. &lt;link https://sfr.gov.ru/employers/general_information/eflow/>Подробнее&lt;/></value>
+        </title>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <extendedTooltip>
+          <name>ПанельСФРИспользованиеКлючаРасширеннаяПодсказка</name>
+          <id>2977</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>ПанельСФРИспользованиеКлючаКонтекстноеМеню</name>
+          <id>2976</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <formatted>true</formatted>
+        <type>Label</type>
+        <autoMaxHeight>true</autoMaxHeight>
+        <horizontalStretch>true</horizontalStretch>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <handlers>
+            <event>URLProcessing</event>
+            <name>ПанельСФРИспользованиеКлючаОбработкаНавигационнойСсылки</name>
+          </handlers>
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </items>
+      <items xsi:type="form:Decoration">
+        <name>ПанельСФРИспользованиеКлючаСрокНаступил</name>
+        <id>2998</id>
+        <title>
+          <key>ru</key>
+          <value>Ваши &lt;link СФРИспользованиеКлючаПодготовитьЗаявления>сертификаты 1С-Отчетности&lt;/> не соответствуют новым требованиям СФР. Получите новые сертификаты и зарегистрируйте их в программе. &lt;link https://sfr.gov.ru/employers/general_information/eflow/>Подробнее&lt;/></value>
+        </title>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <extendedTooltip>
+          <name>ПанельСФРИспользованиеКлючаСрокНаступилРасширеннаяПодсказка</name>
+          <id>3000</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>ПанельСФРИспользованиеКлючаСрокНаступилКонтекстноеМеню</name>
+          <id>2999</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <formatted>true</formatted>
+        <type>Label</type>
+        <autoMaxHeight>true</autoMaxHeight>
+        <horizontalStretch>true</horizontalStretch>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <handlers>
+            <event>URLProcessing</event>
+            <name>ПанельСФРИспользованиеКлючаОбработкаНавигационнойСсылки</name>
+          </handlers>
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </items>
+      <items xsi:type="form:Decoration">
+        <name>ПанельСФРИспользованиеКлючаОднаОрганизация</name>
+        <id>2992</id>
+        <title>
+          <key>ru</key>
+          <value>Ваш &lt;link СФРИспользованиеКлючаПодготовитьЗаявления>сертификат 1С-Отчетности&lt;/> не соответствует новым требованиям СФР. Получите новый сертификат и зарегистрируйте его в программе до 1 сентября. &lt;link https://sfr.gov.ru/employers/general_information/eflow/>Подробнее&lt;/></value>
+        </title>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <extendedTooltip>
+          <name>ПанельСФРИспользованиеКлючаОднаОрганизацияРасширеннаяПодсказка</name>
+          <id>2994</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>ПанельСФРИспользованиеКлючаОднаОрганизацияКонтекстноеМеню</name>
+          <id>2993</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <formatted>true</formatted>
+        <type>Label</type>
+        <autoMaxHeight>true</autoMaxHeight>
+        <horizontalStretch>true</horizontalStretch>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <handlers>
+            <event>URLProcessing</event>
+            <name>ПанельСФРИспользованиеКлючаОбработкаНавигационнойСсылки</name>
+          </handlers>
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </items>
+      <items xsi:type="form:Decoration">
+        <name>ПанельСФРИспользованиеКлючаОднаОрганизацияСрокНаступил</name>
+        <id>3001</id>
+        <title>
+          <key>ru</key>
+          <value>Ваш &lt;link СФРИспользованиеКлючаПодготовитьЗаявления>сертификат 1С-Отчетности&lt;/> не соответствует новым требованиям СФР. Получите новый сертификат и зарегистрируйте его в программе. &lt;link https://sfr.gov.ru/employers/general_information/eflow/>Подробнее&lt;/></value>
+        </title>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <extendedTooltip>
+          <name>ПанельСФРИспользованиеКлючаОднаОрганизацияСрокНаступилРасширеннаяПодсказка</name>
+          <id>3003</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>ПанельСФРИспользованиеКлючаОднаОрганизацияСрокНаступилКонтекстноеМеню</name>
+          <id>3002</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <formatted>true</formatted>
+        <type>Label</type>
+        <autoMaxHeight>true</autoMaxHeight>
+        <horizontalStretch>true</horizontalStretch>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <handlers>
+            <event>URLProcessing</event>
+            <name>ПанельСФРИспользованиеКлючаОбработкаНавигационнойСсылки</name>
+          </handlers>
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </items>
+      <items xsi:type="form:Decoration">
+        <name>ЗакрытьПанельСФРИспользованиеКлюча</name>
+        <id>2978</id>
+        <title>
+          <key>ru</key>
+          <value>Закрыть</value>
+        </title>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <extendedTooltip>
+          <name>ЗакрытьПанельСФРИспользованиеКлючаРасширеннаяПодсказка</name>
+          <id>2980</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>ЗакрытьПанельСФРИспользованиеКлючаКонтекстноеМеню</name>
+          <id>2979</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <handlers>
+            <event>Click</event>
+            <name>ЗакрытьПанельСФРИспользованиеКлючаНажатие</name>
+          </handlers>
+          <hyperlink>true</hyperlink>
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </items>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <horizontalStretch>true</horizontalStretch>
+      <extendedTooltip>
+        <name>ГруппаСФРИспользованиеКлючаРасширеннаяПодсказка</name>
+        <id>2971</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -21992,6 +22508,77 @@
             </extInfo>
           </items>
           <items xsi:type="form:FormGroup">
+            <name>ГруппаНастройкиОбменаСОтчетность24</name>
+            <id>3010</id>
+            <items xsi:type="form:Decoration">
+              <name>ПодключенияКОтчетность24</name>
+              <id>3012</id>
+              <title>
+                <key>ru</key>
+                <value>Подключения к приложению &quot;1С:Отчетность 24&quot;</value>
+              </title>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <extendedTooltip>
+                <name>ПодключенияКОтчетность24РасширеннаяПодсказка</name>
+                <id>3014</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <contextMenu>
+                <name>ПодключенияКОтчетность24КонтекстноеМеню</name>
+                <id>3013</id>
+                <autoFill>true</autoFill>
+              </contextMenu>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <handlers>
+                  <event>Click</event>
+                  <name>ПодключенияКОтчетность24Нажатие</name>
+                </handlers>
+                <hyperlink>true</hyperlink>
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </items>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <toolTip>
+              <key>ru</key>
+              <value>Группа индексирования</value>
+            </toolTip>
+            <extendedTooltip>
+              <name>ГруппаНастройкиОбменаСОтчетность24РасширеннаяПодсказка</name>
+              <id>3011</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <type>UsualGroup</type>
+            <extInfo xsi:type="form:UsualGroupExtInfo">
+              <group>Vertical</group>
+              <showLeftMargin>true</showLeftMargin>
+              <united>true</united>
+              <showTitle>true</showTitle>
+              <throughAlign>Auto</throughAlign>
+              <currentRowUse>Auto</currentRowUse>
+            </extInfo>
+          </items>
+          <items xsi:type="form:FormGroup">
             <name>ГруппаИндексирования</name>
             <id>1267</id>
             <items xsi:type="form:Button">
@@ -26227,6 +26814,24 @@
         <common>true</common>
       </edit>
     </columns>
+    <columns>
+      <name>ПредставлениеПериода</name>
+      <title>
+        <key>ru</key>
+        <value>Период</value>
+      </title>
+      <id>20</id>
+      <valueType>
+        <types>String</types>
+        <stringQualifiers/>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
   </attributes>
   <attributes>
     <name>ЭтоВебКлиент</name>
@@ -27118,6 +27723,23 @@
       <value>Новые события по страницам журнала</value>
     </title>
     <id>72</id>
+    <valueType>
+      <types>Boolean</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>ИспользуетсяОднаОрганизация</name>
+    <title>
+      <key>ru</key>
+      <value>Используется одна организация</value>
+    </title>
+    <id>73</id>
     <valueType>
       <types>Boolean</types>
     </valueType>
@@ -28813,7 +29435,7 @@
     <id>80</id>
     <toolTip>
       <key>ru</key>
-      <value>Выплаты и пособия регистр сведений сведения об ЭЛНОткрыть список</value>
+      <value>Сведения о больничных листах по заболеваниям, травмам и по беременности и родам</value>
     </toolTip>
     <use>
       <common>true</common>

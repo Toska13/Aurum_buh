@@ -26,6 +26,10 @@
       <visible/>
     </visibilityFragments>
     <visibilityFragments>
+      <command>100:62edf733-1a7c-402f-aaa1-8878125b4ce6</command>
+      <visible/>
+    </visibilityFragments>
+    <visibilityFragments>
       <command>CommonForm.ВводРеквизитовОПАлко.StandardCommand.Open</command>
       <visible/>
     </visibilityFragments>

@@ -6782,6 +6782,23 @@
       <common>true</common>
     </edit>
   </attributes>
+  <attributes>
+    <name>ЕстьУслугиНПД</name>
+    <title>
+      <key>ru</key>
+      <value>Есть услуги НПД</value>
+    </title>
+    <id>27</id>
+    <valueType>
+      <types>Boolean</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
   <commandInterface>
     <navigationPanel>
       <cmiFragmentRecord>

@@ -361,7 +361,7 @@
               <id>1322</id>
               <title>
                 <key>ru</key>
-                <value>Проведен и готов к отправке в ФСС</value>
+                <value>Проведен и готов к отправке в Фонд</value>
               </title>
               <visible>true</visible>
               <enabled>true</enabled>
@@ -3652,7 +3652,7 @@
           <id>1208</id>
           <title>
             <key>ru</key>
-            <value>Регистрационный номер ФСС</value>
+            <value>Регистрационный номер ОСС</value>
           </title>
           <visible>true</visible>
           <enabled>true</enabled>
@@ -4386,6 +4386,38 @@
     </extInfo>
   </items>
   <items xsi:type="form:FormGroup">
+    <name>ГруппаДополнительныеРеквизиты</name>
+    <id>1758</id>
+    <visible>true</visible>
+    <enabled>true</enabled>
+    <userVisible>
+      <common>true</common>
+    </userVisible>
+    <toolTip>
+      <key>ru</key>
+      <value>Группа дополнительные реквизиты</value>
+    </toolTip>
+    <extendedTooltip>
+      <name>ГруппаДополнительныеРеквизитыРасширеннаяПодсказка</name>
+      <id>1759</id>
+      <type>Label</type>
+      <autoMaxWidth>true</autoMaxWidth>
+      <autoMaxHeight>true</autoMaxHeight>
+      <extInfo xsi:type="form:LabelDecorationExtInfo">
+        <horizontalAlign>Left</horizontalAlign>
+      </extInfo>
+    </extendedTooltip>
+    <type>UsualGroup</type>
+    <extInfo xsi:type="form:UsualGroupExtInfo">
+      <group>HorizontalIfPossible</group>
+      <behavior>Auto</behavior>
+      <showLeftMargin>true</showLeftMargin>
+      <united>true</united>
+      <throughAlign>Auto</throughAlign>
+      <currentRowUse>Auto</currentRowUse>
+    </extInfo>
+  </items>
+  <items xsi:type="form:FormGroup">
     <name>ГруппаРезультат</name>
     <id>409</id>
     <items xsi:type="form:FormField">
@@ -4675,7 +4707,7 @@
         <id>1722</id>
         <title>
           <key>ru</key>
-          <value>Проверить наличие ответа ФСС</value>
+          <value>Проверить наличие ответа</value>
         </title>
         <visible>true</visible>
         <enabled>true</enabled>

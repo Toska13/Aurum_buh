@@ -2,7 +2,7 @@
 <form:Form xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:form="http://g5.1c.ru/v8/dt/form">
   <title>
     <key>ru</key>
-    <value>Подключение сервиса подписания xSign</value>
+    <value>Подключение сервиса подписания 1С:Сигнум</value>
   </title>
   <items xsi:type="form:FormGroup">
     <name>СтраницыФормы</name>
@@ -41,7 +41,7 @@
         <autoMaxHeight>true</autoMaxHeight>
         <extInfo xsi:type="form:PictureDecorationExtInfo">
           <picture xsi:type="core:PictureRef">
-            <picture>CommonPicture.ДлительнаяОперация48БП</picture>
+            <picture>CommonPicture.ДлительнаяОперация48</picture>
           </picture>
           <fileDragMode>AsFileRef</fileDragMode>
         </extInfo>
@@ -283,7 +283,7 @@
           </extInfo>
         </items>
         <items xsi:type="form:FormGroup">
-          <name>ГруппаВидыПодписейXSign</name>
+          <name>ГруппаВидыПодписей</name>
           <id>27</id>
           <items xsi:type="form:FormField">
             <name>ИспользоватьПодписаниеВГосключ</name>
@@ -379,10 +379,10 @@
           </userVisible>
           <title>
             <key>ru</key>
-            <value>Виды подписей xSign</value>
+            <value>Виды подписей 1С:Сигнум</value>
           </title>
           <extendedTooltip>
-            <name>ГруппаВидыПодписейXSignРасширеннаяПодсказка</name>
+            <name>ГруппаВидыПодписейРасширеннаяПодсказка</name>
             <id>28</id>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
@@ -446,7 +446,7 @@
             <id>17</id>
             <title>
               <key>ru</key>
-              <value>Настройка подключения сервиса подписания xSign будет направлена в Ваше приложение 1С:Кабинет сотрудника, где в последующем можно будет поменять состав выбранных видов подписей или отключить сервис подписания.</value>
+              <value>Настройка подключения сервиса подписания 1С:Сигнум будет направлена в Ваше приложение 1С:Кабинет сотрудника, где в последующем можно будет поменять состав выбранных видов подписей или отключить сервис подписания.</value>
             </title>
             <visible>true</visible>
             <enabled>true</enabled>

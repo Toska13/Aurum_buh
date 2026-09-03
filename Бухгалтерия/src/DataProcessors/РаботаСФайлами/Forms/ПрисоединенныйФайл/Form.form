@@ -400,36 +400,6 @@
       <representationInContextMenu>Auto</representationInContextMenu>
       <locationInCommandBar>InAdditionalSubmenu</locationInCommandBar>
     </items>
-    <items xsi:type="form:Button">
-      <name>ФормаУдалить</name>
-      <id>275</id>
-      <title>
-        <key>ru</key>
-        <value>Удалить</value>
-      </title>
-      <visible>true</visible>
-      <enabled>true</enabled>
-      <userVisible>
-        <common>true</common>
-      </userVisible>
-      <extendedTooltip>
-        <name>ФормаУдалитьРасширеннаяПодсказка</name>
-        <id>276</id>
-        <type>Label</type>
-        <autoMaxWidth>true</autoMaxWidth>
-        <autoMaxHeight>true</autoMaxHeight>
-        <extInfo xsi:type="form:LabelDecorationExtInfo">
-          <horizontalAlign>Left</horizontalAlign>
-        </extInfo>
-      </extendedTooltip>
-      <commandName>Form.Command.Удалить</commandName>
-      <representation>Auto</representation>
-      <autoMaxWidth>true</autoMaxWidth>
-      <autoMaxHeight>true</autoMaxHeight>
-      <placementArea>UserCmds</placementArea>
-      <representationInContextMenu>Auto</representationInContextMenu>
-      <locationInCommandBar>InAdditionalSubmenu</locationInCommandBar>
-    </items>
     <items xsi:type="form:FormGroup">
       <name>ФормаГруппаДополнительныеКоманды</name>
       <id>100</id>
@@ -5627,33 +5597,6 @@
     <representation>TextPicture</representation>
     <modifiesStoredData>true</modifiesStoredData>
     <currentRowUse>DontUse</currentRowUse>
-  </formCommands>
-  <formCommands>
-    <name>Удалить</name>
-    <title>
-      <key>ru</key>
-      <value>Удалить</value>
-    </title>
-    <id>30</id>
-    <toolTip>
-      <key>ru</key>
-      <value>Удалить данные файла</value>
-    </toolTip>
-    <use>
-      <common>true</common>
-    </use>
-    <picture xsi:type="core:PictureRef">
-      <picture>StdPicture.DeleteDirectly</picture>
-    </picture>
-    <action xsi:type="form:FormCommandHandlerContainer">
-      <handler>
-        <name>Удалить</name>
-      </handler>
-    </action>
-    <currentRowUse>Auto</currentRowUse>
-    <associatedTableElementId xsi:type="core:StringValue">
-      <value>ФормаСтандартнаяЗаписать</value>
-    </associatedTableElementId>
   </formCommands>
   <formCommands>
     <name>ПродлитьДействиеПодписей</name>

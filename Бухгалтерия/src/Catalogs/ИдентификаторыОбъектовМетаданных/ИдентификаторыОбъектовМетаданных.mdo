@@ -8177,83 +8177,6 @@
         <value></value>
       </code>
     </items>
-    <items id="8b886d8e-79e9-43a0-a29d-5bb5fbf05618">
-      <name>РегистрНакопленияУменьшениеНалогаНаСтраховыеВзносыИП</name>
-      <description>Регистр накопления уменьшение налога на страховые взносы ИП</description>
-      <code xsi:type="core:StringValue">
-        <value></value>
-      </code>
-    </items>
-    <items id="1d2acf40-2e0e-498a-93fb-0bd2f59fce29">
-      <name>РегистрСведенийДокументыНДФЛАУСН</name>
-      <description>Регистр сведений документы НДФЛ АУСН</description>
-      <code xsi:type="core:StringValue">
-        <value></value>
-      </code>
-    </items>
-    <items id="19e6657d-9e71-4659-a48e-fdcae2a2c0ca">
-      <name>РегистрСведенийИсторияМуниципальнойИерархии</name>
-      <description>Регистр сведений история муниципальной иерархии</description>
-      <code xsi:type="core:StringValue">
-        <value></value>
-      </code>
-    </items>
-    <items id="cdccec08-255e-4092-9e2c-8ff29b1f1914">
-      <name>РегистрСведенийКлассификацияПоСрокамОтдельныхВидовЗадолженности</name>
-      <description>Регистр сведений классификация по срокам отдельных видов задолженности</description>
-      <code xsi:type="core:StringValue">
-        <value></value>
-      </code>
-    </items>
-    <items id="ec5f3a36-d798-436a-9068-80f99bfafeeb">
-      <name>РегистрСведенийКлассификацияПоСрокамРасходовБудущихПериодов</name>
-      <description>Регистр сведений классификация по срокам расходов будущих периодов</description>
-      <code xsi:type="core:StringValue">
-        <value></value>
-      </code>
-    </items>
-    <items id="7fb5bb10-8252-4088-81c4-9965294aa5dd">
-      <name>РегистрСведенийКосвенныеНалогиСведенияИзДОПП</name>
-      <description>Регистр сведений косвенные налоги сведения из ДОПП</description>
-      <code xsi:type="core:StringValue">
-        <value></value>
-      </code>
-    </items>
-    <items id="c2b29b79-b191-488a-8cf4-c9fcd034fc0e">
-      <name>РегистрСведенийКэшПоказателейФинУслуги</name>
-      <description>Регистр сведений кэш показателей фин услуги</description>
-      <code xsi:type="core:StringValue">
-        <value></value>
-      </code>
-    </items>
-    <items id="2721350d-72b9-47bd-8618-a5de0eb0eb11">
-      <name>РегистрСведенийНастройкиYclients</name>
-      <description>Регистр сведений настройки yclients</description>
-      <code xsi:type="core:StringValue">
-        <value></value>
-      </code>
-    </items>
-    <items id="fe38190f-6af4-4831-b5a9-6ab9264f8f40">
-      <name>РегистрСведенийНастройкиКлассификацииВыручки</name>
-      <description>Регистр сведений настройки классификации выручки</description>
-      <code xsi:type="core:StringValue">
-        <value></value>
-      </code>
-    </items>
-    <items id="c14488b0-08d7-43e8-8309-5c830d4c1494">
-      <name>РегистрСведенийРассылкаСообщений</name>
-      <description>Регистр сведений рассылка сообщений</description>
-      <code xsi:type="core:StringValue">
-        <value></value>
-      </code>
-    </items>
-    <items id="1e47bb23-f510-47c5-b2fe-9d94df425d61">
-      <name>РегистрСведенийРасчетЗемельногоНалогаДо2020</name>
-      <description>Регистр сведений расчет земельного налога до 2020 года</description>
-      <code xsi:type="core:StringValue">
-        <value></value>
-      </code>
-    </items>
     <items id="926742dc-8036-48b8-81a5-81ccd10b6db8">
       <name>РегистрСведенийКэшВзаимодействияМПЭПД</name>
       <code xsi:type="core:StringValue">
@@ -8358,6 +8281,151 @@
     </items>
     <items id="9b04feed-3b65-47d1-8a0e-c90e397f7433">
       <name>РегистрСведенийТорговыеПредложенияТорговойПлощадки</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="b855fc0f-3205-436b-9f3f-34abc008c150">
+      <name>РегистрСведенийАутентификацияПользователяПИоТ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="151e7daf-6ca1-4e70-88d8-68373563cbf3">
+      <name>РегистрСведенийСобытияЭксплуатацииТСПИоТ</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d3ead4ec-4c57-449d-8d41-70e696528ce0">
+      <name>РегистрСведенийДанныеВоинскогоУчетаОрганизаций</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="8b886d8e-79e9-43a0-a29d-5bb5fbf05618">
+      <name>РегистрНакопленияУменьшениеНалогаНаСтраховыеВзносыИП</name>
+      <description>Регистр накопления уменьшение налога на страховые взносы ИП</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1d2acf40-2e0e-498a-93fb-0bd2f59fce29">
+      <name>РегистрСведенийДокументыНДФЛАУСН</name>
+      <description>Регистр сведений документы НДФЛ АУСН</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="d8bc237a-44ed-48f7-8dde-7f9a2c053097">
+      <name>РегистрСведенийЗагруженныеБанковскиеВыписки</name>
+      <description>Регистр сведений загруженные банковские выписки</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="19e6657d-9e71-4659-a48e-fdcae2a2c0ca">
+      <name>РегистрСведенийИсторияМуниципальнойИерархии</name>
+      <description>Регистр сведений история муниципальной иерархии</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="cdccec08-255e-4092-9e2c-8ff29b1f1914">
+      <name>РегистрСведенийКлассификацияПоСрокамОтдельныхВидовЗадолженности</name>
+      <description>Регистр сведений классификация по срокам отдельных видов задолженности</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="ec5f3a36-d798-436a-9068-80f99bfafeeb">
+      <name>РегистрСведенийКлассификацияПоСрокамРасходовБудущихПериодов</name>
+      <description>Регистр сведений классификация по срокам расходов будущих периодов</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="7fb5bb10-8252-4088-81c4-9965294aa5dd">
+      <name>РегистрСведенийКосвенныеНалогиСведенияИзДОПП</name>
+      <description>Регистр сведений косвенные налоги сведения из ДОПП</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c2b29b79-b191-488a-8cf4-c9fcd034fc0e">
+      <name>РегистрСведенийКэшПоказателейФинУслуги</name>
+      <description>Регистр сведений кэш показателей фин услуги</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="2721350d-72b9-47bd-8618-a5de0eb0eb11">
+      <name>РегистрСведенийНастройкиYclients</name>
+      <description>Регистр сведений настройки yclients</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="fe38190f-6af4-4831-b5a9-6ab9264f8f40">
+      <name>РегистрСведенийНастройкиКлассификацииВыручки</name>
+      <description>Регистр сведений настройки классификации выручки</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="66501242-fb98-4453-8077-323711180fe4">
+      <name>РегистрСведенийОперацииЗагруженныхБанковскихВыписок</name>
+      <description>Регистр сведений операции загруженных банковских выписок</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="c14488b0-08d7-43e8-8309-5c830d4c1494">
+      <name>РегистрСведенийРассылкаСообщений</name>
+      <description>Регистр сведений рассылка сообщений</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="1e47bb23-f510-47c5-b2fe-9d94df425d61">
+      <name>РегистрСведенийРасчетЗемельногоНалогаДо2020</name>
+      <description>Регистр сведений расчет земельного налога до 2020 года</description>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="6cccc115-a174-4e63-8651-daba841079a0">
+      <name>РегистрСведенийОтчетность24БРОЗапросы</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="84be5ad7-0945-4830-b180-9a83da5206b2">
+      <name>РегистрСведенийОтчетность24БРОНастройкиПодтверждения</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="32fa097b-6920-4989-96a4-6876e543bc23">
+      <name>РегистрСведенийОтчетность24БРООграниченияПоОрганизациям</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="27d791f0-eea5-41cb-bf9f-9fce68fe7041">
+      <name>РегистрСведенийОтчетность24БРОПараметрыШины</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="42ee2251-2f11-4635-8e9e-e6c61ce70c6c">
+      <name>РегистрСведенийОтчетность24БРОПодключения</name>
+      <code xsi:type="core:StringValue">
+        <value></value>
+      </code>
+    </items>
+    <items id="0ebafa29-16f0-4124-a65d-3c0deda7f477">
+      <name>РегистрСведенийОтчетность24БРОСоответствиеСсылок</name>
       <code xsi:type="core:StringValue">
         <value></value>
       </code>

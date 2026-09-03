@@ -48,5 +48,6 @@
   <content>Document.ДополнительныеСведенияДляОплатыОтпускаСФР</content>
   <content>Document.СведенияДляОплатыОтпускаСФР</content>
   <content>Document.ДанныеСФРДляРасчетаПособия</content>
+  <content>Document.УведомлениеОбОтсутствииОтветаСЭДО</content>
   <parentSubsystem>Subsystem.ЗарплатаИКадры</parentSubsystem>
 </mdclass:Subsystem>

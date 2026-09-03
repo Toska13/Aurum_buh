@@ -12,6 +12,8 @@
   <content>FunctionalOption.ВестиУчетМаркируемойПродукцииГИСМБП</content>
   <content>CommonModule.ИнтеграцияГИСМВызовСервераБП</content>
   <content>CommonModule.ИнтеграцияГИСМКлиентСерверБП</content>
+  <content>cf4e9dea-4052-4a62-8427-0d37e8c47a23</content>
+  <content>9edba44e-2921-44c4-92bb-09e3c6e35e10</content>
   <content>FunctionalOption.ИспользоватьКонтрольныеЗнакиГИСМ</content>
   <content>Constant.ИспользоватьКонтрольныеЗнакиГИСМ</content>
   <parentSubsystem>Subsystem.БухгалтерияПредприятияПодсистемы</parentSubsystem>

@@ -14300,6 +14300,23 @@
       <common>true</common>
     </edit>
   </attributes>
+  <attributes>
+    <name>ОбъектПерезаполненПоИНН</name>
+    <title>
+      <key>ru</key>
+      <value>Объект перезаполнен по ИНН</value>
+    </title>
+    <id>40</id>
+    <valueType>
+      <types>Boolean</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
   <formCommands>
     <name>ЗаявлениеНаПодключениеОткрытьМастер</name>
     <title>
@@ -15924,11 +15941,11 @@
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:2ca9e007-1681-4369-8484-37ff541a69ee</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:b84d790d-30c4-4eec-9659-ab7168441c42</command>
         <userVisible/>
       </cmiFragmentRecord>
     </navigationPanel>

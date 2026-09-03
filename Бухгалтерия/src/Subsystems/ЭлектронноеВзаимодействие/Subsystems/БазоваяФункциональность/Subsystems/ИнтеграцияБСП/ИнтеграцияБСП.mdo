@@ -12,7 +12,6 @@
   <content>CommonModule.ИнтеграцияБСПБЭДСлужебныйКлиентСервер</content>
   <content>CommonModule.ИнтеграцияБСПБЭДСлужебныйКлиент</content>
   <content>CommonModule.ИнтеграцияБСПБЭДПовтИсп</content>
-  <content>CommonModule.ИнтеграцияБСПБЭДСлужебный</content>
   <content>CommonModule.ИнтеграцияБСПБЭДКлиентСервер</content>
   <parentSubsystem>Subsystem.ЭлектронноеВзаимодействие.Subsystem.БазоваяФункциональность</parentSubsystem>
 </mdclass:Subsystem>

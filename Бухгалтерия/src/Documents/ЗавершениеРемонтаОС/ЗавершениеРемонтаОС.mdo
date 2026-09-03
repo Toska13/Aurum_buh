@@ -305,6 +305,14 @@
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
+    <choiceParameterLinks>
+      <name>Отбор.СчетУчетаДоходов</name>
+      <field>0:f5693e5b-1ca7-4e17-b19b-2ae0782927d8</field>
+    </choiceParameterLinks>
+    <linkByType>
+      <linkItem>1</linkItem>
+      <field>0:f5693e5b-1ca7-4e17-b19b-2ae0782927d8</field>
+    </linkByType>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>

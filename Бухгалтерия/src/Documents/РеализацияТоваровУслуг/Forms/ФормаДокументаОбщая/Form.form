@@ -10182,20 +10182,67 @@
           <items xsi:type="form:FormGroup">
             <name>ГруппаСостояниеЭДО</name>
             <id>1308</id>
-            <items xsi:type="form:FormField">
-              <name>СостояниеЭДО</name>
-              <id>1321</id>
+            <items xsi:type="form:Decoration">
+              <name>Декорация1</name>
+              <id>1564</id>
+              <title>
+                <key>ru</key>
+                <value>Состояние ЭДО:</value>
+              </title>
               <visible>true</visible>
               <enabled>true</enabled>
               <userVisible>
                 <common>true</common>
               </userVisible>
-              <dataPath xsi:type="form:DataPath">
-                <segments>СостояниеЭДО</segments>
-              </dataPath>
+              <extendedTooltip>
+                <name>Декорация1РасширеннаяПодсказка</name>
+                <id>1566</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <contextMenu>
+                <name>Декорация1КонтекстноеМеню</name>
+                <id>1565</id>
+                <autoFill>true</autoFill>
+              </contextMenu>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </items>
+            <items xsi:type="form:Decoration">
+              <name>СостояниеЭДО</name>
+              <id>1561</id>
+              <title>
+                <key>ru</key>
+                <value>Состояние ЭДО</value>
+              </title>
+              <title>
+                <key>en</key>
+                <value>EDI state</value>
+              </title>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <toolTip>
+                <key>ru</key>
+                <value>Состояние ЭДО</value>
+              </toolTip>
+              <toolTip>
+                <key>en</key>
+                <value>EDI state</value>
+              </toolTip>
               <extendedTooltip>
                 <name>СостояниеЭДОРасширеннаяПодсказка</name>
-                <id>1323</id>
+                <id>1563</id>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -10205,22 +10252,18 @@
               </extendedTooltip>
               <contextMenu>
                 <name>СостояниеЭДОКонтекстноеМеню</name>
-                <id>1322</id>
+                <id>1562</id>
                 <autoFill>true</autoFill>
               </contextMenu>
-              <type>LabelField</type>
-              <editMode>Enter</editMode>
-              <showInHeader>true</showInHeader>
-              <headerHorizontalAlign>Left</headerHorizontalAlign>
-              <showInFooter>true</showInFooter>
-              <extInfo xsi:type="form:LabelFieldExtInfo">
+              <type>Label</type>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
                 <handlers>
                   <event>Click</event>
                   <name>СостояниеЭДОНажатие</name>
                 </handlers>
-                <autoMaxWidth>true</autoMaxWidth>
-                <autoMaxHeight>true</autoMaxHeight>
                 <hyperlink>true</hyperlink>
+                <horizontalAlign>Left</horizontalAlign>
               </extInfo>
             </items>
             <items xsi:type="form:FormGroup">
@@ -13579,24 +13622,6 @@
     </edit>
   </attributes>
   <attributes>
-    <name>СостояниеЭДО</name>
-    <title>
-      <key>ru</key>
-      <value>Состояние ЭДО</value>
-    </title>
-    <id>46</id>
-    <valueType>
-      <types>String</types>
-      <stringQualifiers/>
-    </valueType>
-    <view>
-      <common>true</common>
-    </view>
-    <edit>
-      <common>true</common>
-    </edit>
-  </attributes>
-  <attributes>
     <name>ВедетсяУчетПрослеживаемыхТоваров</name>
     <title>
       <key>ru</key>
@@ -14933,7 +14958,7 @@
   <commandInterface>
     <navigationPanel>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:e7d51ada-f286-4519-bfae-ece95dd4d7b0</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
@@ -14941,7 +14966,7 @@
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>4:83bef6c3-c320-44a1-9fa1-095bc6a9222e</command>
         <userVisible/>
       </cmiFragmentRecord>
     </navigationPanel>
@@ -14962,18 +14987,23 @@
         <index>6</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:dc3a4a7a-2e8c-4040-b0a8-7356275a37f5</command>
+        <group>0395d4d7-261d-4ec5-8dd0-27035b3a6284</group>
         <index>1</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:82b28ff9-63ce-47a2-9bcb-ab2839a77d77</command>
+        <group>0395d4d7-261d-4ec5-8dd0-27035b3a6284</group>
+        <index>0</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:35833a45-4e95-4f1b-94c6-52761d2721b5</command>
+        <group>0395d4d7-261d-4ec5-8dd0-27035b3a6284</group>
         <index>3</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:a2532c89-185d-455c-beff-7454f993c387</command>
+        <group>0395d4d7-261d-4ec5-8dd0-27035b3a6284</group>
         <index>2</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>

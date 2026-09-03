@@ -220,6 +220,22 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <attributes uuid="367ef4b1-3ebd-4c5c-878f-2614a88017bf">
+    <name>НеСоздаватьНовый</name>
+    <synonym>
+      <key>ru</key>
+      <value>Не создавать новый</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <indexing>Index</indexing>
+    <fullTextSearch>Use</fullTextSearch>
+    <use>ForFolderAndItem</use>
+  </attributes>
   <attributes uuid="914ced04-2089-4721-ba9c-f3252f706747">
     <name>УИДОтчета</name>
     <synonym>

@@ -604,13 +604,13 @@
   <commandInterface>
     <navigationPanel>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:229818ff-d638-4a9a-a311-67977fb52c16</command>
         <group>FormNavigationPanelGoTo</group>
         <index>0</index>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:4664988c-e107-46d5-9815-ff4c01235e9c</command>
         <group>FormNavigationPanelGoTo</group>
         <index>1</index>
         <userVisible/>

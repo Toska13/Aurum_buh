@@ -31,6 +31,7 @@
     <types>DocumentObject.ЧекЕГАИСВозврат</types>
     <types>DocumentObject.ОписьОДВ_1</types>
     <types>DocumentObject.УточнениеСведенийОКодахМаркировкиИСМП</types>
+    <types>DocumentObject.ЧерновикЭлектронногоДокументаЭДО</types>
     <types>DocumentObject.АктОбУничтоженииПерсональныхДанных</types>
     <types>DocumentObject.ПерерасчетНДФЛ</types>
     <types>DocumentObject.ЗаявкаНаДепозитОбменСБанками</types>
@@ -133,6 +134,7 @@
     <types>DocumentObject.ВыработкаМатериалов</types>
     <types>DocumentObject.АвизоРасчетыИсходящее</types>
     <types>DocumentObject.ВыводИзОборотаИСМП</types>
+    <types>DocumentObject.ЭлектронноеПоручениеЭкспедитору</types>
     <types>DocumentObject.АктПроверкиСтраховыхВзносов</types>
     <types>DocumentObject.ЗаявлениеВФССОВозмещенииРасходовНаПогребение</types>
     <types>DocumentObject.УдалитьСправкаОЗаработкеДляРасчетаПособий</types>
@@ -169,7 +171,9 @@
     <types>DocumentObject.ФормированиеПартийЗЕРНО</types>
     <types>DocumentObject.ЗаявкаНаКредит</types>
     <types>DocumentObject.ВозвратВОборотИСМП</types>
+    <types>DocumentObject.ЭлектроннаяCкладскаяРасписка</types>
     <types>DocumentObject.УдалитьДанныеЛичногоКабинетаЕНС</types>
+    <types>DocumentObject.УведомлениеОбОтсутствииОтветаСЭДО</types>
     <types>DocumentObject.ПринятиеКУчетуОС</types>
     <types>DocumentObject.РасходыПредпринимателя</types>
     <types>DocumentObject.УведомлениеОСписанииКиЗГИСМ</types>
@@ -207,6 +211,7 @@
     <types>DocumentObject.ЗапросСкладскогоЖурналаВЕТИС</types>
     <types>DocumentObject.ЭлектронноеПисьмоВходящее</types>
     <types>DocumentObject.ПеремещениеОС</types>
+    <types>DocumentObject.ЭлектроннаяЭкспедиторскаяРасписка</types>
     <types>DocumentObject.ВедомостьНаВыплатуЗарплатыВБанк</types>
     <types>DocumentObject.ВосстановлениеНДС</types>
     <types>DocumentObject.ЗаявлениеСотрудникаНаВыплатуПособия</types>

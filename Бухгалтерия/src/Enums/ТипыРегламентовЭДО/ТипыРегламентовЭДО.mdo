@@ -112,4 +112,25 @@
       <value>Черновик</value>
     </synonym>
   </enumValues>
+  <enumValues uuid="6d8dffa1-d477-443a-b36b-c78370eacc3c">
+    <name>ЭПЭ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Электронное поручение экспедитору</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="827d8999-eb6b-415f-afb0-bc065af8ed71">
+    <name>ЭЭР</name>
+    <synonym>
+      <key>ru</key>
+      <value>Электронная экспедиторская расписка</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="6554afff-c401-4c40-9f8c-d162f65d75a9">
+    <name>ЭСР</name>
+    <synonym>
+      <key>ru</key>
+      <value>Электронная складская расписка</value>
+    </synonym>
+  </enumValues>
 </mdclass:Enum>

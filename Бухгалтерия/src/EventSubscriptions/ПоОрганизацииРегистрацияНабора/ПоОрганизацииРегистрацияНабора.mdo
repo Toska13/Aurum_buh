@@ -158,6 +158,7 @@
     <types>InformationRegisterRecordSet.КонтрагентыИнтернетМагазина</types>
     <types>InformationRegisterRecordSet.РасчетАмортизацииГрупповыхОбъектовОС</types>
     <types>InformationRegisterRecordSet.СоответствиеПартийЗЕРНО</types>
+    <types>InformationRegisterRecordSet.ДанныеВоинскогоУчетаОрганизаций</types>
     <types>InformationRegisterRecordSet.ПримененныеСтавкиОтложенногоНалога</types>
     <types>InformationRegisterRecordSet.ЗарплатаКадрыДолиСписанияКосвенныхРасходов</types>
     <types>InformationRegisterRecordSet.ВыкупыПоДоговорамКомиссионера</types>
@@ -380,6 +381,7 @@
     <types>InformationRegisterRecordSet.ПакетыОтчетности</types>
     <types>AccumulationRegisterRecordSet.НДСКосвенныеРасходы</types>
     <types>InformationRegisterRecordSet.ОшибкиПодтвержденияНСПК</types>
+    <types>InformationRegisterRecordSet.ЗагруженныеБанковскиеВыписки</types>
     <types>InformationRegisterRecordSet.КрупнейшийНалогоплательщикИсторияРегистрацийВНалоговомОргане</types>
     <types>InformationRegisterRecordSet.ВерсииРегламентированныхОтчетов</types>
     <types>InformationRegisterRecordSet.РасчетТорговогоСбора</types>
@@ -643,6 +645,7 @@
     <types>InformationRegisterRecordSet.ЭлектронныеПодписи</types>
     <types>InformationRegisterRecordSet.СоответствиеПользователейУзлам1СДокументооборота</types>
     <types>InformationRegisterRecordSet.ПроцессыДляЗапуска</types>
+    <types>InformationRegisterRecordSet.ОперацииЗагруженныхБанковскихВыписок</types>
     <types>InformationRegisterRecordSet.НастройкиЗаполненияБухгалтерскойОтчетности</types>
     <types>InformationRegisterRecordSet.РасчетНалогаНаИмущество</types>
     <types>InformationRegisterRecordSet.СостоянияПодключенияЕНС</types>

@@ -286,6 +286,10 @@
       </toolTip>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Владелец</name>
+        <field>0:dd530008-2bf6-49e8-8d4e-5080fce70a0d</field>
+      </choiceParameterLinks>
       <choiceParameters>
         <name>Отбор.ОбособленноеПодразделение</name>
         <value xsi:type="core:BooleanValue">
@@ -472,6 +476,10 @@
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Организация</name>
+        <field>0:dd530008-2bf6-49e8-8d4e-5080fce70a0d</field>
+      </choiceParameterLinks>
       <fillValue xsi:type="core:UndefinedValue"/>
     </attributes>
     <attributes uuid="f0b5f9b3-f361-4be8-9784-10660f211663">
@@ -485,6 +493,10 @@
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Владелец</name>
+        <field>0:bf46d652-f78a-4c43-adde-0711ff862ba6</field>
+      </choiceParameterLinks>
       <fillValue xsi:type="core:UndefinedValue"/>
     </attributes>
     <attributes uuid="22d0981a-7d8e-4520-ae52-5dc38c0b89c8">
@@ -699,6 +711,10 @@
       </toolTip>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Владелец</name>
+        <field>0:dd530008-2bf6-49e8-8d4e-5080fce70a0d</field>
+      </choiceParameterLinks>
       <choiceParameters>
         <name>Отбор.ОбособленноеПодразделение</name>
         <value xsi:type="core:BooleanValue">
@@ -773,6 +789,10 @@
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Организация</name>
+        <field>0:dd530008-2bf6-49e8-8d4e-5080fce70a0d</field>
+      </choiceParameterLinks>
       <fillValue xsi:type="core:UndefinedValue"/>
     </attributes>
     <attributes uuid="ab4234a5-5957-4a80-97ac-886b667c702b">
@@ -786,6 +806,10 @@
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Владелец</name>
+        <field>0:bf46d652-f78a-4c43-adde-0711ff862ba6</field>
+      </choiceParameterLinks>
       <fillValue xsi:type="core:UndefinedValue"/>
     </attributes>
     <attributes uuid="a6071321-7d42-447f-afc9-a09251d974f1">
@@ -926,6 +950,10 @@
       </toolTip>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Владелец</name>
+        <field>0:dd530008-2bf6-49e8-8d4e-5080fce70a0d</field>
+      </choiceParameterLinks>
       <choiceParameters>
         <name>Отбор.ОбособленноеПодразделение</name>
         <value xsi:type="core:BooleanValue">
@@ -1014,6 +1042,10 @@
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Организация</name>
+        <field>0:dd530008-2bf6-49e8-8d4e-5080fce70a0d</field>
+      </choiceParameterLinks>
       <fillValue xsi:type="core:UndefinedValue"/>
     </attributes>
     <attributes uuid="b08faa8e-b1dc-4326-b9d1-a23338a061af">
@@ -1027,6 +1059,10 @@
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Владелец</name>
+        <field>0:bf46d652-f78a-4c43-adde-0711ff862ba6</field>
+      </choiceParameterLinks>
       <fillValue xsi:type="core:UndefinedValue"/>
     </attributes>
     <attributes uuid="cab04595-006b-4c39-9d10-ee642155fc44">
@@ -1164,6 +1200,10 @@
       </toolTip>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Владелец</name>
+        <field>0:dd530008-2bf6-49e8-8d4e-5080fce70a0d</field>
+      </choiceParameterLinks>
       <choiceParameters>
         <name>Отбор.ОбособленноеПодразделение</name>
         <value xsi:type="core:BooleanValue">
@@ -1263,6 +1303,10 @@
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Организация</name>
+        <field>0:dd530008-2bf6-49e8-8d4e-5080fce70a0d</field>
+      </choiceParameterLinks>
       <fillValue xsi:type="core:UndefinedValue"/>
     </attributes>
     <attributes uuid="daf28d46-0f82-4570-a372-69d820415610">
@@ -1276,6 +1320,10 @@
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Владелец</name>
+        <field>0:bf46d652-f78a-4c43-adde-0711ff862ba6</field>
+      </choiceParameterLinks>
       <fillValue xsi:type="core:UndefinedValue"/>
     </attributes>
     <attributes uuid="d76a43dc-c741-41ef-99a3-aeb89c742c7c">
@@ -1576,6 +1624,10 @@
       </toolTip>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Владелец</name>
+        <field>0:dd530008-2bf6-49e8-8d4e-5080fce70a0d</field>
+      </choiceParameterLinks>
       <choiceParameters>
         <name>Отбор.ОбособленноеПодразделение</name>
         <value xsi:type="core:BooleanValue">
@@ -1729,6 +1781,10 @@
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Организация</name>
+        <field>0:dd530008-2bf6-49e8-8d4e-5080fce70a0d</field>
+      </choiceParameterLinks>
       <fillValue xsi:type="core:UndefinedValue"/>
     </attributes>
     <attributes uuid="9ae4cefa-efd7-4aee-92da-5bb41f7d7c88">
@@ -1742,6 +1798,10 @@
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Владелец</name>
+        <field>0:bf46d652-f78a-4c43-adde-0711ff862ba6</field>
+      </choiceParameterLinks>
       <fillValue xsi:type="core:UndefinedValue"/>
     </attributes>
     <attributes uuid="7141a270-7c49-4e7f-8fec-94c7916eb1ff">
@@ -1807,6 +1867,10 @@
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Организация</name>
+        <field>0:dd530008-2bf6-49e8-8d4e-5080fce70a0d</field>
+      </choiceParameterLinks>
       <fillValue xsi:type="core:UndefinedValue"/>
     </attributes>
     <attributes uuid="37a55521-6bae-4840-95a9-8a5479d3165a">
@@ -1820,6 +1884,10 @@
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Организация</name>
+        <field>0:dd530008-2bf6-49e8-8d4e-5080fce70a0d</field>
+      </choiceParameterLinks>
       <fillValue xsi:type="core:UndefinedValue"/>
     </attributes>
     <attributes uuid="101aee69-4bd2-4fdd-bf4f-e1bcc553cc24">
@@ -1961,6 +2029,10 @@
       </toolTip>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Владелец</name>
+        <field>0:dd530008-2bf6-49e8-8d4e-5080fce70a0d</field>
+      </choiceParameterLinks>
       <choiceParameters>
         <name>Отбор.ОбособленноеПодразделение</name>
         <value xsi:type="core:BooleanValue">
@@ -2114,6 +2186,10 @@
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Организация</name>
+        <field>0:dd530008-2bf6-49e8-8d4e-5080fce70a0d</field>
+      </choiceParameterLinks>
       <fillValue xsi:type="core:UndefinedValue"/>
     </attributes>
     <attributes uuid="da75663f-fc0a-447f-9164-d59d371daa0c">
@@ -2127,6 +2203,10 @@
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Владелец</name>
+        <field>0:bf46d652-f78a-4c43-adde-0711ff862ba6</field>
+      </choiceParameterLinks>
       <fillValue xsi:type="core:UndefinedValue"/>
     </attributes>
     <attributes uuid="3d668c8a-3597-4516-b5dc-e60358116685">
@@ -2192,6 +2272,10 @@
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Организация</name>
+        <field>0:dd530008-2bf6-49e8-8d4e-5080fce70a0d</field>
+      </choiceParameterLinks>
       <fillValue xsi:type="core:UndefinedValue"/>
     </attributes>
     <attributes uuid="9f76ce74-7d0f-49bb-84d6-c248cc56be11">
@@ -2205,6 +2289,10 @@
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Организация</name>
+        <field>0:dd530008-2bf6-49e8-8d4e-5080fce70a0d</field>
+      </choiceParameterLinks>
       <fillValue xsi:type="core:UndefinedValue"/>
     </attributes>
     <attributes uuid="70f73a3d-33d5-4af8-af3f-abf247cd0f02">

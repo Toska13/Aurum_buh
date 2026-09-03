@@ -65,6 +65,7 @@
     <types>CatalogManager.ПоступлениеТоваровУслугПрисоединенныеФайлы</types>
     <types>CatalogManager.БилетыПрисоединенныеФайлы</types>
     <types>CatalogManager.КорректировкаРеализацииПрисоединенныеФайлы</types>
+    <types>CatalogManager.ДоверенностьПрисоединенныеФайлы</types>
     <types>CatalogManager.ОрганизацииПрисоединенныеФайлы</types>
     <types>CatalogManager.РеализацияУслугПоПереработкеПрисоединенныеФайлы</types>
     <types>CatalogManager.ПоступлениеНМАПрисоединенныеФайлы</types>
@@ -92,6 +93,7 @@
     <types>CatalogManager.СчетФактураПолученныйПрисоединенныеФайлы</types>
     <types>CatalogManager.АвансовыйОтчетПрисоединенныеФайлы</types>
     <types>CatalogManager.КорректировкаДолгаПрисоединенныеФайлы</types>
+    <types>CatalogManager.ПоступлениеИзПереработкиПрисоединенныеФайлы</types>
   </source>
   <event>FormGetProcessing</event>
   <handler>CommonModule.РаботаСФайламиКлиентСервер.ОпределитьФормуПрисоединенногоФайла</handler>

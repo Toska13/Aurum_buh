@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6930facc-c5ef-4f41-83e7-643f975b39af">
+  <producedTypes>
+    <objectType typeId="6fa65b44-2322-4ff7-9cc9-53b4366e555e" valueTypeId="d3cd67f5-1aa1-4c3e-9108-0ca041e78dad"/>
+    <managerType typeId="12bf27b1-e519-4584-9cb1-e38bc62c004d" valueTypeId="cd22eec3-e28c-43d6-95e7-735e1262f80c"/>
+  </producedTypes>
+  <name>РегламентированныйОтчетГОЗФорма23</name>
+  <synonym>
+    <key>ru</key>
+    <value>Форма 23 &quot;Расчет (обоснование) трудоемкости&quot;</value>
+  </synonym>
+  <defaultForm>Report.РегламентированныйОтчетГОЗФорма23.Form.ОсновнаяФорма</defaultForm>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <forms uuid="144c6138-9487-497a-8090-79db1b8465c1">
+    <name>ОсновнаяФорма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма 23</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="16a9a547-09aa-4e7f-8669-c59dc0ace98e">
+    <name>ФормаОтчета2025Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма 23</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="b9c85362-ef4f-4463-a8b9-79bd7f4c6293">
+    <name>ФормаОтчета2025Кв1_ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2025 кв1 форма отчета</value>
+    </synonym>
+  </templates>
+  <templates uuid="c4bf4574-3dc2-42f0-9ede-4f4f12da6139">
+    <name>СоставПоказателей2025Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав показателей2025 кв1</value>
+    </synonym>
+  </templates>
+</mdclass:Report>

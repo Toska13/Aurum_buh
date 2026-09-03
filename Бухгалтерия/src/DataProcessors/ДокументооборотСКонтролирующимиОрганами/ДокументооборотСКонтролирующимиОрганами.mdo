@@ -2315,6 +2315,24 @@
     <usePurposes>PersonalComputer</usePurposes>
     <usePurposes>MobileDevice</usePurposes>
   </forms>
+  <forms uuid="715846ea-623a-4afc-80ea-20ce76f176d0">
+    <name>ОтправьтеЗаявлениеСФРИспользованиеКлючаПоОрганизациям</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отправьте заявление СФР использование ключа по организациям</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="1c7c85d6-fd58-44c8-a341-94c9141f92a2">
+    <name>ОтправьтеЗаявлениеСФРИспользованиеКлючаПоОрганизации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отправьте заявление СФР использование ключа по организации</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
   <templates uuid="7e4457a1-735b-43ef-9cc1-196223031cb7">
     <name>БланкПечатиДИВ</name>
     <synonym>

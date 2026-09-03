@@ -261,6 +261,7 @@
         <name>ВидеоурокЗаполнениеРеквизитов</name>
       </handler>
     </action>
+    <functionalOptions>4ef57f12-dce1-41ea-9c65-751bff27e9bd</functionalOptions>
     <currentRowUse>DontUse</currentRowUse>
   </formCommands>
   <formCommands>

@@ -32,6 +32,7 @@
   <content>CommonTemplate.КодыКБК</content>
   <content>CommonModule.УведомлениеОСпецрежимахНалогообложенияКлиентСервер</content>
   <content>CommonModule.УведомлениеОСпецрежимахНалогообложенияСлужебный</content>
+  <content>6f781277-f17a-4b67-942d-2843ed667175</content>
   <content>Report.ВизуализацияУстаревшихУведомлений</content>
   <subsystems>Акцизы</subsystems>
   <subsystems>ЕдиныйНалоговыйПлатеж</subsystems>
@@ -41,6 +42,7 @@
   <subsystems>Прочие</subsystems>
   <subsystems>РегистрационныеФормы</subsystems>
   <subsystems>СообщенияХолдингов</subsystems>
+  <subsystems>СПОТ</subsystems>
   <subsystems>УведомленияГосударственныхУчреждений</subsystems>
   <subsystems>ФСРАР</subsystems>
   <parentSubsystem>Subsystem.РегламентированнаяОтчетность</parentSubsystem>

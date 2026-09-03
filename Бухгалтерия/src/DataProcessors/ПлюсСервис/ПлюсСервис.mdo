@@ -24,7 +24,7 @@
     <name>ПредупреждениеМонопольныйРежим</name>
     <synonym>
       <key>ru</key>
-      <value>Предупреждение монопольный режим</value>
+      <value>Установка монопольного режима</value>
     </synonym>
     <usePurposes>PersonalComputer</usePurposes>
     <usePurposes>MobileDevice</usePurposes>

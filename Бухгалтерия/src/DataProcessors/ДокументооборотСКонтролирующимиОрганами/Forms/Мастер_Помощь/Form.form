@@ -5,14 +5,14 @@
     <value>Помощь</value>
   </title>
   <items xsi:type="form:FormGroup">
-    <name>Группа6</name>
+    <name>ГруппаОсновная</name>
     <id>126</id>
     <items xsi:type="form:Decoration">
-      <name>Вариант1</name>
+      <name>Заголовок</name>
       <id>4</id>
       <title>
         <key>ru</key>
-        <value>&lt;font Arial>&lt;fontsize 10>&lt;b>   В случае вопросов по сервису 1С-Отчетности обратитесь в службу поддержки&lt;/>&lt;/>&lt;/>&lt;font Arial>&lt;fontsize 10>:&lt;/>&lt;/></value>
+        <value>&lt;font Arial>&lt;fontsize 10>&lt;b>   В случае вопросов по сервису 1С-Отчетность обратитесь в службу поддержки&lt;/>&lt;/>&lt;/>&lt;font Arial>&lt;fontsize 10>:&lt;/>&lt;/></value>
       </title>
       <visible>true</visible>
       <enabled>true</enabled>
@@ -20,7 +20,7 @@
         <common>true</common>
       </userVisible>
       <extendedTooltip>
-        <name>Вариант1РасширеннаяПодсказка</name>
+        <name>ЗаголовокРасширеннаяПодсказка</name>
         <id>6</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
@@ -30,7 +30,7 @@
         </extInfo>
       </extendedTooltip>
       <contextMenu>
-        <name>Вариант1КонтекстноеМеню</name>
+        <name>ЗаголовокКонтекстноеМеню</name>
         <id>5</id>
         <autoFill>true</autoFill>
       </contextMenu>
@@ -42,10 +42,10 @@
       </extInfo>
     </items>
     <items xsi:type="form:FormGroup">
-      <name>Группа4</name>
+      <name>ГруппаТелефонОтчетности</name>
       <id>113</id>
       <items xsi:type="form:Decoration">
-        <name>Вариант7</name>
+        <name>ТелефонОтчетности</name>
         <id>110</id>
         <title>
           <key>ru</key>
@@ -57,7 +57,7 @@
           <common>true</common>
         </userVisible>
         <extendedTooltip>
-          <name>Вариант7РасширеннаяПодсказка</name>
+          <name>ТелефонОтчетностиРасширеннаяПодсказка</name>
           <id>112</id>
           <type>Label</type>
           <autoMaxWidth>true</autoMaxWidth>
@@ -67,7 +67,7 @@
           </extInfo>
         </extendedTooltip>
         <contextMenu>
-          <name>Вариант7КонтекстноеМеню</name>
+          <name>ТелефонОтчетностиКонтекстноеМеню</name>
           <id>111</id>
           <autoFill>true</autoFill>
         </contextMenu>
@@ -86,7 +86,7 @@
         <common>true</common>
       </userVisible>
       <extendedTooltip>
-        <name>Группа4РасширеннаяПодсказка</name>
+        <name>ГруппаТелефонОтчетностиРасширеннаяПодсказка</name>
         <id>114</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
@@ -105,7 +105,7 @@
       </extInfo>
     </items>
     <items xsi:type="form:FormGroup">
-      <name>Группа2</name>
+      <name>ГруппаEmailОтчетности</name>
       <id>56</id>
       <items xsi:type="form:Decoration">
         <name>Вариант3</name>
@@ -175,7 +175,7 @@
       </userVisible>
       <height>1</height>
       <extendedTooltip>
-        <name>Группа2РасширеннаяПодсказка</name>
+        <name>ГруппаEmailОтчетностиРасширеннаяПодсказка</name>
         <id>57</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
@@ -301,7 +301,7 @@
       </extInfo>
     </items>
     <items xsi:type="form:Decoration">
-      <name>Вариант4</name>
+      <name>ЗаголовокОбратныйЗвонок</name>
       <id>53</id>
       <title>
         <key>ru</key>
@@ -313,7 +313,7 @@
         <common>true</common>
       </userVisible>
       <extendedTooltip>
-        <name>Вариант4РасширеннаяПодсказка</name>
+        <name>ЗаголовокОбратныйЗвонокРасширеннаяПодсказка</name>
         <id>55</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
@@ -323,7 +323,7 @@
         </extInfo>
       </extendedTooltip>
       <contextMenu>
-        <name>Вариант4КонтекстноеМеню</name>
+        <name>ЗаголовокОбратныйЗвонокКонтекстноеМеню</name>
         <id>54</id>
         <autoFill>true</autoFill>
       </contextMenu>
@@ -340,7 +340,7 @@
       <name>ОбратныйЗвонок</name>
       <id>13</id>
       <items xsi:type="form:Decoration">
-        <name>Декорация2</name>
+        <name>ОтступОбратныйЗвонок</name>
         <id>35</id>
         <visible>true</visible>
         <enabled>true</enabled>
@@ -348,7 +348,7 @@
           <common>true</common>
         </userVisible>
         <extendedTooltip>
-          <name>Декорация2РасширеннаяПодсказка</name>
+          <name>ОтступОбратныйЗвонокРасширеннаяПодсказка</name>
           <id>37</id>
           <type>Label</type>
           <autoMaxWidth>true</autoMaxWidth>
@@ -358,7 +358,7 @@
           </extInfo>
         </extendedTooltip>
         <contextMenu>
-          <name>Декорация2КонтекстноеМеню</name>
+          <name>ОтступОбратныйЗвонокКонтекстноеМеню</name>
           <id>36</id>
           <autoFill>true</autoFill>
         </contextMenu>
@@ -479,10 +479,6 @@
               <key>ru</key>
               <value>Группа номер телефона</value>
             </title>
-            <toolTip>
-              <key>ru</key>
-              <value>Группа номер телефона</value>
-            </toolTip>
             <extendedTooltip>
               <name>ГруппаНомерТелефонаРасширеннаяПодсказка</name>
               <id>61</id>
@@ -597,10 +593,6 @@
               <key>ru</key>
               <value>Группа фио</value>
             </title>
-            <toolTip>
-              <key>ru</key>
-              <value>Группа фио</value>
-            </toolTip>
             <extendedTooltip>
               <name>ГруппаФиоРасширеннаяПодсказка</name>
               <id>66</id>
@@ -629,10 +621,6 @@
             <key>ru</key>
             <value>Группа реквизиты</value>
           </title>
-          <toolTip>
-            <key>ru</key>
-            <value>Группа реквизиты</value>
-          </toolTip>
           <extendedTooltip>
             <name>ГруппаРеквизитыРасширеннаяПодсказка</name>
             <id>16</id>
@@ -656,7 +644,7 @@
           <name>ГруппаКнопкиПерезвонить</name>
           <id>45</id>
           <items xsi:type="form:Decoration">
-            <name>Декорация1</name>
+            <name>ОтступПерезвонить</name>
             <id>47</id>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -664,7 +652,7 @@
               <common>true</common>
             </userVisible>
             <extendedTooltip>
-              <name>Декорация1РасширеннаяПодсказка</name>
+              <name>ОтступПерезвонитьРасширеннаяПодсказка</name>
               <id>49</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -674,7 +662,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>Декорация1КонтекстноеМеню</name>
+              <name>ОтступПерезвонитьКонтекстноеМеню</name>
               <id>48</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -735,10 +723,6 @@
             <key>ru</key>
             <value>Группа кнопки перезвонить</value>
           </title>
-          <toolTip>
-            <key>ru</key>
-            <value>Группа кнопки перезвонить</value>
-          </toolTip>
           <extendedTooltip>
             <name>ГруппаКнопкиПерезвонитьРасширеннаяПодсказка</name>
             <id>46</id>
@@ -810,10 +794,6 @@
             <key>ru</key>
             <value>Группа с текстом</value>
           </title>
-          <toolTip>
-            <key>ru</key>
-            <value>Группа с текстом</value>
-          </toolTip>
           <extendedTooltip>
             <name>ГруппаСТекстомРасширеннаяПодсказка</name>
             <id>24</id>
@@ -842,10 +822,6 @@
           <key>ru</key>
           <value>Основные элементы обратного звонка</value>
         </title>
-        <toolTip>
-          <key>ru</key>
-          <value>Основные элементы обратного звонка</value>
-        </toolTip>
         <extendedTooltip>
           <name>ОсновныеЭлементыОбратногоЗвонкаРасширеннаяПодсказка</name>
           <id>34</id>
@@ -874,10 +850,6 @@
         <key>ru</key>
         <value>Обратный звонок</value>
       </title>
-      <toolTip>
-        <key>ru</key>
-        <value>Обратный звонок</value>
-      </toolTip>
       <extendedTooltip>
         <name>ОбратныйЗвонокРасширеннаяПодсказка</name>
         <id>14</id>
@@ -938,7 +910,7 @@
       </extInfo>
     </items>
     <items xsi:type="form:Decoration">
-      <name>Вариант2</name>
+      <name>ИнструкцияСсылка</name>
       <id>7</id>
       <title>
         <key>ru</key>
@@ -950,7 +922,7 @@
         <common>true</common>
       </userVisible>
       <extendedTooltip>
-        <name>Вариант2РасширеннаяПодсказка</name>
+        <name>ИнструкцияСсылкаРасширеннаяПодсказка</name>
         <id>9</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
@@ -960,7 +932,7 @@
         </extInfo>
       </extendedTooltip>
       <contextMenu>
-        <name>Вариант2КонтекстноеМеню</name>
+        <name>ИнструкцияСсылкаКонтекстноеМеню</name>
         <id>8</id>
         <autoFill>true</autoFill>
       </contextMenu>
@@ -981,7 +953,7 @@
       <common>true</common>
     </userVisible>
     <extendedTooltip>
-      <name>Группа6РасширеннаяПодсказка</name>
+      <name>ГруппаОсновнаяРасширеннаяПодсказка</name>
       <id>127</id>
       <type>Label</type>
       <autoMaxWidth>true</autoMaxWidth>
@@ -1004,7 +976,7 @@
     </extInfo>
   </items>
   <items xsi:type="form:Decoration">
-    <name>Отступ1</name>
+    <name>Резделитель</name>
     <id>123</id>
     <visible>true</visible>
     <enabled>true</enabled>
@@ -1012,7 +984,7 @@
       <common>true</common>
     </userVisible>
     <extendedTooltip>
-      <name>Отступ1РасширеннаяПодсказка</name>
+      <name>РезделительРасширеннаяПодсказка</name>
       <id>125</id>
       <type>Label</type>
       <autoMaxWidth>true</autoMaxWidth>
@@ -1022,7 +994,7 @@
       </extInfo>
     </extendedTooltip>
     <contextMenu>
-      <name>Отступ1КонтекстноеМеню</name>
+      <name>РезделительКонтекстноеМеню</name>
       <id>124</id>
       <autoFill>true</autoFill>
     </contextMenu>
@@ -1037,7 +1009,7 @@
     <name>ГруппаОбщиеВопросы</name>
     <id>108</id>
     <items xsi:type="form:Decoration">
-      <name>Вариант8</name>
+      <name>ОбщиеВопросыЗаголовок</name>
       <id>115</id>
       <title>
         <key>ru</key>
@@ -1049,7 +1021,7 @@
         <common>true</common>
       </userVisible>
       <extendedTooltip>
-        <name>Вариант8РасширеннаяПодсказка</name>
+        <name>ОбщиеВопросыЗаголовокРасширеннаяПодсказка</name>
         <id>117</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
@@ -1059,7 +1031,7 @@
         </extInfo>
       </extendedTooltip>
       <contextMenu>
-        <name>Вариант8КонтекстноеМеню</name>
+        <name>ОбщиеВопросыЗаголовокКонтекстноеМеню</name>
         <id>116</id>
         <autoFill>true</autoFill>
       </contextMenu>
@@ -1072,10 +1044,10 @@
       </extInfo>
     </items>
     <items xsi:type="form:FormGroup">
-      <name>Группа5</name>
+      <name>ТелефоныТехПоддержки</name>
       <id>118</id>
       <items xsi:type="form:Decoration">
-        <name>Вариант9</name>
+        <name>ТелефонОбщий</name>
         <id>120</id>
         <title>
           <key>ru</key>
@@ -1087,7 +1059,7 @@
           <common>true</common>
         </userVisible>
         <extendedTooltip>
-          <name>Вариант9РасширеннаяПодсказка</name>
+          <name>ТелефонОбщийРасширеннаяПодсказка</name>
           <id>122</id>
           <type>Label</type>
           <autoMaxWidth>true</autoMaxWidth>
@@ -1097,8 +1069,78 @@
           </extInfo>
         </extendedTooltip>
         <contextMenu>
-          <name>Вариант9КонтекстноеМеню</name>
+          <name>ТелефонОбщийКонтекстноеМеню</name>
           <id>121</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <formatted>true</formatted>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <height>1</height>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </items>
+      <items xsi:type="form:Decoration">
+        <name>ТелефонФреш</name>
+        <id>128</id>
+        <title>
+          <key>ru</key>
+          <value>&lt;font Arial>&lt;fontsize 10>      ● Телефон&lt;/>&lt;/>&lt;font Arial>&lt;fontsize 10> &lt;/>&lt;/>&lt;font Arial>&lt;fontsize 10>&lt;b>8-800-333-72-27&lt;/>&lt;/>&lt;/></value>
+        </title>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <extendedTooltip>
+          <name>ТелефонФрешРасширеннаяПодсказка</name>
+          <id>130</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>ТелефонФрешКонтекстноеМеню</name>
+          <id>129</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <formatted>true</formatted>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <height>1</height>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </items>
+      <items xsi:type="form:Decoration">
+        <name>ТелефонБизКуб</name>
+        <id>131</id>
+        <title>
+          <key>ru</key>
+          <value>&lt;font Arial>&lt;fontsize 10>      ● Телефон&lt;/>&lt;/>&lt;font Arial>&lt;fontsize 10> &lt;/>&lt;/>&lt;font Arial>&lt;fontsize 10>&lt;b>8-800-551-06-07&lt;/>&lt;/>&lt;/></value>
+        </title>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <extendedTooltip>
+          <name>ТелефонБизКубРасширеннаяПодсказка</name>
+          <id>133</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>ТелефонБизКубКонтекстноеМеню</name>
+          <id>132</id>
           <autoFill>true</autoFill>
         </contextMenu>
         <formatted>true</formatted>
@@ -1116,7 +1158,7 @@
         <common>true</common>
       </userVisible>
       <extendedTooltip>
-        <name>Группа5РасширеннаяПодсказка</name>
+        <name>ТелефоныТехПоддержкиРасширеннаяПодсказка</name>
         <id>119</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
@@ -1127,7 +1169,7 @@
       </extendedTooltip>
       <type>UsualGroup</type>
       <extInfo xsi:type="form:UsualGroupExtInfo">
-        <group>HorizontalIfPossible</group>
+        <group>Vertical</group>
         <verticalSpacing>Single</verticalSpacing>
         <showLeftMargin>true</showLeftMargin>
         <united>true</united>
@@ -1136,10 +1178,10 @@
       </extInfo>
     </items>
     <items xsi:type="form:FormGroup">
-      <name>Группа3</name>
+      <name>ГруппаEmail</name>
       <id>87</id>
       <items xsi:type="form:Decoration">
-        <name>Вариант6</name>
+        <name>EmailОбщий</name>
         <id>89</id>
         <title>
           <key>ru</key>
@@ -1151,7 +1193,7 @@
           <common>true</common>
         </userVisible>
         <extendedTooltip>
-          <name>Вариант6РасширеннаяПодсказка</name>
+          <name>EmailОбщийРасширеннаяПодсказка</name>
           <id>91</id>
           <type>Label</type>
           <autoMaxWidth>true</autoMaxWidth>
@@ -1161,8 +1203,78 @@
           </extInfo>
         </extendedTooltip>
         <contextMenu>
-          <name>Вариант6КонтекстноеМеню</name>
+          <name>EmailОбщийКонтекстноеМеню</name>
           <id>90</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <formatted>true</formatted>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <height>1</height>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </items>
+      <items xsi:type="form:Decoration">
+        <name>EmailФреш</name>
+        <id>134</id>
+        <title>
+          <key>ru</key>
+          <value>&lt;font Arial>&lt;fontsize 10>      ● Почта&lt;/>&lt;/>&lt;font Arial>&lt;fontsize 10> &lt;/>&lt;/>&lt;font Arial>&lt;fontsize 10>&lt;b>support@1cfresh.com&lt;/>&lt;/>&lt;/></value>
+        </title>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <extendedTooltip>
+          <name>EmailФрешРасширеннаяПодсказка</name>
+          <id>136</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>EmailФрешКонтекстноеМеню</name>
+          <id>135</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <formatted>true</formatted>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <height>1</height>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </items>
+      <items xsi:type="form:Decoration">
+        <name>EmailБизКуб</name>
+        <id>137</id>
+        <title>
+          <key>ru</key>
+          <value>&lt;font Arial>&lt;fontsize 10>      ● Почта&lt;/>&lt;/>&lt;font Arial>&lt;fontsize 10> &lt;/>&lt;/>&lt;font Arial>&lt;fontsize 10>&lt;b>support@bizkub.ru&lt;/>&lt;/>&lt;/></value>
+        </title>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <extendedTooltip>
+          <name>EmailБизКубРасширеннаяПодсказка</name>
+          <id>139</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>EmailБизКубКонтекстноеМеню</name>
+          <id>138</id>
           <autoFill>true</autoFill>
         </contextMenu>
         <formatted>true</formatted>
@@ -1206,7 +1318,7 @@
         <common>true</common>
       </userVisible>
       <extendedTooltip>
-        <name>Группа3РасширеннаяПодсказка</name>
+        <name>ГруппаEmailРасширеннаяПодсказка</name>
         <id>88</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
@@ -1225,10 +1337,10 @@
       </extInfo>
     </items>
     <items xsi:type="form:FormGroup">
-      <name>ГруппаКоннект1</name>
+      <name>ГруппаОбращениеВТехподдержку</name>
       <id>97</id>
       <items xsi:type="form:Decoration">
-        <name>КоннектЗаголовок1</name>
+        <name>СообщениеТекст</name>
         <id>99</id>
         <title>
           <key>ru</key>
@@ -1240,7 +1352,7 @@
           <common>true</common>
         </userVisible>
         <extendedTooltip>
-          <name>КоннектЗаголовок1РасширеннаяПодсказка</name>
+          <name>СообщениеТекстРасширеннаяПодсказка</name>
           <id>101</id>
           <type>Label</type>
           <autoMaxWidth>true</autoMaxWidth>
@@ -1250,7 +1362,7 @@
           </extInfo>
         </extendedTooltip>
         <contextMenu>
-          <name>КоннектЗаголовок1КонтекстноеМеню</name>
+          <name>СообщениеТекстКонтекстноеМеню</name>
           <id>100</id>
           <autoFill>true</autoFill>
         </contextMenu>
@@ -1263,7 +1375,7 @@
         </extInfo>
       </items>
       <items xsi:type="form:Decoration">
-        <name>КоннектДействие1</name>
+        <name>СообщениеСсылка</name>
         <id>105</id>
         <title>
           <key>ru</key>
@@ -1275,7 +1387,7 @@
           <common>true</common>
         </userVisible>
         <extendedTooltip>
-          <name>КоннектДействие1РасширеннаяПодсказка</name>
+          <name>СообщениеСсылкаРасширеннаяПодсказка</name>
           <id>107</id>
           <type>Label</type>
           <autoMaxWidth>true</autoMaxWidth>
@@ -1285,7 +1397,7 @@
           </extInfo>
         </extendedTooltip>
         <contextMenu>
-          <name>КоннектДействие1КонтекстноеМеню</name>
+          <name>СообщениеСсылкаКонтекстноеМеню</name>
           <id>106</id>
           <autoFill>true</autoFill>
         </contextMenu>
@@ -1308,7 +1420,7 @@
         <common>true</common>
       </userVisible>
       <extendedTooltip>
-        <name>ГруппаКоннект1РасширеннаяПодсказка</name>
+        <name>ГруппаОбращениеВТехподдержкуРасширеннаяПодсказка</name>
         <id>98</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
@@ -1386,7 +1498,7 @@
     </extInfo>
   </items>
   <items xsi:type="form:FormGroup">
-    <name>Группа1</name>
+    <name>ГруппаКнопки</name>
     <id>43</id>
     <items xsi:type="form:Button">
       <name>Закрыть</name>
@@ -1423,7 +1535,7 @@
     <horizontalStretch>true</horizontalStretch>
     <groupHorizontalAlign>Center</groupHorizontalAlign>
     <extendedTooltip>
-      <name>Группа1РасширеннаяПодсказка</name>
+      <name>ГруппаКнопкиРасширеннаяПодсказка</name>
       <id>44</id>
       <type>Label</type>
       <autoMaxWidth>true</autoMaxWidth>

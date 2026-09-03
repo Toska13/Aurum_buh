@@ -87,5 +87,6 @@
   <content>FunctionalOption.УчитыватьВнешнихСовместителейВСведенияхДляВоенкоматов</content>
   <content>DocumentJournal.ДокументыВоинскогоУчета</content>
   <content>FunctionalOption.ИспользоватьНаправлениеДляПостановкиНаВоинскийУчет2019</content>
+  <content>InformationRegister.ДанныеВоинскогоУчетаОрганизаций</content>
   <parentSubsystem>Subsystem.ЗарплатаКадрыПриложения.Subsystem.КадровыйУчет</parentSubsystem>
 </mdclass:Subsystem>

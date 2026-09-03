@@ -7,6 +7,7 @@
   </synonym>
   <source>
     <types>DocumentManager.РегламентированныйОтчет</types>
+    <types>DocumentManager.УведомлениеОСпецрежимахНалогообложения</types>
   </source>
   <event>FormGetProcessing</event>
   <handler>CommonModule.МобильныйКлиентБПВызовСервера.ОбработкаПолученияФормыРегламентированногоОтчетаМобильныйКлиент</handler>

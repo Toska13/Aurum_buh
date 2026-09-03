@@ -4,23 +4,23 @@
     <name>ГруппаОрганизация</name>
     <id>297</id>
     <items xsi:type="form:FormField">
-      <name>Страхователь</name>
-      <id>821</id>
+      <name>Организация</name>
+      <id>961</id>
       <visible>true</visible>
       <enabled>true</enabled>
       <userVisible>
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Объект.Страхователь</segments>
+        <segments>Объект.Организация</segments>
       </dataPath>
       <handlers>
         <event>OnChange</event>
-        <name>СтраховательПриИзменении</name>
+        <name>ОрганизацияПриИзменении</name>
       </handlers>
       <extendedTooltip>
-        <name>СтраховательРасширеннаяПодсказка</name>
-        <id>823</id>
+        <name>ОрганизацияРасширеннаяПодсказка</name>
+        <id>963</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -29,8 +29,8 @@
         </extInfo>
       </extendedTooltip>
       <contextMenu>
-        <name>СтраховательКонтекстноеМеню</name>
-        <id>822</id>
+        <name>ОрганизацияКонтекстноеМеню</name>
+        <id>962</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>InputField</type>
@@ -42,6 +42,7 @@
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
         <wrap>true</wrap>
+        <extendedEditMultipleValues>true</extendedEditMultipleValues>
         <chooseType>true</chooseType>
         <typeDomainEnabled>true</typeDomainEnabled>
         <textEdit>true</textEdit>
@@ -1169,7 +1170,7 @@
       <dataPath xsi:type="form:DataPath">
         <segments>Объект.ИдентификаторРеестра</segments>
       </dataPath>
-      <titleLocation>Top</titleLocation>
+      <titleLocation>Left</titleLocation>
       <toolTipRepresentation>ShowBottom</toolTipRepresentation>
       <extendedTooltip>
         <name>ИдентификаторРеестраРасширеннаяПодсказка</name>
@@ -1211,7 +1212,7 @@
       <dataPath xsi:type="form:DataPath">
         <segments>Объект.ИдентификаторСтрокиРеестра</segments>
       </dataPath>
-      <titleLocation>Top</titleLocation>
+      <titleLocation>Left</titleLocation>
       <toolTipRepresentation>ShowBottom</toolTipRepresentation>
       <extendedTooltip>
         <name>ИдентификаторСтрокиРеестраРасширеннаяПодсказка</name>
@@ -1402,6 +1403,50 @@
       <contextMenu>
         <name>ГоловнаяОрганизацияКонтекстноеМеню</name>
         <id>537</id>
+        <autoFill>true</autoFill>
+      </contextMenu>
+      <type>InputField</type>
+      <editMode>Enter</editMode>
+      <showInHeader>true</showInHeader>
+      <headerHorizontalAlign>Left</headerHorizontalAlign>
+      <showInFooter>true</showInFooter>
+      <extInfo xsi:type="form:InputFieldExtInfo">
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <wrap>true</wrap>
+        <chooseType>true</chooseType>
+        <typeDomainEnabled>true</typeDomainEnabled>
+        <textEdit>true</textEdit>
+      </extInfo>
+    </items>
+    <items xsi:type="form:FormField">
+      <name>Страхователь</name>
+      <id>821</id>
+      <visible>true</visible>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <dataPath xsi:type="form:DataPath">
+        <segments>Объект.Страхователь</segments>
+      </dataPath>
+      <handlers>
+        <event>OnChange</event>
+        <name>СтраховательПриИзменении</name>
+      </handlers>
+      <extendedTooltip>
+        <name>СтраховательРасширеннаяПодсказка</name>
+        <id>823</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <contextMenu>
+        <name>СтраховательКонтекстноеМеню</name>
+        <id>822</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>InputField</type>

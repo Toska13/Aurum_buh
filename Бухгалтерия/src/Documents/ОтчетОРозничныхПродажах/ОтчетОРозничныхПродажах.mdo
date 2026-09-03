@@ -1317,6 +1317,9 @@
             <value>Enum.ТипыОплат.EnumValue.БанковскийКредит</value>
           </values>
           <values xsi:type="core:ReferenceValue">
+            <value>Enum.ТипыОплат.EnumValue.ЦифровойРубль</value>
+          </values>
+          <values xsi:type="core:ReferenceValue">
             <value>Enum.ТипыОплат.EnumValue.ПодарочныйСертификатСобственный</value>
           </values>
         </value>
@@ -1845,6 +1848,9 @@
           </values>
           <values xsi:type="core:ReferenceValue">
             <value>Enum.ТипыОплат.EnumValue.БанковскийКредит</value>
+          </values>
+          <values xsi:type="core:ReferenceValue">
+            <value>Enum.ТипыОплат.EnumValue.ЦифровойРубль</value>
           </values>
           <values xsi:type="core:ReferenceValue">
             <value>Enum.ТипыОплат.EnumValue.ПодарочныйСертификатСобственный</value>

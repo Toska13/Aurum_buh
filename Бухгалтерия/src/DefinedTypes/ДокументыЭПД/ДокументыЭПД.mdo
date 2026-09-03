@@ -9,7 +9,10 @@
     <value>Документы ЭПД</value>
   </synonym>
   <type>
+    <types>DocumentRef.ЭлектроннаяЭкспедиторскаяРасписка</types>
+    <types>DocumentRef.ЭлектронноеПоручениеЭкспедитору</types>
     <types>DocumentRef.ЭлектронныйЗаказНаряд</types>
+    <types>DocumentRef.ЭлектроннаяCкладскаяРасписка</types>
     <types>DocumentRef.ЭлектронныйДоговорФрахтования</types>
     <types>DocumentRef.ЭлектронныйПутевойЛист</types>
     <types>DocumentRef.ЭлектронныйЗаказЗаявка</types>

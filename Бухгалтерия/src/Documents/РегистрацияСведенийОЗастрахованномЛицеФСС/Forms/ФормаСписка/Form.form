@@ -83,19 +83,15 @@
       <name>ГруппаПолучитьСообщенияСЭДОФСС</name>
       <id>171</id>
       <items xsi:type="form:Button">
-        <name>ПолучитьНовыеСообщенияСЭДО</name>
+        <name>ПолучитьСообщенияСЭДО</name>
         <id>173</id>
-        <title>
-          <key>ru</key>
-          <value>Получить из ФСС</value>
-        </title>
         <visible>true</visible>
         <enabled>true</enabled>
         <userVisible>
           <common>true</common>
         </userVisible>
         <extendedTooltip>
-          <name>ПолучитьНовыеСообщенияСЭДОРасширеннаяПодсказка</name>
+          <name>ПолучитьСообщенияСЭДОРасширеннаяПодсказка</name>
           <id>174</id>
           <type>Label</type>
           <autoMaxWidth>true</autoMaxWidth>
@@ -115,10 +111,6 @@
       <items xsi:type="form:Button">
         <name>ПолучитьСообщенияСЭДОЗаПериод</name>
         <id>175</id>
-        <title>
-          <key>ru</key>
-          <value>Получить сообщения за период</value>
-        </title>
         <visible>true</visible>
         <enabled>true</enabled>
         <userVisible>
@@ -1468,17 +1460,17 @@
     <navigationPanel/>
     <commandBar>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:a7f1384a-c18a-4b7f-9ddd-a2393ef2956f</command>
         <group>FormCommandBarImportant</group>
         <index>0</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:209a3fea-9dab-44f2-8a41-92172552e123</command>
         <group>FormCommandBarImportant</group>
         <index>1</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:a118a527-9426-457c-9a32-c923a8c1640c</command>
         <group>FormCommandBarImportant</group>
         <index>2</index>
       </cmiFragmentRecord>

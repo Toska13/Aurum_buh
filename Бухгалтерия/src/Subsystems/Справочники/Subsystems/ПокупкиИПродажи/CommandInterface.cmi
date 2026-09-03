@@ -10,6 +10,10 @@
       <visible/>
     </visibilityFragments>
     <visibilityFragments>
+      <command>0:ee3d40a8-0651-4b3b-8523-008d5b4d46d6</command>
+      <visible/>
+    </visibilityFragments>
+    <visibilityFragments>
       <command>InformationRegister.СчетаСОсобымПорядкомПереоценкиБУ.StandardCommand.OpenList</command>
       <visible/>
     </visibilityFragments>

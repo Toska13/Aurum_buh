@@ -226,6 +226,12 @@
           <chooseType>true</chooseType>
           <typeDomainEnabled>true</typeDomainEnabled>
           <textEdit>true</textEdit>
+          <choiceParameterLinks>
+            <name>Отбор.Услуга</name>
+            <datapath xsi:type="form:DataPath">
+              <segments>Items.Товары.CurrentData.ЭтоУслуга</segments>
+            </datapath>
+          </choiceParameterLinks>
           <choiceHistoryOnInput>DontUse</choiceHistoryOnInput>
         </extInfo>
       </items>

@@ -3227,61 +3227,7 @@
 		<row>
 			<c>
 				<c>
-					<f>0</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>01</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>0</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Учет российской организации по месту нахождения</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-		</row>
-	</rowsItem>
-	<rowsItem>
-		<index>122</index>
-		<row>
-			<c>
-				<c>
-					<f>0</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>02</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>0</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Учет российской организации в качестве крупнейшего налогоплательщика</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-		</row>
-	</rowsItem>
-	<rowsItem>
-		<index>123</index>
-		<row>
-			<c>
-				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3292,7 +3238,7 @@
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3304,11 +3250,11 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>124</index>
+		<index>122</index>
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3319,11 +3265,65 @@
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Учет российской организации по месту нахождения недвижимого имущества</v8:content>
+							<v8:content>Учет российской организации по месту нахождения</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>123</index>
+		<row>
+			<c>
+				<c>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>05</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Учет российской организации в качестве крупнейшего налогоплательщика</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>124</index>
+		<row>
+			<c>
+				<c>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>11</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Учет российской организации по месту нахождения недвижимого имущества (за исключением земельных участков)</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -3335,18 +3335,18 @@
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>05</v8:content>
+							<v8:content>12</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3362,18 +3362,18 @@
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>06</v8:content>
+							<v8:content>13</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3389,45 +3389,18 @@
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>07</v8:content>
+							<v8:content>21</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Учет российской организации по месту установки объекта (объектов) налогообложения налогом на игорный бизнес</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-		</row>
-	</rowsItem>
-	<rowsItem>
-		<index>128</index>
-		<row>
-			<c>
-				<c>
-					<f>0</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>08</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3439,22 +3412,22 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>129</index>
+		<index>128</index>
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>09</v8:content>
+							<v8:content>22</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3466,22 +3439,22 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>130</index>
+		<index>129</index>
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>10</v8:content>
+							<v8:content>24</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3493,26 +3466,53 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>131</index>
+		<index>130</index>
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>11</v8:content>
+							<v8:content>25</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Учет российской организации в качестве участника договора инвестиционного товарищества – управляющего товарища</v8:content>
+							<v8:content>Учет российской организации по месту установки объекта (объектов) налогообложения налогом на игорный бизнес</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>131</index>
+		<row>
+			<c>
+				<c>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>26</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Учет российской организации в качестве участника договора инвестиционного товарищества - управляющего товарища</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -3524,18 +3524,18 @@
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>12</v8:content>
+							<v8:content>27</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3551,45 +3551,18 @@
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>13</v8:content>
+							<v8:content>05</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Учет иностранной организации по месту нахождения филиала, представительства, иного обособленного подразделения</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-		</row>
-	</rowsItem>
-	<rowsItem>
-		<index>134</index>
-		<row>
-			<c>
-				<c>
-					<f>0</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>14</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3601,26 +3574,53 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>135</index>
+		<index>134</index>
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>15</v8:content>
+							<v8:content>06</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Учет иностранной организации, осуществляющей на территории Российской Федерации деятельность, отвечающую признакам, предусмотренным пунктом 2 статьи 306 Налогового кодекса Российской Федерации, через зависимого агента</v8:content>
+							<v8:content>Учет в налоговом органе дипломатического представительства, консульского учреждения</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>135</index>
+		<row>
+			<c>
+				<c>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>07</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Учет в налоговом органе международной организации, созданной в Российской Федерации</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -3632,22 +3632,22 @@
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>16</v8:content>
+							<v8:content>11</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Учет международной организации, местом нахождения которой является территория Российской Федерации</v8:content>
+							<v8:content>Учет иностранной организации по месту нахождения недвижимого имущества (в том числе земельного участка)</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -3659,99 +3659,18 @@
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>17</v8:content>
+							<v8:content>12</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Учет в налоговых органах дипломатического представительства, консульского учреждения (их отделений)</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-		</row>
-	</rowsItem>
-	<rowsItem>
-		<index>138</index>
-		<row>
-			<c>
-				<c>
-					<f>0</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>18</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>0</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Учет иностранной организации по месту нахождения недвижимого имущества</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-		</row>
-	</rowsItem>
-	<rowsItem>
-		<index>139</index>
-		<row>
-			<c>
-				<c>
-					<f>0</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>19</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>0</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Учет иностранной организации по месту нахождения земельных участков</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-		</row>
-	</rowsItem>
-	<rowsItem>
-		<index>140</index>
-		<row>
-			<c>
-				<c>
-					<f>0</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>20</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3763,11 +3682,11 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>141</index>
+		<index>138</index>
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3778,7 +3697,7 @@
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3790,11 +3709,11 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>142</index>
+		<index>139</index>
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3805,7 +3724,34 @@
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Учет иностранной организации в качестве участника договора инвестиционного товарищества - управляющего товарища</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>140</index>
+		<row>
+			<c>
+				<c>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>23</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3817,22 +3763,22 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>143</index>
+		<index>141</index>
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>23</v8:content>
+							<v8:content>24</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3844,38 +3790,11 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>144</index>
+		<index>142</index>
 		<row>
 			<c>
 				<c>
-					<f>0</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>24</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>0</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Учет иностранной организации в качестве участника договора инвестиционного товарищества – управляющего товарища</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-		</row>
-	</rowsItem>
-	<rowsItem>
-		<index>145</index>
-		<row>
-			<c>
-				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3886,7 +3805,7 @@
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3898,11 +3817,11 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>146</index>
+		<index>143</index>
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3913,7 +3832,7 @@
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3925,11 +3844,11 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>147</index>
+		<index>144</index>
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3940,34 +3859,7 @@
 			</c>
 			<c>
 				<c>
-					<f>0</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Учет иностранной организации в качестве налогового резидента Российской Федерации</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-		</row>
-	</rowsItem>
-	<rowsItem>
-		<index>148</index>
-		<row>
-			<c>
-				<c>
-					<f>0</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>28</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3979,11 +3871,38 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>149</index>
+		<index>145</index>
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>28</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Учет иностранной организации в качестве налогового резидента Российской Федерации</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>146</index>
+		<row>
+			<c>
+				<c>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -3994,11 +3913,92 @@
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Учет физического лица по месту жительства</v8:content>
+							<v8:content>Учет в налоговом органе иностранной, международной организации, иностранной некоммерческой неправительственной организации, иностранной религиозной организации, дипломатического представительства, консульского учреждения, государственного (правительственн</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>147</index>
+		<row>
+			<c>
+				<c>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>31</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Учет в налоговых органах отделений дипломатического представительства, консульского учреждения</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>148</index>
+		<row>
+			<c>
+				<c>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>32</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Учет в налоговых органах представительств государственного (правительственного) органа иностранного государства; представительств иностранного государства, приравненного к дипломатическому</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>149</index>
+		<row>
+			<c>
+				<c>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>33</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Учет иностранной организации по месту нахождения филиала, представительства, иного обособленного подразделения (за исключением отделений дипломатического представительства, консульского учреждения)</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -4010,22 +4010,22 @@
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>30</v8:content>
+							<v8:content>04</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Учет физического лица в качестве крупнейшего налогоплательщика</v8:content>
+							<v8:content>Учет физического лица по месту жительства</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -4037,22 +4037,22 @@
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>31</v8:content>
+							<v8:content>05</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Учет физического лица по месту нахождения недвижимого имущества</v8:content>
+							<v8:content>Учет физического лица в качестве крупнейшего налогоплательщика</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -4064,22 +4064,22 @@
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>32</v8:content>
+							<v8:content>11</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Учет физического лица по месту нахождения земельных участков</v8:content>
+							<v8:content>Учет физического лица по месту нахождения недвижимого имущества (за исключением земельных участков)</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -4091,22 +4091,22 @@
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>33</v8:content>
+							<v8:content>12</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Учет физического лица по месту нахождения транспортных средств</v8:content>
+							<v8:content>Учет физического лица по месту нахождения земельных участков</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -4118,22 +4118,22 @@
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>34</v8:content>
+							<v8:content>13</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Учет физического лица в качестве плательщика налога на добычу полезных ископаемых</v8:content>
+							<v8:content>Учет физического лица по месту нахождения транспортных средств</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -4145,22 +4145,22 @@
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>35</v8:content>
+							<v8:content>21</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Учет физического лица в качестве плательщика торгового сбора</v8:content>
+							<v8:content>Учет физического лица в качестве плательщика налога на добычу полезных ископаемых</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -4172,22 +4172,22 @@
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>36</v8:content>
+							<v8:content>22</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Учет физического лица в качестве адвоката</v8:content>
+							<v8:content>Учет физического лица в качестве плательщика торгового сбора</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -4199,22 +4199,22 @@
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>37</v8:content>
+							<v8:content>23</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Учет физического лица в качестве нотариуса</v8:content>
+							<v8:content>Учет физического лица в качестве адвоката</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -4226,22 +4226,22 @@
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>38</v8:content>
+							<v8:content>24</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Учет физического лица в качестве арбитражного управляющего</v8:content>
+							<v8:content>Учет физического лица в качестве нотариуса</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -4253,22 +4253,22 @@
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>39</v8:content>
+							<v8:content>26</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Учет физического лица в качестве оценщика</v8:content>
+							<v8:content>Учет индивидуального предпринимателя в качестве налогоплательщика патентной системы налогообложения</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -4280,22 +4280,22 @@
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>40</v8:content>
+							<v8:content>28</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Учет физического лица в качестве патентного поверенного</v8:content>
+							<v8:content>Учет физического лица в качестве плательщика страховых взносов</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -4307,18 +4307,18 @@
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>41</v8:content>
+							<v8:content>29</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4334,22 +4334,22 @@
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>42</v8:content>
+							<v8:content>30</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Учет физического лица в качестве плательщика страховых взносов</v8:content>
+							<v8:content>Учет физического лица в качестве арбитражного управляющего</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -4361,22 +4361,22 @@
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>43</v8:content>
+							<v8:content>31</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Учет физического лица в качестве гражданина, самостоятельно оказывающего услуги другим лицам для личных, домашних и других подобных нужд</v8:content>
+							<v8:content>Учет физического лица в качестве оценщика</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -4388,72 +4388,18 @@
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>44</v8:content>
+							<v8:content>32</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Учет физического лица в качестве плательщика налога на профессиональный доход</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-		</row>
-	</rowsItem>
-	<rowsItem>
-		<index>165</index>
-		<row>
-			<c>
-				<c>
-					<f>0</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>45</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>0</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Учет индивидуального предпринимателя в качестве налогоплательщика патентной системы налогообложения</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-		</row>
-	</rowsItem>
-	<rowsItem>
-		<index>166</index>
-		<row>
-			<c>
-				<c>
-					<f>0</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>46</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -4465,26 +4411,80 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>167</index>
+		<index>165</index>
 		<row>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>47</v8:content>
+							<v8:content>33</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>3</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Учет иностранного гражданина, лица без гражданства по месту нахождения организации (месту жительства индивидуального предпринимателя) - источника выплаты доходов такому иностранному гражданину, лицу без гражданства на основании сведений о доходах такого лица</v8:content>
+							<v8:content>Учет физического лица в качестве патентного поверенного</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>166</index>
+		<row>
+			<c>
+				<c>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>34</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Учет физического лица в качестве гражданина, самостоятельно оказывающего услуги другим лицам для личных, домашних и других подобных нужд</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>167</index>
+		<row>
+			<c>
+				<c>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>35</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Учет физического лица в качестве плательщика налога на профессиональный доход</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -4494,11 +4494,47 @@
 	<rowsItem>
 		<index>168</index>
 		<row>
-			<empty>true</empty>
+			<c>
+				<c>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>36</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Учет иностранного гражданина, лица без гражданства по месту нахождения организации (месту жительства индивидуального предпринимателя) - источника выплаты доходов такому иностранному гражданину, лицу без гражданства на основании сведений о доходах такого л</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
 		</row>
 	</rowsItem>
 	<rowsItem>
 		<index>169</index>
+		<row>
+			<c>
+				<c>
+					<f>1</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>2</f>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>170</index>
 		<row>
 			<c>
 				<i>1</i>
@@ -4515,7 +4551,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>170</index>
+		<index>171</index>
 		<row>
 			<c>
 				<c>
@@ -4542,7 +4578,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>171</index>
+		<index>172</index>
 		<row>
 			<c>
 				<c>
@@ -4569,13 +4605,13 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>172</index>
+		<index>173</index>
 		<row>
 			<empty>true</empty>
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>173</index>
+		<index>174</index>
 		<row>
 			<c>
 				<i>1</i>
@@ -4592,7 +4628,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>174</index>
+		<index>175</index>
 		<row>
 			<c>
 				<c>
@@ -4619,7 +4655,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>175</index>
+		<index>176</index>
 		<row>
 			<c>
 				<c>
@@ -4646,7 +4682,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>176</index>
+		<index>177</index>
 		<row>
 			<c>
 				<c>
@@ -4673,7 +4709,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>177</index>
+		<index>178</index>
 		<row>
 			<c>
 				<c>
@@ -4700,7 +4736,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>178</index>
+		<index>179</index>
 		<row>
 			<c>
 				<c>
@@ -4727,7 +4763,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>179</index>
+		<index>180</index>
 		<row>
 			<c>
 				<c>
@@ -4754,7 +4790,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>180</index>
+		<index>181</index>
 		<row>
 			<c>
 				<c>
@@ -4781,7 +4817,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>181</index>
+		<index>182</index>
 		<row>
 			<c>
 				<c>
@@ -4808,7 +4844,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>182</index>
+		<index>183</index>
 		<row>
 			<c>
 				<c>
@@ -4835,7 +4871,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>183</index>
+		<index>184</index>
 		<row>
 			<c>
 				<c>
@@ -4862,7 +4898,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>184</index>
+		<index>185</index>
 		<row>
 			<c>
 				<c>
@@ -4889,7 +4925,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>185</index>
+		<index>186</index>
 		<row>
 			<c>
 				<c>
@@ -4916,13 +4952,13 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>186</index>
+		<index>187</index>
 		<row>
 			<empty>true</empty>
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>187</index>
+		<index>188</index>
 		<row>
 			<c>
 				<i>1</i>
@@ -4939,7 +4975,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>188</index>
+		<index>189</index>
 		<row>
 			<c>
 				<c>
@@ -4966,7 +5002,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>189</index>
+		<index>190</index>
 		<row>
 			<c>
 				<c>
@@ -4994,8 +5030,8 @@
 	</rowsItem>
 	<templateMode>true</templateMode>
 	<defaultFormatIndex>3</defaultFormatIndex>
-	<height>190</height>
-	<vgRows>190</vgRows>
+	<height>191</height>
+	<vgRows>191</vgRows>
 	<namedItem xsi:type="NamedItemCells">
 		<name>КоллекцияСписков</name>
 		<area>
@@ -5030,8 +5066,8 @@
 		<name>СписокКодВидДок</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>173</beginRow>
-			<endRow>185</endRow>
+			<beginRow>174</beginRow>
+			<endRow>186</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -5041,7 +5077,7 @@
 		<area>
 			<type>Rows</type>
 			<beginRow>120</beginRow>
-			<endRow>167</endRow>
+			<endRow>168</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -5070,8 +5106,8 @@
 		<name>СписокПрВыписк</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>187</beginRow>
-			<endRow>189</endRow>
+			<beginRow>188</beginRow>
+			<endRow>190</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -5080,8 +5116,8 @@
 		<name>СписокПрТрЛицо</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>169</beginRow>
-			<endRow>171</endRow>
+			<beginRow>170</beginRow>
+			<endRow>172</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>

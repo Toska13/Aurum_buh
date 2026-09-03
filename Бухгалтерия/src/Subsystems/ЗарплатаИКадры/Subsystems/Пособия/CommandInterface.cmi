@@ -2,6 +2,10 @@
 <cmi:CommandInterface xmlns:cmi="http://g5.1c.ru/v8/dt/cmi">
   <commandsVisibility>
     <visibilityFragments>
+      <command>Document.ИзвещениеФСС.StandardCommand.OpenList</command>
+      <visible/>
+    </visibilityFragments>
+    <visibilityFragments>
       <command>Document.УведомлениеОПрекращенииОтпускаПоУходуЗаРебенком.StandardCommand.OpenList</command>
       <visible/>
     </visibilityFragments>
@@ -94,6 +98,10 @@
       <visible/>
     </visibilityFragments>
     <visibilityFragments>
+      <command>Document.УведомлениеОбОтсутствииОтветаСЭДО.StandardCommand.OpenList</command>
+      <visible/>
+    </visibilityFragments>
+    <visibilityFragments>
       <command>DataProcessor.ОбщиеФормыСЭДОФСС.Command.ПолучитьНовыеСообщенияСЭДОФСС</command>
       <visible/>
     </visibilityFragments>
@@ -116,6 +124,7 @@
       <commands>CommonCommand.БольничныеЛисты</commands>
       <commands>Document.ВходящийЗапросФССДляРасчетаПособия.StandardCommand.OpenList</commands>
       <commands>Document.ОтветНаЗапросФССДляРасчетаПособия.StandardCommand.OpenList</commands>
+      <commands>DocumentJournal.УведомленияОВыплатеПособий.StandardCommand.OpenList</commands>
       <commands>Document.ИзвещениеФСС.StandardCommand.OpenList</commands>
       <commands>Document.ИсходящееСообщениеОСтраховомСлучаеФСС.StandardCommand.OpenList</commands>
       <commands>Document.ЗапросСреднегоЗаработкаСЭДО.StandardCommand.OpenList</commands>
@@ -136,7 +145,6 @@
       <commands>Document.ИсходящаяСправкаОЗаработкеДляРасчетаПособий.StandardCommand.OpenList</commands>
       <commands>InformationRegister.НастройкиПрямыхВыплатФСССотрудников.Command.ФормаСписка</commands>
       <commands>InformationRegister.ЗастрахованныеЛицаСЭДО.Command.ФормаСписка</commands>
-      <commands>DocumentJournal.УведомленияОВыплатеПособий.StandardCommand.OpenList</commands>
       <commands>Document.ЗапросСтатусовВыплатыПособия.StandardCommand.OpenList</commands>
       <commands>Document.СтатусыВыплатыПособия.StandardCommand.OpenList</commands>
       <commands>Document.УведомлениеОСтатусеВыплатыПособия.StandardCommand.OpenList</commands>
@@ -148,6 +156,7 @@
       <commands>Document.ДополнительныеСведенияДляОплатыОтпускаСФР.StandardCommand.OpenList</commands>
       <commands>Document.СведенияДляОплатыОтпускаСФР.StandardCommand.OpenList</commands>
       <commands>Document.ДанныеСФРДляРасчетаПособия.StandardCommand.OpenList</commands>
+      <commands>Document.УведомлениеОбОтсутствииОтветаСЭДО.StandardCommand.OpenList</commands>
     </orderFragments>
     <orderFragments>
       <group>CommandGroup.НовостиСервис</group>

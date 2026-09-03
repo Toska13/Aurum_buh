@@ -221,6 +221,20 @@
     <usePurposes>PersonalComputer</usePurposes>
     <usePurposes>MobileDevice</usePurposes>
   </forms>
+  <forms uuid="3a33c5a5-8211-4659-b1a2-4f8857dec217">
+    <name>ФормаОтчета2026Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма 11</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
   <templates uuid="543a73e0-4332-48bc-86bb-bd660cfb98a4">
     <name>Списки2016кв1</name>
     <synonym>
@@ -282,6 +296,13 @@
     <synonym>
       <key>ru</key>
       <value>Списки2024 кв1</value>
+    </synonym>
+  </templates>
+  <templates uuid="c2f8f70f-9922-4c09-988f-652aa9e88f1d">
+    <name>Списки2026Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Списки2026 кв1</value>
     </synonym>
   </templates>
   <templates uuid="d4e93e4a-362a-4770-a68f-f98b46c8c1b0">
@@ -347,6 +368,13 @@
       <value>Атриб выгрузки XML2024 кв1</value>
     </synonym>
   </templates>
+  <templates uuid="1e3a521c-0431-4f0c-8eb5-dadb27de846c">
+    <name>АтрибВыгрузкиXML2026Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Атриб выгрузки XML2026 кв1</value>
+    </synonym>
+  </templates>
   <templates uuid="51dfa30b-21d6-4afd-b67c-2629a9c4159b">
     <name>СхемаВыгрузкиXML2016Кв1</name>
     <synonym>
@@ -408,6 +436,13 @@
     <synonym>
       <key>ru</key>
       <value>Схема выгрузки XML2024 кв1</value>
+    </synonym>
+  </templates>
+  <templates uuid="f42685b9-03a2-4308-b932-ccd1c1abb62a">
+    <name>СхемаВыгрузкиXML2026Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Схема выгрузки XML2026 кв1</value>
     </synonym>
   </templates>
   <templates uuid="714a5fbc-873d-410f-9aa3-8535a0ecfcab">
@@ -543,6 +578,13 @@
       <value>Форма отчета2024 кв1 форма отчета</value>
     </synonym>
   </templates>
+  <templates uuid="d78bceb3-19d0-48a9-ac1e-e14799cdf88f">
+    <name>ФормаОтчета2026Кв1_ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2026 кв1 форма отчета</value>
+    </synonym>
+  </templates>
   <templates uuid="92cbfa1d-6b46-4574-abce-48acaf3638cc">
     <name>СоставПоказателей2013Кв1</name>
     <synonym>
@@ -606,11 +648,26 @@
       <value>Состав показателей2024 кв1</value>
     </synonym>
   </templates>
+  <templates uuid="804799c6-0321-4bc0-b00c-506bad2ad8c0">
+    <name>СоставПоказателей2026Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав показателей2026 кв1</value>
+    </synonym>
+  </templates>
   <templates uuid="98934f50-a4ca-40f8-be0a-4cf65fe80cc5">
     <name>ШаблонРосстата2024Кв1</name>
     <synonym>
       <key>ru</key>
       <value>Шаблон росстата2024 кв1</value>
+    </synonym>
+    <templateType>BinaryData</templateType>
+  </templates>
+  <templates uuid="116b9524-a44f-4c94-91d1-64d8bad78e99">
+    <name>ШаблонРосстата2026Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шаблон росстата2026 кв1</value>
     </synonym>
     <templateType>BinaryData</templateType>
   </templates>

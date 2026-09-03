@@ -3749,7 +3749,7 @@
         <valueType>
           <types>String</types>
           <stringQualifiers>
-            <length>254</length>
+            <length>500</length>
           </stringQualifiers>
         </valueType>
         <view>
@@ -3809,7 +3809,8 @@
         <valueType>
           <types>Number</types>
           <numberQualifiers>
-            <precision>15</precision>
+            <precision>16</precision>
+            <scale>1</scale>
           </numberQualifiers>
         </valueType>
         <view>
@@ -3829,7 +3830,7 @@
         <valueType>
           <types>Number</types>
           <numberQualifiers>
-            <precision>15</precision>
+            <precision>16</precision>
             <scale>1</scale>
             <nonNegative>true</nonNegative>
           </numberQualifiers>
@@ -3851,7 +3852,7 @@
         <valueType>
           <types>Number</types>
           <numberQualifiers>
-            <precision>15</precision>
+            <precision>16</precision>
             <scale>1</scale>
             <nonNegative>true</nonNegative>
           </numberQualifiers>
@@ -4115,7 +4116,8 @@
         <valueType>
           <types>Number</types>
           <numberQualifiers>
-            <precision>15</precision>
+            <precision>16</precision>
+            <scale>1</scale>
             <nonNegative>true</nonNegative>
           </numberQualifiers>
         </valueType>
@@ -4136,7 +4138,7 @@
         <valueType>
           <types>Number</types>
           <numberQualifiers>
-            <precision>15</precision>
+            <precision>16</precision>
             <scale>1</scale>
             <nonNegative>true</nonNegative>
           </numberQualifiers>
@@ -4158,7 +4160,7 @@
         <valueType>
           <types>Number</types>
           <numberQualifiers>
-            <precision>15</precision>
+            <precision>16</precision>
             <scale>1</scale>
             <nonNegative>true</nonNegative>
           </numberQualifiers>
@@ -4241,7 +4243,7 @@
         <valueType>
           <types>String</types>
           <stringQualifiers>
-            <length>255</length>
+            <length>500</length>
           </stringQualifiers>
         </valueType>
         <view>
@@ -4301,7 +4303,8 @@
         <valueType>
           <types>Number</types>
           <numberQualifiers>
-            <precision>15</precision>
+            <precision>16</precision>
+            <scale>1</scale>
             <nonNegative>true</nonNegative>
           </numberQualifiers>
         </valueType>
@@ -4322,7 +4325,7 @@
         <valueType>
           <types>Number</types>
           <numberQualifiers>
-            <precision>15</precision>
+            <precision>16</precision>
             <scale>1</scale>
             <nonNegative>true</nonNegative>
           </numberQualifiers>
@@ -4344,7 +4347,7 @@
         <valueType>
           <types>Number</types>
           <numberQualifiers>
-            <precision>15</precision>
+            <precision>16</precision>
             <scale>1</scale>
             <nonNegative>true</nonNegative>
           </numberQualifiers>

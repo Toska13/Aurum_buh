@@ -915,6 +915,10 @@
       </type>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
+      <choiceParameterLinks>
+        <name>Отбор.Организация</name>
+        <field>0:12660057-b991-4cf4-b42e-dc457b223f63</field>
+      </choiceParameterLinks>
       <choiceParameters>
         <name>Отбор.ВАрхиве</name>
         <value xsi:type="core:BooleanValue"/>

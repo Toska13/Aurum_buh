@@ -4241,6 +4241,80 @@
     <name>ГруппаПодвал</name>
     <id>494</id>
     <items xsi:type="form:FormGroup">
+      <name>ГруппаСостояниеЭДО</name>
+      <id>629</id>
+      <items xsi:type="form:FormField">
+        <name>СостояниеЭДО</name>
+        <id>631</id>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <dataPath xsi:type="form:DataPath">
+          <segments>СостояниеЭДО</segments>
+        </dataPath>
+        <extendedTooltip>
+          <name>СостояниеЭДОРасширеннаяПодсказка</name>
+          <id>633</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>СостояниеЭДОКонтекстноеМеню</name>
+          <id>632</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <type>LabelField</type>
+        <editMode>Enter</editMode>
+        <showInHeader>true</showInHeader>
+        <headerHorizontalAlign>Left</headerHorizontalAlign>
+        <showInFooter>true</showInFooter>
+        <extInfo xsi:type="form:LabelFieldExtInfo">
+          <handlers>
+            <event>Click</event>
+            <name>СостояниеЭДОНажатие</name>
+          </handlers>
+          <autoMaxHeight>true</autoMaxHeight>
+          <hyperlink>true</hyperlink>
+        </extInfo>
+      </items>
+      <visible>true</visible>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <title>
+        <key>ru</key>
+        <value>Группа состояние ЭДО</value>
+      </title>
+      <toolTip>
+        <key>ru</key>
+        <value>Группа состояние ЭДО</value>
+      </toolTip>
+      <extendedTooltip>
+        <name>ГруппаСостояниеЭДОРасширеннаяПодсказка</name>
+        <id>630</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <type>UsualGroup</type>
+      <extInfo xsi:type="form:UsualGroupExtInfo">
+        <showLeftMargin>true</showLeftMargin>
+        <united>true</united>
+        <throughAlign>Auto</throughAlign>
+        <currentRowUse>Auto</currentRowUse>
+      </extInfo>
+    </items>
+    <items xsi:type="form:FormGroup">
       <name>ГруппаКомментарий</name>
       <id>496</id>
       <items xsi:type="form:FormField">
@@ -4593,6 +4667,37 @@
           <autoMaxHeight>true</autoMaxHeight>
           <placementArea>UserCmds</placementArea>
           <representationInContextMenu>Auto</representationInContextMenu>
+        </items>
+        <items xsi:type="form:FormGroup">
+          <name>КомандыЭДО</name>
+          <id>627</id>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <title>
+            <key>ru</key>
+            <value>ЭДО</value>
+          </title>
+          <toolTip>
+            <key>ru</key>
+            <value>Команды ЭДО</value>
+          </toolTip>
+          <extendedTooltip>
+            <name>КомандыЭДОРасширеннаяПодсказка</name>
+            <id>628</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <type>Popup</type>
+          <extInfo xsi:type="form:PopupGroupExtInfo">
+            <representation>Auto</representation>
+          </extInfo>
         </items>
         <visible>true</visible>
         <enabled>true</enabled>
@@ -5719,6 +5824,24 @@
       <common>true</common>
     </edit>
   </attributes>
+  <attributes>
+    <name>СостояниеЭДО</name>
+    <title>
+      <key>ru</key>
+      <value>Состояние ЭДО</value>
+    </title>
+    <id>30</id>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers/>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
   <formCommands>
     <name>ЗаполнитьЗакупленнымиПоДоговору</name>
     <title>
@@ -5882,27 +6005,32 @@
   <commandInterface>
     <navigationPanel>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:e7d51ada-f286-4519-bfae-ece95dd4d7b0</command>
         <userVisible/>
       </cmiFragmentRecord>
     </navigationPanel>
     <commandBar>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:82b28ff9-63ce-47a2-9bcb-ab2839a77d77</command>
+        <group>0395d4d7-261d-4ec5-8dd0-27035b3a6284</group>
+        <index>0</index>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:dc3a4a7a-2e8c-4040-b0a8-7356275a37f5</command>
+        <group>0395d4d7-261d-4ec5-8dd0-27035b3a6284</group>
         <index>1</index>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:f00eb952-363c-4e31-a698-51e617af6ed7</command>
+        <group>0395d4d7-261d-4ec5-8dd0-27035b3a6284</group>
         <index>2</index>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:9408f92c-d2fe-4e06-961a-6f89010d0e42</command>
+        <group>0395d4d7-261d-4ec5-8dd0-27035b3a6284</group>
         <index>3</index>
         <userVisible/>
       </cmiFragmentRecord>

@@ -1734,35 +1734,6 @@
             <representationInContextMenu>Auto</representationInContextMenu>
           </items>
           <items xsi:type="form:Button">
-            <name>СписокКонтекстноеМенюУдалить</name>
-            <id>360</id>
-            <title>
-              <key>ru</key>
-              <value>Удалить</value>
-            </title>
-            <visible>true</visible>
-            <enabled>true</enabled>
-            <userVisible>
-              <common>true</common>
-            </userVisible>
-            <extendedTooltip>
-              <name>СписокКонтекстноеМенюУдалитьРасширеннаяПодсказка</name>
-              <id>361</id>
-              <type>Label</type>
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <extInfo xsi:type="form:LabelDecorationExtInfo">
-                <horizontalAlign>Left</horizontalAlign>
-              </extInfo>
-            </extendedTooltip>
-            <commandName>Form.Command.Удалить</commandName>
-            <representation>Auto</representation>
-            <autoMaxWidth>true</autoMaxWidth>
-            <autoMaxHeight>true</autoMaxHeight>
-            <placementArea>UserCmds</placementArea>
-            <representationInContextMenu>Auto</representationInContextMenu>
-          </items>
-          <items xsi:type="form:Button">
             <name>СписокКонтекстноеМенюСохранитьКак</name>
             <id>65</id>
             <title>
@@ -3352,36 +3323,6 @@
             </extInfo>
           </extendedTooltip>
           <commandName>Form.Command.УстановитьПометкуУдаления</commandName>
-          <representation>Auto</representation>
-          <autoMaxWidth>true</autoMaxWidth>
-          <autoMaxHeight>true</autoMaxHeight>
-          <placementArea>UserCmds</placementArea>
-          <representationInContextMenu>Auto</representationInContextMenu>
-          <locationInCommandBar>InAdditionalSubmenu</locationInCommandBar>
-        </items>
-        <items xsi:type="form:Button">
-          <name>ФормаУдалить</name>
-          <id>356</id>
-          <title>
-            <key>ru</key>
-            <value>Удалить</value>
-          </title>
-          <visible>true</visible>
-          <enabled>true</enabled>
-          <userVisible>
-            <common>true</common>
-          </userVisible>
-          <extendedTooltip>
-            <name>ФормаУдалитьРасширеннаяПодсказка</name>
-            <id>357</id>
-            <type>Label</type>
-            <autoMaxWidth>true</autoMaxWidth>
-            <autoMaxHeight>true</autoMaxHeight>
-            <extInfo xsi:type="form:LabelDecorationExtInfo">
-              <horizontalAlign>Left</horizontalAlign>
-            </extInfo>
-          </extendedTooltip>
-          <commandName>Form.Command.Удалить</commandName>
           <representation>Auto</representation>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
@@ -5593,32 +5534,6 @@
       </handler>
     </action>
     <currentRowUse>Auto</currentRowUse>
-  </formCommands>
-  <formCommands>
-    <name>Удалить</name>
-    <title>
-      <key>ru</key>
-      <value>Удалить</value>
-    </title>
-    <id>34</id>
-    <toolTip>
-      <key>ru</key>
-      <value>Удалить данные файла</value>
-    </toolTip>
-    <use>
-      <common>true</common>
-    </use>
-    <picture xsi:type="core:PictureRef">
-      <picture>StdPicture.DeleteDirectly</picture>
-    </picture>
-    <action xsi:type="form:FormCommandHandlerContainer">
-      <handler>
-        <name>Удалить</name>
-      </handler>
-    </action>
-    <associatedTableElementId xsi:type="core:StringValue">
-      <value>Список</value>
-    </associatedTableElementId>
   </formCommands>
   <formCommands>
     <name>ОтправитьНаПодписание</name>

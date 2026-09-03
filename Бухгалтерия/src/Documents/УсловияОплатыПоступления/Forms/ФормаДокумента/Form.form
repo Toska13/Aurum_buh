@@ -621,6 +621,12 @@
               <chooseType>true</chooseType>
               <typeDomainEnabled>true</typeDomainEnabled>
               <textEdit>true</textEdit>
+              <choiceParameterLinks>
+                <name>Лизинг</name>
+                <datapath xsi:type="form:DataPath">
+                  <segments>1/0:67934d7b-f659-492b-96fa-d57ba7751dc4</segments>
+                </datapath>
+              </choiceParameterLinks>
             </extInfo>
           </items>
           <items xsi:type="form:FormField">
@@ -2248,14 +2254,18 @@
         <index>5</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:a2532c89-185d-455c-beff-7454f993c387</command>
+        <group>0395d4d7-261d-4ec5-8dd0-27035b3a6284</group>
+        <index>0</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:8e1ce3a2-4149-4f65-b35c-cd5d2d823fbe</command>
+        <group>0395d4d7-261d-4ec5-8dd0-27035b3a6284</group>
         <index>1</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:35833a45-4e95-4f1b-94c6-52761d2721b5</command>
+        <group>0395d4d7-261d-4ec5-8dd0-27035b3a6284</group>
         <index>2</index>
       </cmiFragmentRecord>
     </commandBar>

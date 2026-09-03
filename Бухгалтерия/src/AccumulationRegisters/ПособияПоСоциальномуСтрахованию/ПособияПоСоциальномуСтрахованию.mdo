@@ -85,7 +85,7 @@
     <name>СуммаВсего</name>
     <synonym>
       <key>ru</key>
-      <value>Сумма пособия, финансируемая ФСС, всего</value>
+      <value>Сумма пособия, финансируемая Фондом, всего</value>
     </synonym>
     <type>
       <types>Number</types>

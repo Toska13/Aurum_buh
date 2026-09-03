@@ -188,7 +188,7 @@
           <id>193</id>
           <title>
             <key>ru</key>
-            <value>Проведен и готов к отправке в ФСС</value>
+            <value>Проведен и готов к отправке в Фонд</value>
           </title>
           <visible>true</visible>
           <enabled>true</enabled>
@@ -6983,7 +6983,7 @@
         <id>812</id>
         <title>
           <key>ru</key>
-          <value>Проверить наличие ответа ФСС</value>
+          <value>Проверить наличие ответа</value>
         </title>
         <visible>true</visible>
         <enabled>true</enabled>

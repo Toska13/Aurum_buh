@@ -100,6 +100,13 @@
   <content>FunctionalOption.ВестиСведенияДляДекларацийПоАлкогольнойПродукцииБП</content>
   <content>FunctionalOption.ВестиУчетЗернаИПродуктовПереработкиЗЕРНОБП</content>
   <content>FunctionalOption.ВестиУчетПестицидовАгрохимикатовТукосмесейСАТУРНБП</content>
+  <content>FunctionalOption.ОтображатьРазделАУСНПоТекущимЗадачам</content>
+  <content>FunctionalOption.ОтображатьРазделУСНПоТекущимЗадачам</content>
+  <content>FunctionalOption.ОтображатьРазделПСНПоТекущимЗадачам</content>
+  <content>FunctionalOption.ОтображатьРазделНДФЛИППоТекущимЗадачам</content>
+  <content>FunctionalOption.ОтображатьРазделНПДПоТекущимЗадачам</content>
+  <content>FunctionalOption.ОтображатьРазделНДСПоТекущимЗадачам</content>
+  <content>FunctionalOption.ОтображатьРазделПрибыльПоТекущимЗадачам</content>
   <subsystems>Отчеты</subsystems>
   <subsystems>Администрирование</subsystems>
   <parentSubsystem>Subsystem.БухгалтерияПредприятияПодсистемы</parentSubsystem>

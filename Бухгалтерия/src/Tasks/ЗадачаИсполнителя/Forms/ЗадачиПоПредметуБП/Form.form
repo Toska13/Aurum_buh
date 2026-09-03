@@ -1490,6 +1490,7 @@
       </period>
       <topLevelParent xsi:type="core:UndefinedValue"/>
       <allowGettingCurrentRowURL>true</allowGettingCurrentRowURL>
+      <userSettingsGroup>141:02023637-7868-4a5f-8576-835a76e0c9ba</userSettingsGroup>
     </extInfo>
   </items>
   <commandBarLocation>None</commandBarLocation>
@@ -1521,6 +1522,11 @@
   <enabled>true</enabled>
   <showTitle>true</showTitle>
   <showCloseButton>true</showCloseButton>
+  <mobileDeviceCommandBarContent>
+    <value xsi:type="core:StringValue">
+      <value>196:02023637-7868-4a5f-8576-835a76e0c9ba</value>
+    </value>
+  </mobileDeviceCommandBarContent>
   <attributes>
     <name>Список</name>
     <id>1</id>

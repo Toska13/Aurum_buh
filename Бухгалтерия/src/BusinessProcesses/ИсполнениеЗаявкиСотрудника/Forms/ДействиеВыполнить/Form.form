@@ -1246,7 +1246,7 @@
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>2:c39106c8-b027-47c5-8131-053deda1808f</command>
         <userVisible>
           <common>true</common>
         </userVisible>

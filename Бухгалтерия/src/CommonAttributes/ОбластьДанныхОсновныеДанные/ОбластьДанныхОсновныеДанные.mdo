@@ -1119,6 +1119,10 @@
     <use>DontUse</use>
   </content>
   <content>
+    <metadata>ScheduledJob.ПолучениеСообщенийИзОтчетность24</metadata>
+    <use>DontUse</use>
+  </content>
+  <content>
     <metadata>Constant.РазрешитьВыполнениеДООРегламентнымиЗаданиямиВМоделиСервиса</metadata>
     <use>DontUse</use>
   </content>

@@ -58,7 +58,9 @@
     <dataHistory>Use</dataHistory>
     <name>Owner</name>
     <fillFromFillingValue>true</fillFromFillingValue>
-    <fillValue xsi:type="core:ReferenceValue"/>
+    <fillValue xsi:type="core:ReferenceValue">
+      <value>357cf802-45da-4084-adb7-a07496253859.00000000-0000-0000-0000-000000000000</value>
+    </fillValue>
     <fillChecking>ShowError</fillChecking>
     <fullTextSearch>Use</fullTextSearch>
     <minValue xsi:type="core:UndefinedValue"/>
@@ -76,6 +78,10 @@
   <standardAttributes>
     <dataHistory>Use</dataHistory>
     <name>Description</name>
+    <toolTip>
+      <key>ru</key>
+      <value>Имя файла</value>
+    </toolTip>
     <fillValue xsi:type="core:UndefinedValue"/>
     <fillChecking>ShowError</fillChecking>
     <fullTextSearch>Use</fullTextSearch>
@@ -90,7 +96,7 @@
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
   </standardAttributes>
-  <createOnInput>Use</createOnInput>
+  <createOnInput>DontUse</createOnInput>
   <help>
     <pages>
       <lang>ru</lang>
@@ -100,7 +106,7 @@
   <fullTextSearch>Use</fullTextSearch>
   <objectPresentation>
     <key>ru</key>
-    <value>Присоединенные файлы (Поступление (акт, накладная))</value>
+    <value>Присоединенный файл (Поступление из переработки)</value>
   </objectPresentation>
   <levelCount>2</levelCount>
   <foldersOnTop>true</foldersOnTop>
@@ -116,18 +122,20 @@
       <key>ru</key>
       <value>Автор</value>
     </synonym>
-    <comment>Автор - пользователь, добавивший файл</comment>
     <type>
       <types>CatalogRef.УчетныеЗаписиСинхронизацииФайлов</types>
       <types>CatalogRef.Пользователи</types>
     </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Пользователь, который добавил файл в список</value>
+    </toolTip>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillChecking>ShowError</fillChecking>
-    <quickChoice>DontUse</quickChoice>
     <createOnInput>Use</createOnInput>
     <fillValue xsi:type="core:ReferenceValue">
-      <value>Catalog.Пользователи.EmptyRef</value>
+      <value>Catalog.ВнешниеПользователи.EmptyRef</value>
     </fillValue>
     <indexing>Index</indexing>
     <fullTextSearch>Use</fullTextSearch>
@@ -137,11 +145,15 @@
     <name>ВладелецФайла</name>
     <synonym>
       <key>ru</key>
-      <value>Владелец файла</value>
+      <value>Размещение</value>
     </synonym>
     <type>
       <types>DocumentRef.ПоступлениеИзПереработки</types>
     </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Место размещения файла (объект)</value>
+    </toolTip>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:UndefinedValue"/>
@@ -152,16 +164,19 @@
     <name>ДатаМодификацииУниверсальная</name>
     <synonym>
       <key>ru</key>
-      <value>Дата модификации универсальная</value>
+      <value>Дата изменения (универсальное время)</value>
     </synonym>
     <type>
       <types>Date</types>
       <dateQualifiers/>
     </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Дата изменения данных файла (универсальное время)</value>
+    </toolTip>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:UndefinedValue"/>
-    <indexing>Index</indexing>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
@@ -171,18 +186,20 @@
       <key>ru</key>
       <value>Дата создания</value>
     </synonym>
-    <comment>Дата добавления файла в базу</comment>
     <type>
       <types>Date</types>
       <dateQualifiers/>
     </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Дата добавления файла в список</value>
+    </toolTip>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillChecking>ShowError</fillChecking>
     <fillValue xsi:type="core:DateValue">
       <value>0001-01-01T00:00:00</value>
     </fillValue>
-    <indexing>Index</indexing>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
@@ -195,6 +212,10 @@
     <type>
       <types>Boolean</types>
     </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Признак того, что файл зашифрован</value>
+    </toolTip>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:UndefinedValue"/>
@@ -204,21 +225,22 @@
     <name>Изменил</name>
     <synonym>
       <key>ru</key>
-      <value>Изменил</value>
+      <value>Отредактировал</value>
     </synonym>
-    <comment>Автор - пользователь, добавивший файл</comment>
     <type>
       <types>CatalogRef.УчетныеЗаписиСинхронизацииФайлов</types>
       <types>CatalogRef.Пользователи</types>
     </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Последний пользователь, который отредактировал файл</value>
+    </toolTip>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
-    <quickChoice>DontUse</quickChoice>
     <createOnInput>Use</createOnInput>
     <fillValue xsi:type="core:ReferenceValue">
-      <value>Catalog.Пользователи.EmptyRef</value>
+      <value>c54edff0-c3a1-44d7-9707-1fe05700b055.00000000-0000-0000-0000-000000000000</value>
     </fillValue>
-    <indexing>Index</indexing>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
@@ -226,15 +248,18 @@
     <name>ИндексКартинки</name>
     <synonym>
       <key>ru</key>
-      <value>Индекс картинки</value>
+      <value>Индекс значка</value>
     </synonym>
-    <comment>Индекс иконки, соответствующей расширению файла, для показа в списке</comment>
     <type>
       <types>Number</types>
       <numberQualifiers>
         <precision>10</precision>
       </numberQualifiers>
     </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Индекс значка файла (служебное поле)</value>
+    </toolTip>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:NumberValue">
@@ -248,11 +273,14 @@
       <key>ru</key>
       <value>Описание</value>
     </synonym>
-    <comment>Описание файла</comment>
     <type>
       <types>String</types>
       <stringQualifiers/>
     </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Краткое описание файла</value>
+    </toolTip>
     <multiLine>true</multiLine>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
@@ -264,11 +292,15 @@
     <name>ПодписанЭП</name>
     <synonym>
       <key>ru</key>
-      <value>Подписан ЭП</value>
+      <value>Подписан электронно</value>
     </synonym>
     <type>
       <types>Boolean</types>
     </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Признак того, что файл подписан электронно</value>
+    </toolTip>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:UndefinedValue"/>
@@ -281,11 +313,14 @@
       <key>ru</key>
       <value>Путь к файлу</value>
     </synonym>
-    <comment>Дополнительный путь к файлу на диске (в случае если ТипХраненияФайла - на диске)</comment>
     <type>
       <types>String</types>
       <stringQualifiers/>
     </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Путь к файлу в томе (служебное поле)</value>
+    </toolTip>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:StringValue"/>
@@ -296,15 +331,18 @@
     <name>Размер</name>
     <synonym>
       <key>ru</key>
-      <value>Размер</value>
+      <value>Размер (байт)</value>
     </synonym>
-    <comment>Размер файла</comment>
     <type>
       <types>Number</types>
       <numberQualifiers>
         <precision>10</precision>
       </numberQualifiers>
     </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Размер файла в байтах</value>
+    </toolTip>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:NumberValue">
@@ -319,17 +357,19 @@
       <key>ru</key>
       <value>Расширение</value>
     </synonym>
-    <comment>Расширение файла версии</comment>
     <type>
       <types>String</types>
       <stringQualifiers>
         <length>10</length>
       </stringQualifiers>
     </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Расширение файла</value>
+    </toolTip>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:StringValue"/>
-    <indexing>Index</indexing>
     <dataHistory>Use</dataHistory>
   </attributes>
   <attributes uuid="62c2d0dd-61ce-480a-8168-82e7d717c240">
@@ -338,23 +378,20 @@
       <key>ru</key>
       <value>Редактирует</value>
     </synonym>
-    <comment>Пользователь, занявший файл для редактирования</comment>
     <type>
       <types>CatalogRef.УчетныеЗаписиСинхронизацииФайлов</types>
       <types>CatalogRef.Пользователи</types>
     </type>
     <toolTip>
       <key>ru</key>
-      <value>Кто редактирует файл сейчас</value>
+      <value>Пользователь, который занял файл для редактирования</value>
     </toolTip>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
-    <quickChoice>DontUse</quickChoice>
     <createOnInput>Use</createOnInput>
     <fillValue xsi:type="core:ReferenceValue">
-      <value>Catalog.Пользователи.EmptyRef</value>
+      <value>c54edff0-c3a1-44d7-9707-1fe05700b055.00000000-0000-0000-0000-000000000000</value>
     </fillValue>
-    <indexing>Index</indexing>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
@@ -386,10 +423,13 @@
       <key>ru</key>
       <value>Текст</value>
     </synonym>
-    <comment>Текст, извлеченный из файла - для полнотекстового поиска</comment>
     <type>
       <types>ValueStorage</types>
     </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Текст, извлеченный из файла (служебное поле)</value>
+    </toolTip>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:UndefinedValue"/>
@@ -402,10 +442,13 @@
       <key>ru</key>
       <value>Тип хранения файла</value>
     </synonym>
-    <comment>Где хранятся файлы - в базе как ХранилищеЗначения или в каталоге на диске</comment>
     <type>
       <types>EnumRef.ТипыХраненияФайлов</types>
     </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Тип хранения файла (в томе или в информационной базе)</value>
+    </toolTip>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillChecking>ShowError</fillChecking>
@@ -419,10 +462,13 @@
       <key>ru</key>
       <value>Том</value>
     </synonym>
-    <comment>Ссылка на том (в случае если ТипХраненияФайла - на диске)</comment>
     <type>
       <types>CatalogRef.ТомаХраненияФайлов</types>
     </type>
+    <toolTip>
+      <key>ru</key>
+      <value>Том хранения файлов (когда файл хранится в томе)</value>
+    </toolTip>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:UndefinedValue"/>
@@ -433,9 +479,8 @@
     <name>ФайлХранилище</name>
     <synonym>
       <key>ru</key>
-      <value>Файл хранилище</value>
+      <value>Временное хранилище файла</value>
     </synonym>
-    <comment>Служебное поле для обмена файлами в РИБ</comment>
     <type>
       <types>ValueStorage</types>
     </type>
@@ -507,6 +552,10 @@
       <key>ru</key>
       <value>(не используется) Электронные подписи</value>
     </synonym>
+    <toolTip>
+      <key>ru</key>
+      <value>Хранение электронных подписей файла</value>
+    </toolTip>
     <standardAttributes>
       <dataHistory>Use</dataHistory>
       <name>LineNumber</name>
@@ -525,6 +574,10 @@
         <types>Date</types>
         <dateQualifiers/>
       </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Дата установки подписи</value>
+      </toolTip>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
       <dataHistory>Use</dataHistory>
@@ -541,6 +594,10 @@
           <length>260</length>
         </stringQualifiers>
       </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Имя файла подписи (служебное поле)</value>
+      </toolTip>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
       <dataHistory>Use</dataHistory>
@@ -555,6 +612,10 @@
         <types>String</types>
         <stringQualifiers/>
       </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Комментарий к подписи</value>
+      </toolTip>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
       <dataHistory>Use</dataHistory>
@@ -570,6 +631,10 @@
         <types>String</types>
         <stringQualifiers/>
       </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Владелец сертификата (фамилия имя, организация, должность)</value>
+      </toolTip>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
       <dataHistory>Use</dataHistory>
@@ -583,9 +648,13 @@
       <type>
         <types>String</types>
         <stringQualifiers>
-          <length>255</length>
+          <length>28</length>
         </stringQualifiers>
       </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Отпечаток сертификата (служебное поле)</value>
+      </toolTip>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
       <dataHistory>Use</dataHistory>
@@ -599,6 +668,10 @@
       <type>
         <types>ValueStorage</types>
       </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Двоичные данные подписи (служебное поле)</value>
+      </toolTip>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
       <dataHistory>Use</dataHistory>
@@ -612,6 +685,10 @@
       <type>
         <types>CatalogRef.Пользователи</types>
       </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Пользователь, установивший подпись</value>
+      </toolTip>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
       <dataHistory>Use</dataHistory>
@@ -623,7 +700,6 @@
         <key>ru</key>
         <value>Сертификат</value>
       </synonym>
-      <comment>Двоичные данные сертификата</comment>
       <type>
         <types>ValueStorage</types>
       </type>
@@ -684,6 +760,10 @@
       <key>ru</key>
       <value>(не используется) Сертификаты шифрования</value>
     </synonym>
+    <toolTip>
+      <key>ru</key>
+      <value>Хранение сертификатов шифрования</value>
+    </toolTip>
     <standardAttributes>
       <dataHistory>Use</dataHistory>
       <name>LineNumber</name>
@@ -701,9 +781,13 @@
       <type>
         <types>String</types>
         <stringQualifiers>
-          <length>255</length>
+          <length>28</length>
         </stringQualifiers>
       </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Отпечаток сертификата (служебное поле)</value>
+      </toolTip>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
       <dataHistory>Use</dataHistory>
@@ -718,6 +802,10 @@
         <types>String</types>
         <stringQualifiers/>
       </type>
+      <toolTip>
+        <key>ru</key>
+        <value>Владелец сертификата (фамилия имя, организация, должность)</value>
+      </toolTip>
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
       <dataHistory>Use</dataHistory>
@@ -729,7 +817,6 @@
         <key>ru</key>
         <value>Сертификат</value>
       </synonym>
-      <comment>Двоичные данные сертификата</comment>
       <type>
         <types>ValueStorage</types>
       </type>

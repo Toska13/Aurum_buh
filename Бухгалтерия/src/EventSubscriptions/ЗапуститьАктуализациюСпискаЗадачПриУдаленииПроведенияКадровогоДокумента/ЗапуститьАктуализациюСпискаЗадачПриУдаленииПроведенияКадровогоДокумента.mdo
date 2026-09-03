@@ -12,6 +12,6 @@
     <types>DocumentObject.ПриемНаРаботу</types>
     <types>DocumentObject.Увольнение</types>
   </source>
-  <event>Posting</event>
+  <event>UndoPosting</event>
   <handler>CommonModule.УчетЗарплаты.ЗапуститьАктуализациюСпискаЗадачПриУдаленииПроведенияКадровогоДокумента</handler>
 </mdclass:EventSubscription>

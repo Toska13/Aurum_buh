@@ -164,7 +164,9 @@
     <maxValue xsi:type="core:UndefinedValue"/>
     <choiceParameters>
       <name>Отбор.ГруппаВычета</name>
-      <value xsi:type="core:ReferenceValue"/>
+      <value xsi:type="core:ReferenceValue">
+        <value>bbe65d13-921a-4b5d-98f0-2c32a7e8d9f4.46102b5f-0e6d-4075-9e63-989fda98f602</value>
+      </value>
     </choiceParameters>
     <denyIncompleteValues>true</denyIncompleteValues>
     <fullTextSearch>Use</fullTextSearch>

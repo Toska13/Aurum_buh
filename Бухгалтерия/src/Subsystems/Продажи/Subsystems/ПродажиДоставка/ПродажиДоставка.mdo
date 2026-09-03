@@ -6,7 +6,7 @@
     <value>Доставка</value>
   </synonym>
   <includeInCommandInterface>true</includeInCommandInterface>
-  <content>DocumentJournal.ЭлектронныеПеревозочныеДокументы</content>
+  <content>c429f456-f763-4b15-a121-cea27f3a45e8</content>
   <content>CommonModule.СервисДоставкиБП</content>
   <content>DataProcessor.СервисДоставки</content>
   <content>DataProcessor.ЭлектронныеПеревозочныеДокументы</content>

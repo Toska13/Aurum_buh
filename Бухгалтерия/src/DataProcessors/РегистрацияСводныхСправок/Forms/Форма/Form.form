@@ -353,7 +353,7 @@
           <horizontalAlign>Left</horizontalAlign>
         </extInfo>
       </extendedTooltip>
-      <commandName>0</commandName>
+      <commandName>7:b0016a68-ec64-4e6d-b905-c71fd62efc4c</commandName>
       <representation>Auto</representation>
       <autoMaxWidth>true</autoMaxWidth>
       <autoMaxHeight>true</autoMaxHeight>
@@ -470,7 +470,9 @@
           <horizontalAlign>Left</horizontalAlign>
         </extInfo>
       </extendedTooltip>
-      <extInfo xsi:type="form:ButtonGroupExtInfo"/>
+      <extInfo xsi:type="form:ButtonGroupExtInfo">
+        <commandSource>7:02023637-7868-4a5f-8576-835a76e0c9ba</commandSource>
+      </extInfo>
     </items>
     <items xsi:type="form:Button">
       <name>СписокСправка</name>

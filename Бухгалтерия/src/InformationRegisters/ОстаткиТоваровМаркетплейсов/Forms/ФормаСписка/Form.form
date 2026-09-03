@@ -1295,6 +1295,14 @@
     <name>ПередЗакрытием</name>
   </handlers>
   <handlers>
+    <event>7b15b3db-1cd0-4e1d-a74b-2c972c9e2226</event>
+    <name>ПриЗагрузкеПользовательскихНастроекНаСервере</name>
+  </handlers>
+  <handlers>
+    <event>961ee7c6-0327-422b-adcb-97a90c46753d</event>
+    <name>ПриСохраненииПользовательскихНастроекНаСервере</name>
+  </handlers>
+  <handlers>
     <event>OnCreateAtServer</event>
     <name>ПриСозданииНаСервере</name>
   </handlers>

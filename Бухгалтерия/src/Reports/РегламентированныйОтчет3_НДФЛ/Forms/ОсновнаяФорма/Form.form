@@ -1188,6 +1188,26 @@
       </edit>
     </columns>
   </attributes>
+  <attributes>
+    <name>ДатаПодписи</name>
+    <title>
+      <key>ru</key>
+      <value>Дата подписи</value>
+    </title>
+    <id>2</id>
+    <valueType>
+      <types>Date</types>
+      <dateQualifiers>
+        <dateFractions>Date</dateFractions>
+      </dateQualifiers>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
   <formCommands>
     <name>ВыбратьФорму</name>
     <title>

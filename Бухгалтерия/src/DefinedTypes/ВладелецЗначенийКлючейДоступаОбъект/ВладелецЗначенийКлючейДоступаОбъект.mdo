@@ -109,6 +109,7 @@
     <types>CatalogObject.ОбразованиеФизическихЛиц</types>
     <types>CatalogObject.ТелефонныйЗвонокПрисоединенныеФайлы</types>
     <types>CatalogObject.СведенияОТрудовойДеятельностиРаботникаСТД_РПрисоединенныеФайлы</types>
+    <types>CatalogObject.УведомлениеОбОтсутствииОтветаСЭДОПрисоединенныеФайлы</types>
     <types>BusinessProcessObject.ЗаявкаСотрудникаОтпуск</types>
     <types>CatalogObject.МаршрутыПодписания</types>
     <types>CatalogObject.ЗаявленияОПредоставленииСведенийОТрудовойДеятельностиПрисоединенныеФайлы</types>

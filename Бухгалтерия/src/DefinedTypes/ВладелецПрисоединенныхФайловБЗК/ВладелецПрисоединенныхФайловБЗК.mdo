@@ -71,6 +71,7 @@
     <types>DocumentRef.ПрекращениеСтандартныхВычетовНДФЛ</types>
     <types>DocumentRef.РеестрДанныхЭЛНЗаполняемыхРаботодателем</types>
     <types>DocumentRef.ВедомостьНаВыплатуЗарплатыВБанк</types>
+    <types>DocumentRef.УведомлениеОбОтсутствииОтветаСЭДО</types>
     <types>DocumentRef.ИзвещениеФСС</types>
     <types>DocumentRef.ОтпускБезСохраненияОплаты</types>
     <types>DocumentRef.НесоответствиеСведенийОЗастрахованномЛицеСЭДО</types>

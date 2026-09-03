@@ -128,7 +128,7 @@
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>4:7b81d4b8-f92c-43d0-85bd-2ef52056a663</command>
         <group>FormNavigationPanelGoTo</group>
         <index>2</index>
         <userVisible/>
@@ -176,7 +176,7 @@
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:746fdbc3-8176-4a97-9df5-fdde396ce3e2</command>
         <group>FormNavigationPanelGoTo</group>
         <index>11</index>
         <userVisible/>

@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b316254e-e920-4ffb-949b-118a9dafc29b">
+  <producedTypes>
+    <refType typeId="332bd682-d3dc-4d2f-8c15-596c901f2d75" valueTypeId="6a5ecf1f-3b6c-4a12-bfc6-e382b20f825f"/>
+    <listType typeId="bdf0127e-469a-4e81-9cfd-d80bb678e44c" valueTypeId="5f11b6c7-7e14-467d-b695-c805bd3a3c84"/>
+    <managerType typeId="5601c946-0dff-42fa-911b-475e087689c6" valueTypeId="6963a152-8659-430a-ab3d-42366aa6db26"/>
+  </producedTypes>
+  <name>ИсточникиЗагрузкиБанковскихВыписок</name>
+  <synonym>
+    <key>ru</key>
+    <value>Источники загрузки банковских выписок</value>
+  </synonym>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Order</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <standardAttributes>
+    <dataHistory>Use</dataHistory>
+    <name>Ref</name>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </standardAttributes>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="12eb807a-0ad2-4fce-956e-11bc24a1b602">
+    <name>ДиректБанк</name>
+    <synonym>
+      <key>ru</key>
+      <value>1С:ДиректБанк</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1784764b-46f0-4c93-9b96-1126908527ec">
+    <name>Файл</name>
+    <synonym>
+      <key>ru</key>
+      <value>Файл</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="18c0afdf-a068-42ce-874f-47106488673c">
+    <name>СервисАУСН</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сервис АУСН</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="8cd74d29-8d10-401c-a490-8166eaae6cc2">
+    <name>ИнтеграцияСБанком</name>
+    <synonym>
+      <key>ru</key>
+      <value>Интеграция с банком</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

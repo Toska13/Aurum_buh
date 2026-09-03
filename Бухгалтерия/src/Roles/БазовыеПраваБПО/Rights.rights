@@ -11,6 +11,17 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ФискальныеОперации.Resource.Организация</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>CommonCommand.УправлениеФискальнымУстройством</name>
 		<right>
 			<name>View</name>
@@ -25,6 +36,17 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ФискальныеОперации.Resource.ФискальныйПризнак</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>DataProcessor.ПанельАдминистрированияБПО</name>
 		<right>
 			<name>Use</name>
@@ -33,6 +55,28 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ФискальныеОперации.Resource.ТорговыйОбъект</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ОперацииСПодключаемымОборудованием.Attribute.ТипЗаписи</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -47,6 +91,28 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.СобытияЭксплуатацииТСПИоТ</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ФискальныеОперации.Resource.ТипДокумента</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.ОчередьЭлектронныхЧековКОтправке.Attribute.ОписаниеОшибки</name>
 		<right>
 			<name>Edit</name>
@@ -54,7 +120,40 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ОперацииСПодключаемымОборудованием.Attribute.Операция</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.КассоваяСмена.Attribute.Комментарий</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ФискальныеОперации.Resource.ТипРасчета</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ОперацииСПодключаемымОборудованием.Dimension.ГодМесяц</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -88,6 +187,39 @@
 	</object>
 	<object>
 		<name>Document.КассоваяСмена.Attribute.ПревышеноВремяОжиданияОтветаОФД</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ФискальныеОперации.Resource.РегистрационныйНомерККТ</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ОперацииСПодключаемымОборудованием.Dimension.Дата</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ОперацииСПодключаемымОборудованием.Attribute.ИДУстройства</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -200,6 +332,61 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ФискальныеОперации.StandardAttribute.Active</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ФискальныеОперации.StandardAttribute.LineNumber</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ФискальныеОперации.StandardAttribute.Recorder</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ФискальныеОперации.StandardAttribute.Period</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ФискальныеОперации.Resource.СубъектПерсональныхДанных</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.ШаблоныЭтикетокИЦенниковБПО.TabularSection.Поля.Attribute.Значение</name>
 		<right>
 			<name>Edit</name>
@@ -246,6 +433,17 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ОперацииСПодключаемымОборудованием.Attribute.ВремяВыполнения</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>InformationRegister.ОшибкиПодтвержденияНСПК</name>
 		<right>
 			<name>Read</name>
@@ -264,6 +462,17 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ОперацииСПодключаемымОборудованием.Attribute.Результат</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.ОфлайнОборудование</name>
 		<right>
 			<name>Read</name>
@@ -276,6 +485,17 @@
 		<right>
 			<name>InputByString</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ОперацииСПодключаемымОборудованием.Attribute.Милисекунда</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -297,6 +517,39 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ФискальныеОперации.Resource.ОплатаПостоплата</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ФискальныеОперации.Resource.ТипПлатежнойСистемы</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ОперацииСПодключаемымОборудованием.Resource.ВходящиеПараметры</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -491,6 +744,17 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ФискальныеОперации.Resource.АдресСайтаПроверки</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Constant.ИдентификаторОбсужденияФискализации</name>
 		<right>
 			<name>Read</name>
@@ -513,6 +777,28 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ФискальныеОперации.Resource.ДанныеXML</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ФискальныеОперации.Resource.ЗаводскойНомерФН</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Constant.СрокХраненияПлатежныхОпераций</name>
 		<right>
 			<name>Read</name>
@@ -521,6 +807,17 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ОперацииСПодключаемымОборудованием.Dimension.Оборудование</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -535,6 +832,17 @@
 		<right>
 			<name>Get</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ФискальныеОперации.Resource.КорректируемыйДокумент</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -557,6 +865,17 @@
 	</object>
 	<object>
 		<name>Document.КассоваяСмена.Attribute.ФискальноеУстройство</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ФискальныеОперации.Resource.ОплатаПредоплата</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -588,10 +907,54 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ФискальныеОперации.Resource.НомерСменыККМ</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ФискальныеОперации.Dimension.ДокументОснование</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>DataProcessor.ПечатьЭтикетокИЦенниковБПО.Command.ПечатьЭтикетокИЦенников</name>
 		<right>
 			<name>View</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ОперацииСПодключаемымОборудованием.Resource.ВходящиеПараметрыСтрока</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ОперацииСПодключаемымОборудованием.Dimension.НомерОперации</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -609,6 +972,17 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ФискальныеОперации.Resource.ОплатаЭлектронно</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.ОчередьЭлектронныхЧековКОтправке.Attribute.ТипРассылки</name>
 		<right>
 			<name>Edit</name>
@@ -617,6 +991,61 @@
 	</object>
 	<object>
 		<name>Catalog.ШаблоныЭтикетокИЦенниковБПО.TabularSection.Поля.Attribute.Формат</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ОперацииСПодключаемымОборудованием.StandardAttribute.Active</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ОперацииСПодключаемымОборудованием.StandardAttribute.LineNumber</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ОперацииСПодключаемымОборудованием.StandardAttribute.Recorder</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ОперацииСПодключаемымОборудованием.StandardAttribute.Period</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ОперацииСПодключаемымОборудованием.Resource.ИсходящиеПараметрыСтрока</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -687,6 +1116,28 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ФискальныеОперации.Dimension.ИдентификаторЗаписи</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ФискальныеОперации.Resource.Дата</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>DataProcessor.ПанельАдминистрированияБПО.Command.ПоддержкаОборудования</name>
 		<right>
 			<name>View</name>
@@ -694,7 +1145,62 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ОперацииСПодключаемымОборудованием.Attribute.Таймкод</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>InformationRegister.ОчередьСообщенийОбменаСОфлайнОборудованием</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ОперацииСПодключаемымОборудованием.Resource.ИсходящиеПараметры</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ОперацииСПодключаемымОборудованием.Attribute.РевизияИнтерфейса</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ФискальныеОперации.Resource.ДополнительныйРеквизит</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.АутентификацияПользователяПИоТ</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
@@ -784,6 +1290,28 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ОперацииСПодключаемымОборудованием.Attribute.ВерсияДрайвера</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ФискальныеОперации.Resource.ОплатаНаличные</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.КассоваяСмена.Attribute.КассаККМ</name>
 		<right>
 			<name>Edit</name>
@@ -802,6 +1330,17 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ОперацииСПодключаемымОборудованием.Attribute.ТекстОшибки</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>CommonForm.ВопросОбУстановкеРасширенияРаботыСКомпьютеромБПО</name>
 		<right>
 			<name>View</name>
@@ -813,6 +1352,28 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ФискальныеОперации.Resource.Сумма</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ОперацииСПодключаемымОборудованием.Attribute.КодОшибки</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -880,6 +1441,17 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ФискальныеОперации.Resource.НомерЧекаККМ</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.КассоваяСмена.Attribute.РесурсФНИсчерпан</name>
 		<right>
 			<name>Edit</name>
@@ -895,6 +1467,28 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ОперацииСПодключаемымОборудованием.Attribute.ВерсияКомпонента</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ФискальныеОперации.Resource.ОплатаВстречноеПредоставление</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -930,6 +1524,17 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ФискальныеОперации.Resource.ИдентификаторОплатыПлатежнойСистемы</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.ШаблоныЭтикетокИЦенниковБПО.TabularSection.Поля.Attribute.ТипЗаполнения</name>
 		<right>
 			<name>Edit</name>
@@ -955,7 +1560,29 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ОперацииСПодключаемымОборудованием.Attribute.ТекстОшибкиСтрока</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.ШаблоныЭтикетокИЦенниковБПО.Attribute.Макет</name>
+		<right>
+			<name>Edit</name>
+			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ФискальныеОперации.Resource.ЕдиныйЧек</name>
+		<right>
+			<name>View</name>
+			<value>false</value>
+		</right>
 		<right>
 			<name>Edit</name>
 			<value>false</value>

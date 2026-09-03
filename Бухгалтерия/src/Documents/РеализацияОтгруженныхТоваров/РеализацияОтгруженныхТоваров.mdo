@@ -839,6 +839,9 @@
       <minValue xsi:type="core:UndefinedValue"/>
       <maxValue xsi:type="core:UndefinedValue"/>
       <fillChecking>ShowError</fillChecking>
+      <linkByType>
+        <field>0:53de5ae1-60fb-43b8-adfa-305ab44e275e/0:2a0dd30a-df8a-4f06-9602-de424d597579</field>
+      </linkByType>
       <dataHistory>Use</dataHistory>
       <fullTextSearch>Use</fullTextSearch>
     </attributes>

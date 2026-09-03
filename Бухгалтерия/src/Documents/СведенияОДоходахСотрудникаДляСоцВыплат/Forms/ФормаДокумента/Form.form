@@ -23433,11 +23433,11 @@
     </navigationPanel>
     <commandBar>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:2ea88845-55f2-4e71-bf7d-18c6599d08f4</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:2baf6d7a-12ed-4f22-ad96-92bb31b747ff</command>
         <userVisible/>
       </cmiFragmentRecord>
     </commandBar>

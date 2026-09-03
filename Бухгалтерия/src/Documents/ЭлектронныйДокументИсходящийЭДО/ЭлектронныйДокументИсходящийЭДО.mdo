@@ -1015,6 +1015,24 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
+  <attributes uuid="4c62695e-c64c-41c6-951e-d295514848fc">
+    <name>ПредставлениеЧерновика</name>
+    <synonym>
+      <key>ru</key>
+      <value>Представление черновика</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>250</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
   <forms uuid="3b02b1d4-f501-4ff3-9bba-ed6c01945fe5">
     <name>ПодборДокументовУчета</name>
     <synonym>

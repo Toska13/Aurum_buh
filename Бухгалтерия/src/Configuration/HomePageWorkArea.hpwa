@@ -94,6 +94,9 @@
           <role>Role.Администрирование</role>
         </for>
         <for>
+          <role>418deaa0-683e-4862-9348-c0086ba6909f</role>
+        </for>
+        <for>
           <role>Role.БазовыеПраваБСП</role>
         </for>
         <for>
@@ -104,6 +107,9 @@
         </for>
         <for>
           <role>Role.ВыполнениеСинхронизацииДанных</role>
+        </for>
+        <for>
+          <role>ed394820-a216-4c4b-81ae-5dea33ced43b</role>
         </for>
         <for>
           <role>Role.ДобавлениеИзменениеБухгалтерскогоУчетаЗарплаты</role>
@@ -121,6 +127,9 @@
           <role>Role.ДобавлениеИзменениеДанныхБухгалтерии</role>
         </for>
         <for>
+          <role>b8a84669-1f62-4070-95e4-3a64f72a277a</role>
+        </for>
+        <for>
           <role>Role.ДобавлениеИзменениеРазделяемыхДанныхРегламентированнойОтчетности</role>
         </for>
         <for>
@@ -136,16 +145,31 @@
           <role>Role.ДобавлениеИзменениеНастроекБухгалтерии</role>
         </for>
         <for>
+          <role>e1b2d833-8500-4884-92bc-dc3c3f0f634e</role>
+        </for>
+        <for>
           <role>Role.ДобавлениеИзменениеНачисленнойЗарплаты</role>
         </for>
         <for>
+          <role>497ce8f3-f6f0-4da8-aeb0-0fa01bb26dc6</role>
+        </for>
+        <for>
           <role>Role.ДобавлениеИзменениеОбщейБухгалтерскойНСИ</role>
+        </for>
+        <for>
+          <role>8d8b91c0-c0ab-4b9d-b854-b867063ddb5b</role>
+        </for>
+        <for>
+          <role>dacd15cd-ffdc-444d-a45f-9b0c7776a7c5</role>
         </for>
         <for>
           <role>Role.ДобавлениеИзменениеПерсУчета</role>
         </for>
         <for>
           <role>Role.ДобавлениеИзменениеПользователей</role>
+        </for>
+        <for>
+          <role>852bd696-9a9e-4952-b676-4108f757ad9b</role>
         </for>
         <for>
           <role>Role.ЗапускAutomation</role>
@@ -169,6 +193,12 @@
           <role>Role.ИзменениеМакетовПечатныхФорм</role>
         </for>
         <for>
+          <role>c4d67026-2c97-4126-b8be-49aa6f567e2d</role>
+        </for>
+        <for>
+          <role>fda2906d-f499-4016-b13a-99f7f713b898</role>
+        </for>
+        <for>
           <role>Role.ИзменениеУчастниковГруппДоступа</role>
         </for>
         <for>
@@ -187,16 +217,28 @@
           <role>Role.ОбновлениеКонфигурацииБазыДанных</role>
         </for>
         <for>
+          <role>6f9fba85-7c04-4e07-bc93-8ad79cbdca85</role>
+        </for>
+        <for>
           <role>Role.ПолныеПрава</role>
         </for>
         <for>
           <role>Role.УдалитьПолныеПраваОбластиДанных</role>
         </for>
         <for>
+          <role>40a52f83-f0e2-470d-9c17-7fdc8cc646b7</role>
+        </for>
+        <for>
           <role>Role.ПросмотрЖурналаРегистрации</role>
         </for>
         <for>
           <role>Role.РедактированиеРеквизитовОбъектов</role>
+        </for>
+        <for>
+          <role>64af03e5-5274-4f30-b2cc-d6a48edf55e6</role>
+        </for>
+        <for>
+          <role>1ae364d3-0bec-4089-af23-c60d2a274c85</role>
         </for>
         <for>
           <role>Role.ЧтениеБухгалтерскогоУчетаЗарплаты</role>
@@ -229,7 +271,13 @@
           <role>Role.ЧтениеОбщейБухгалтерскойНСИ</role>
         </for>
         <for>
+          <role>b3847d64-46b8-4bd1-9362-d88d82b34254</role>
+        </for>
+        <for>
           <role>Role.ЧтениеПерсУчета</role>
+        </for>
+        <for>
+          <role>14b58f6d-9243-47cd-a430-8408fcddd8d8</role>
         </for>
         <for>
           <value>true</value>

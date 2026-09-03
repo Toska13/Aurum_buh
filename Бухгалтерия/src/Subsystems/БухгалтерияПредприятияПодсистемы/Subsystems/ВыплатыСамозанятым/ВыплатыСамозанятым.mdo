@@ -22,6 +22,7 @@
   <content>DataProcessor.ФункциональностьПрограммы</content>
   <content>Document.ПлатежноеПоручение</content>
   <content>AccumulationRegister.ЗадолженностьСамозанятыхПоРеестру</content>
+  <content>6690a69e-507f-42c2-b2bc-28b4091cb1db</content>
   <content>CommonModule.ИнтеграцияСБанкамиПовтИсп</content>
   <content>DataProcessor.ЗагрузкаДанныхВТабличнуюЧасть</content>
   <parentSubsystem>Subsystem.БухгалтерияПредприятияПодсистемы</parentSubsystem>

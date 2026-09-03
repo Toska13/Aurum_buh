@@ -718,7 +718,7 @@
     <name>НаименованиеТерриториальногоОрганаФСС</name>
     <synonym>
       <key>ru</key>
-      <value>Территориальный орган ФСС</value>
+      <value>Территориальный орган ОСС</value>
     </synonym>
     <type>
       <types>String</types>
@@ -1091,7 +1091,7 @@
     <name>РегистрационныйНомерФСС</name>
     <synonym>
       <key>ru</key>
-      <value>Регистрационный номер в ФСС</value>
+      <value>Регистрационный номер ОСС</value>
     </synonym>
     <type>
       <types>String</types>

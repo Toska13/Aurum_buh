@@ -10,7 +10,7 @@
       <visible/>
     </visibilityFragments>
     <visibilityFragments>
-      <command>DocumentJournal.ЭлектронныеПеревозочныеДокументы.Command.ЭлектронныеПеревозочныеДокументы</command>
+      <command>0:ad7eba98-574e-4b41-b9ba-bd810f3da69f</command>
       <visible/>
     </visibilityFragments>
     <visibilityFragments>
@@ -33,7 +33,7 @@
       <commands>DataProcessor.СервисДоставки.Command.СписокЗаказов</commands>
       <commands>DataProcessor.СервисДоставки.Command.СписокЗаказов1ССДЭК</commands>
       <commands>DataProcessor.СервисДоставки.Command.ОтслеживаниеЗаказа</commands>
-      <commands>DocumentJournal.ЭлектронныеПеревозочныеДокументы.Command.ЭлектронныеПеревозочныеДокументы</commands>
+      <commands>0:ad7eba98-574e-4b41-b9ba-bd810f3da69f</commands>
       <commands>DataProcessor.СервисДоставки.Command.СписокЗаказов1СКурьер</commands>
       <commands>DataProcessor.ЭлектронныеПеревозочныеДокументы.Command.ЭлектронныеПеревозочныеДокументы</commands>
     </orderFragments>

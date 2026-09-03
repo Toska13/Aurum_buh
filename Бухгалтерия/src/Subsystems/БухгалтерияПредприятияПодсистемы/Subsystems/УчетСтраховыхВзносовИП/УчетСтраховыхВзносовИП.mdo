@@ -16,5 +16,7 @@
   <content>Enum.ИПТарифыФиксированныхВзносов</content>
   <content>FunctionalOption.УплачиваютсяФиксированныеВзносыФСС</content>
   <content>FunctionalOption.УплачиваютсяФиксированныеСтраховыеВзносы</content>
+  <content>Enum.ПособияНаСоциальноеСтрахованиеСамозанятых</content>
+  <content>Enum.СлучаиСоциальногоСтрахованияСамозанятых</content>
   <parentSubsystem>Subsystem.БухгалтерияПредприятияПодсистемы</parentSubsystem>
 </mdclass:Subsystem>

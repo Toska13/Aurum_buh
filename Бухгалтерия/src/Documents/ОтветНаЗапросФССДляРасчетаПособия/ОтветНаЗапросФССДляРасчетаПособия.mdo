@@ -972,7 +972,7 @@
     <name>ИзвещениеФССДата</name>
     <synonym>
       <key>ru</key>
-      <value>Дата извещения ФСС</value>
+      <value>Дата извещения СФР</value>
     </synonym>
     <type>
       <types>Date</types>
@@ -990,7 +990,7 @@
     <name>ИзвещениеФССНомер</name>
     <synonym>
       <key>ru</key>
-      <value>Номер извещения ФСС</value>
+      <value>Номер извещения СФР</value>
     </synonym>
     <type>
       <types>String</types>
@@ -1318,6 +1318,10 @@
     </type>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
+    <choiceParameterLinks>
+      <name>Отбор.Владелец</name>
+      <field>0:e724d3de-9ab1-4689-a5ac-0c8dddf1aec2</field>
+    </choiceParameterLinks>
     <choiceParameters>
       <name>Отбор.ЭтоНациональныйПлатежныйИнструмент</name>
       <value xsi:type="core:BooleanValue">
@@ -1340,7 +1344,7 @@
     <name>КодПодчиненностиФСС</name>
     <synonym>
       <key>ru</key>
-      <value>Код подчиненности ФСС</value>
+      <value>Код подчиненности ОСС</value>
     </synonym>
     <type>
       <types>String</types>
@@ -1597,7 +1601,7 @@
     <name>ОплатаФССДатаНачала</name>
     <synonym>
       <key>ru</key>
-      <value>Дата начала оплаты за счет ФСС</value>
+      <value>Дата начала оплаты за счет СФР</value>
     </synonym>
     <type>
       <types>Date</types>
@@ -1615,7 +1619,7 @@
     <name>ОплатаФССДатаОкончания</name>
     <synonym>
       <key>ru</key>
-      <value>Дата окончания оплаты за счет ФСС</value>
+      <value>Дата окончания оплаты за счет СФР</value>
     </synonym>
     <type>
       <types>Date</types>

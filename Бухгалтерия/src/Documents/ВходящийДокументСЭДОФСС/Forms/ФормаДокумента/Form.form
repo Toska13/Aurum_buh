@@ -2291,8 +2291,16 @@
     <name>ПриОткрытии</name>
   </handlers>
   <handlers>
+    <event>9cc34712-da5f-4faa-a653-343d2085fbe8</event>
+    <name>ПередЗаписью</name>
+  </handlers>
+  <handlers>
     <event>OnCreateAtServer</event>
     <name>ПриСозданииНаСервере</name>
+  </handlers>
+  <handlers>
+    <event>bf0ac0e1-bcbb-4dfe-8fc4-0b1923b461a6</event>
+    <name>ПередЗаписьюНаСервере</name>
   </handlers>
   <excludedCommands>Copy</excludedCommands>
   <excludedCommands>Delete</excludedCommands>
@@ -2556,15 +2564,15 @@
   <commandInterface>
     <navigationPanel>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:e07e82f5-3363-42db-8ebc-d4a751a5b818</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:8dbe8796-a037-44ae-b35d-5593aa85f601</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:3953cc60-6482-471c-9699-41c70c93335d</command>
         <group>FormNavigationPanelGoTo</group>
         <index>0</index>
         <userVisible/>
@@ -2578,13 +2586,13 @@
     </navigationPanel>
     <commandBar>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:4f15077e-f81b-4f2d-a6c5-b12413039e9b</command>
         <group>FormCommandBarImportant</group>
         <index>0</index>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>2:12eab95b-6ea7-43d3-a0c4-c27b27c85bca</command>
         <group>FormCommandBarCreateBasedOn</group>
         <index>0</index>
         <userVisible/>

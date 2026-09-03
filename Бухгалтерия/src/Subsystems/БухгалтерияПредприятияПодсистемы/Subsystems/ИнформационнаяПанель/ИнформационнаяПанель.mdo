@@ -21,6 +21,8 @@
   <content>StyleItem.ЦветФонаБлоковИнформационнойПанели</content>
   <content>CommonPicture.КоллекцияПереключателейИнформационнойПанели</content>
   <content>CommonPicture.КоллекцияСообщенийСервиса</content>
+  <content>e41829f6-e3fe-4a97-aa3c-6e0c841d95fb</content>
+  <content>a7af75e2-7b5a-478a-9cea-db53f812db9f</content>
   <content>StyleItem.ЦветКоличестваНепрочитанныхИнформационнойПанели</content>
   <parentSubsystem>Subsystem.БухгалтерияПредприятияПодсистемы</parentSubsystem>
 </mdclass:Subsystem>

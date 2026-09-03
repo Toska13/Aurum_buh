@@ -8,5 +8,7 @@
   <includeHelpInContents>true</includeHelpInContents>
   <includeInCommandInterface>true</includeInCommandInterface>
   <content>CommonCommand.Интерфейс77СервисКлиентБанк</content>
+  <content>91cadbe5-a2aa-435b-acf0-00d5d656fe23</content>
+  <content>b7009ca4-3c35-4ac2-89dc-38953ef8afd8</content>
   <parentSubsystem>Subsystem.Интерфейс77Сервис</parentSubsystem>
 </mdclass:Subsystem>

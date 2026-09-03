@@ -2357,7 +2357,7 @@
   <commandInterface>
     <navigationPanel>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:bbb30c1d-2927-4070-9841-dcc7984682ed</command>
         <type>Added</type>
         <commandParameter xsi:type="form:DataPath">
           <segments>ПараметрыТорговыхТочек.ТорговаяТочка</segments>
@@ -2369,13 +2369,13 @@
         </userVisible>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:bdd8889b-4737-4ca2-b20b-addfcd65936d</command>
         <group>FormNavigationPanelGoTo</group>
         <index>1</index>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>4:bdd8889b-4737-4ca2-b20b-addfcd65936d</command>
         <group>FormNavigationPanelGoTo</group>
         <index>2</index>
         <userVisible/>
@@ -2383,17 +2383,17 @@
     </navigationPanel>
     <commandBar>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:2926a167-4b07-487a-a18e-87e7386318f5</command>
         <group>FormCommandBarImportant</group>
         <index>0</index>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:ba1f97bd-0bf5-4495-b6c2-a98b14435c3f</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:fc8c6cf2-fceb-4d79-852c-1a8cf82598c3</command>
         <group>FormCommandBarImportant</group>
         <index>1</index>
         <userVisible/>

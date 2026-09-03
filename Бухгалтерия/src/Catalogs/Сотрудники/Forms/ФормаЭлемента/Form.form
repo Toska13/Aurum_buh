@@ -7961,6 +7961,7 @@
     <edit>
       <common>true</common>
     </edit>
+    <functionalOptions>90b1a582-bf13-40d5-9739-9c186bca36c0</functionalOptions>
     <savedData>true</savedData>
   </attributes>
   <attributes>
@@ -8834,7 +8835,7 @@
     <name>ПрямыеВыплатыФССПредставление</name>
     <title>
       <key>ru</key>
-      <value>Прямые выплаты ФСС</value>
+      <value>Прямые выплаты СФР</value>
     </title>
     <id>108</id>
     <valueType>

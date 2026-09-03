@@ -1701,6 +1701,60 @@
       </edit>
     </columns>
   </attributes>
+  <attributes>
+    <name>ТаблицаРНПТ</name>
+    <title>
+      <key>ru</key>
+      <value>Таблица РНПТ</value>
+    </title>
+    <id>3</id>
+    <valueType>
+      <types>ValueTable</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+    <columns>
+      <name>УИД</name>
+      <title>
+        <key>ru</key>
+        <value>УИД</value>
+      </title>
+      <id>1</id>
+      <valueType>
+        <types>UUID</types>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
+    <columns>
+      <name>РНПТ</name>
+      <title>
+        <key>ru</key>
+        <value>РНПТ</value>
+      </title>
+      <id>2</id>
+      <valueType>
+        <types>String</types>
+        <stringQualifiers>
+          <length>128</length>
+        </stringQualifiers>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
+  </attributes>
   <formCommands>
     <name>Сохранить</name>
     <title>

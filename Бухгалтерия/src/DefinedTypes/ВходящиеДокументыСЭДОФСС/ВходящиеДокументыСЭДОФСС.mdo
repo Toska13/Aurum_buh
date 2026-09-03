@@ -13,6 +13,7 @@
     <types>DocumentRef.УведомлениеОСтатусеВыплатыПособия</types>
     <types>DocumentRef.УведомлениеОбИзмененииРасчетаПособия</types>
     <types>DocumentRef.ЗапросНедостающихСведенийПособияСФР</types>
+    <types>DocumentRef.УведомлениеОбОтсутствииОтветаСЭДО</types>
     <types>DocumentRef.ИзвещениеФСС</types>
     <types>DocumentRef.НесоответствиеСведенийОЗастрахованномЛицеСЭДО</types>
     <types>DocumentRef.ОтказВВозмещенииВыплатРодителямДетейИнвалидов</types>

@@ -8,7 +8,7 @@
   <name>ЗаявленияОписиИРеестрыНаВыплатуПособий</name>
   <synonym>
     <key>ru</key>
-    <value>Передача в ФСС сведений о пособиях</value>
+    <value>Передача в СФР сведений о пособиях</value>
   </synonym>
   <defaultForm>DocumentJournal.ЗаявленияОписиИРеестрыНаВыплатуПособий.Form.ФормаСписка</defaultForm>
   <useStandardCommands>true</useStandardCommands>

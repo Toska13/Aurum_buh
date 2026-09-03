@@ -46,21 +46,21 @@
     <name>ПереданВФСС</name>
     <synonym>
       <key>ru</key>
-      <value>Передан в ФСС</value>
+      <value>Передан в Фонд</value>
     </synonym>
   </enumValues>
   <enumValues uuid="e6506807-5c9a-4bca-b969-33ac339a3140">
     <name>ПринятФСС</name>
     <synonym>
       <key>ru</key>
-      <value>Принят ФСС</value>
+      <value>Принят Фондом</value>
     </synonym>
   </enumValues>
   <enumValues uuid="7aa95b6b-0774-4e32-8b16-385023e911b4">
     <name>НеПринятФСС</name>
     <synonym>
       <key>ru</key>
-      <value>Не принят ФСС</value>
+      <value>Не принят Фондом</value>
     </synonym>
   </enumValues>
   <enumValues uuid="3ca795cc-381d-489f-899a-9b55ba6ac68a">

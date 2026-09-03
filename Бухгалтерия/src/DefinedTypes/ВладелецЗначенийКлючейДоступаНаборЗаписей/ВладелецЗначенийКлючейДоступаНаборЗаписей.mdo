@@ -332,6 +332,7 @@
     <types>InformationRegisterRecordSet.ЖурналЗапросовКСерверамФСС</types>
     <types>InformationRegisterRecordSet.ЖурналПередачиОтчетностиВБанк</types>
     <types>AccumulationRegisterRecordSet.НДСКосвенныеРасходы</types>
+    <types>InformationRegisterRecordSet.ЗагруженныеБанковскиеВыписки</types>
     <types>InformationRegisterRecordSet.КрупнейшийНалогоплательщикИсторияРегистрацийВНалоговомОргане</types>
     <types>InformationRegisterRecordSet.РасчетТорговогоСбора</types>
     <types>InformationRegisterRecordSet.СведенияРеглОтчетАлкоЖурнал</types>
@@ -573,6 +574,7 @@
     <types>InformationRegisterRecordSet.ПроверкиЭлектронныхПодписейЭДО</types>
     <types>InformationRegisterRecordSet.РегистрацииОтветовНаЗапросыФССДляРасчетаПособий</types>
     <types>InformationRegisterRecordSet.НастройкиОбменаФСРАР</types>
+    <types>InformationRegisterRecordSet.ОперацииЗагруженныхБанковскихВыписок</types>
     <types>InformationRegisterRecordSet.СостоянияДокументовЭДОБЗК</types>
     <types>InformationRegisterRecordSet.НастройкиЗаполненияБухгалтерскойОтчетности</types>
     <types>InformationRegisterRecordSet.РасчетНалогаНаИмущество</types>

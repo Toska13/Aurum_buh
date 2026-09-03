@@ -1459,6 +1459,9 @@
     <mdObject>Constant.ВестиУчетПоДоговорам</mdObject>
   </content>
   <content>
+    <mdObject>InformationRegister.ДанныеВоинскогоУчетаОрганизаций</mdObject>
+  </content>
+  <content>
     <mdObject>Constant.ИспользоватьНумерациюДоговоровСПокупателями</mdObject>
   </content>
   <content>
@@ -1679,6 +1682,9 @@
   </content>
   <content>
     <mdObject>InformationRegister.УсловияДоговораГПХ</mdObject>
+  </content>
+  <content>
+    <mdObject>Catalog.ПоступлениеИзПереработкиПрисоединенныеФайлы</mdObject>
   </content>
   <content>
     <mdObject>InformationRegister.СредняяЗарплатаПоРегионамИОКВЭД</mdObject>
@@ -3979,6 +3985,9 @@
     <mdObject>Catalog.ВидыОбразованияФизическихЛиц</mdObject>
   </content>
   <content>
+    <mdObject>Document.УведомлениеОбОтсутствииОтветаСЭДО</mdObject>
+  </content>
+  <content>
     <mdObject>Catalog.КлассификаторВидовНоменклатурыЧекаККТ</mdObject>
   </content>
   <content>
@@ -5008,6 +5017,9 @@
     <mdObject>Document.ВедомостьНаВыплатуЗарплаты</mdObject>
   </content>
   <content>
+    <mdObject>Catalog.УведомлениеОбОтсутствииОтветаСЭДОПрисоединенныеФайлы</mdObject>
+  </content>
+  <content>
     <mdObject>Catalog.ЗапросСреднегоЗаработкаСЭДОПрисоединенныеФайлы</mdObject>
   </content>
   <content>
@@ -5158,6 +5170,9 @@
     <mdObject>Catalog.ИзвещениеОПриемеИлиУвольненииДляВоенкоматаПрисоединенныеФайлы</mdObject>
   </content>
   <content>
+    <mdObject>InformationRegister.ЗагруженныеБанковскиеВыписки</mdObject>
+  </content>
+  <content>
     <mdObject>InformationRegister.СоответствиеТНВЭДиОКПД2ИС</mdObject>
   </content>
   <content>
@@ -5201,6 +5216,9 @@
   </content>
   <content>
     <mdObject>InformationRegister.ОплатаВедомостейНаВыплатуЗарплаты</mdObject>
+  </content>
+  <content>
+    <mdObject>InformationRegister.ОперацииЗагруженныхБанковскихВыписок</mdObject>
   </content>
   <content>
     <mdObject>InformationRegister.КодировкиФайлов</mdObject>
@@ -5663,6 +5681,9 @@
   </content>
   <content>
     <mdObject>Constant.ИспользоватьДатуНачалаЗадач</mdObject>
+  </content>
+  <content>
+    <mdObject>Catalog.ДоверенностьПрисоединенныеФайлы</mdObject>
   </content>
   <content>
     <mdObject>InformationRegister.МестаПримененияЭлементовКонструктораВидовПродукцииИС</mdObject>

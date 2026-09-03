@@ -29,6 +29,7 @@
     <types>CatalogManager.РезервыПоОплатеТрудаПрисоединенныеФайлы</types>
     <types>CatalogManager.ПачкаДокументовСПВ_1ПрисоединенныеФайлы</types>
     <types>CatalogManager.ВедомостьУплатыАДВ_11ПрисоединенныеФайлы</types>
+    <types>CatalogManager.УведомлениеОбОтсутствииОтветаСЭДОПрисоединенныеФайлы</types>
     <types>CatalogManager.СреднийЗаработокСЭДОПрисоединенныеФайлы</types>
     <types>CatalogManager.ОписьЗаявленийСотрудниковНаВыплатуПособийПрисоединенныеФайлы</types>
     <types>CatalogManager.ЗаявкаОтпускКабинетСотрудникаПрисоединенныеФайлы</types>

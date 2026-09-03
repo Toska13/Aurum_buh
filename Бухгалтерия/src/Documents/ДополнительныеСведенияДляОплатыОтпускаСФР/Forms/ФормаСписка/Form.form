@@ -2445,17 +2445,17 @@
     <navigationPanel/>
     <commandBar>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:27bd63eb-45dd-48e5-8586-61551235cb37</command>
         <group>FormCommandBarImportant</group>
         <index>0</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:db616251-992b-4829-a2ee-d4d35bf62432</command>
         <group>FormCommandBarImportant</group>
         <index>1</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:86609aac-3491-45a3-93c5-b4cf3f203c2d</command>
         <group>FormCommandBarImportant</group>
         <index>2</index>
       </cmiFragmentRecord>

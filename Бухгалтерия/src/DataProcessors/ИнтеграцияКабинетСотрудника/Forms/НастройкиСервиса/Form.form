@@ -6665,6 +6665,7 @@
     <edit>
       <common>true</common>
     </edit>
+    <savedData>true</savedData>
   </attributes>
   <attributes>
     <name>УходЗаРебенкомИнвалидомОграничиватьОтмену</name>
@@ -6682,6 +6683,7 @@
     <edit>
       <common>true</common>
     </edit>
+    <savedData>true</savedData>
   </attributes>
   <attributes>
     <name>ИсполнениеГособязанностейОграничиватьОтмену</name>
@@ -6699,6 +6701,7 @@
     <edit>
       <common>true</common>
     </edit>
+    <savedData>true</savedData>
   </attributes>
   <formCommands>
     <name>ЗаписатьИЗакрыть</name>

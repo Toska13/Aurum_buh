@@ -2908,23 +2908,23 @@
   <commandInterface>
     <navigationPanel>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:e07e82f5-3363-42db-8ebc-d4a751a5b818</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:c290ad5c-c272-4ea8-9c38-cd237d674d1d</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:e7d51ada-f286-4519-bfae-ece95dd4d7b0</command>
         <group>FormNavigationPanelGoTo</group>
         <index>0</index>
         <userVisible/>
@@ -2936,7 +2936,7 @@
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:3953cc60-6482-471c-9699-41c70c93335d</command>
         <group>FormNavigationPanelGoTo</group>
         <index>2</index>
         <userVisible/>

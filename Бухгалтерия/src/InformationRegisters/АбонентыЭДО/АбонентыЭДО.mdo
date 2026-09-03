@@ -209,10 +209,10 @@
     <fillValue xsi:type="core:UndefinedValue"/>
   </resources>
   <resources uuid="fd94102f-55dd-4e25-9d39-75e9ada2458c">
-    <name>КодыПоддерживаемыхТиповДокументов</name>
+    <name>КодыТиповДокументовКОбмену</name>
     <synonym>
       <key>ru</key>
-      <value>Коды поддерживаемых типов документов</value>
+      <value>Коды типов документов к обмену</value>
     </synonym>
     <type>
       <types>String</types>
@@ -245,4 +245,13 @@
     <fillValue xsi:type="core:StringValue"/>
     <mainFilter>true</mainFilter>
   </dimensions>
+  <forms uuid="f31f8fc0-cb29-4712-81cf-c8ce31c214e7">
+    <name>ФормаВыбора</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма выбора</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
 </mdclass:InformationRegister>

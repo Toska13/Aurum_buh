@@ -4558,7 +4558,7 @@
   <commandInterface>
     <navigationPanel>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:cb56fab0-f6e5-40da-9dcc-f316b90fea1c</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
@@ -4567,7 +4567,7 @@
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:397352b2-0b53-4a00-8f41-321913c966d5</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>

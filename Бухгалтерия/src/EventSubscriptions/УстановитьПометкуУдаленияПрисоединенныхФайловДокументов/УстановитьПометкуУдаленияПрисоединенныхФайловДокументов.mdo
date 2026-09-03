@@ -35,6 +35,7 @@
     <types>DocumentObject.АвансовыйОтчет</types>
     <types>DocumentObject.ОбесценениеЗапасов</types>
     <types>DocumentObject.СписаниеСРасчетногоСчета</types>
+    <types>DocumentObject.Доверенность</types>
     <types>DocumentObject.ПоступлениеТоваровУслуг</types>
     <types>DocumentObject.АктОбОказанииПроизводственныхУслуг</types>
     <types>DocumentObject.ВозвратТоваровОтПокупателя</types>
@@ -47,6 +48,7 @@
     <types>DocumentObject.РасходыПредпринимателя</types>
     <types>DocumentObject.ЗапросОстатковПартийЗЕРНО</types>
     <types>DocumentObject.ИнвентаризацияНЗП</types>
+    <types>DocumentObject.ПоступлениеИзПереработки</types>
     <types>DocumentObject.ПоступлениеВАренду</types>
     <types>DocumentObject.ЗаявлениеОВвозеТоваровПолученное</types>
     <types>DocumentObject.ФормированиеПартийИзДругихПартийЗЕРНО</types>

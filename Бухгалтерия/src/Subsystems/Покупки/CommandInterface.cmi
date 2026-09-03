@@ -6,6 +6,10 @@
       <visible/>
     </visibilityFragments>
     <visibilityFragments>
+      <command>0:19fc4d1b-bbc6-4b38-bbdd-15b80e4c4d81</command>
+      <visible/>
+    </visibilityFragments>
+    <visibilityFragments>
       <command>DataProcessor.ПанельОбменВЕТИС.StandardCommand.Open</command>
       <visible/>
     </visibilityFragments>
@@ -19,6 +23,10 @@
     </visibilityFragments>
     <visibilityFragments>
       <command>DataProcessor.ОбменСКонтрагентами.Command.ДокументыНаПодпись</command>
+      <visible/>
+    </visibilityFragments>
+    <visibilityFragments>
+      <command>0:7acb6e86-8a5b-4ed6-bc6d-c08cde2e2d39</command>
       <visible/>
     </visibilityFragments>
     <visibilityFragments>
@@ -39,6 +47,7 @@
       <group>CommandGroup.Сервис</group>
       <commands>CommonCommand.УстановитьОсновнуюОрганизацию</commands>
       <commands>DataProcessor.ОбменСКонтрагентами.Command.ДокументыНаПодпись</commands>
+      <commands>0:7acb6e86-8a5b-4ed6-bc6d-c08cde2e2d39</commands>
       <commands>DataProcessor.ОбменСКонтрагентами.Command.ОткрытьТекущиеДелаЭДО</commands>
       <commands>CommonCommand.ДополнительныеОбработкиПокупки</commands>
     </placementFragments>
@@ -57,6 +66,7 @@
       <group>CommandGroup.Сервис</group>
       <commands>CommonCommand.УстановитьОсновнуюОрганизацию</commands>
       <commands>DataProcessor.ОбменСКонтрагентами.Command.ДокументыНаПодпись</commands>
+      <commands>0:7acb6e86-8a5b-4ed6-bc6d-c08cde2e2d39</commands>
       <commands>DataProcessor.ОбменСКонтрагентами.Command.ОткрытьТекущиеДелаЭДО</commands>
       <commands>CommonCommand.РаспознаваниеДокументовБП</commands>
       <commands>CommonCommand.ДополнительныеОбработкиПокупки</commands>

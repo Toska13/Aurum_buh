@@ -54,7 +54,7 @@
     <name>ДатаПередачиФССВыплатыПособий</name>
     <synonym>
       <key>ru</key>
-      <value>Дата передачи ФСС выплаты пособий</value>
+      <value>Дата передачи СФР (бывш. ФСС) выплаты пособий</value>
     </synonym>
     <type>
       <types>Date</types>

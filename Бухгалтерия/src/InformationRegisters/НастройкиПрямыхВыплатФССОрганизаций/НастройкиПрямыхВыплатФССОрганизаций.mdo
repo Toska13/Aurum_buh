@@ -12,7 +12,7 @@
   <name>НастройкиПрямыхВыплатФССОрганизаций</name>
   <synonym>
     <key>ru</key>
-    <value>Настройки прямых выплат ФСС организаций (регистр сведений)</value>
+    <value>Настройки прямых выплат СФР организаций (регистр сведений)</value>
   </synonym>
   <editType>InDialog</editType>
   <defaultRecordForm>InformationRegister.НастройкиПрямыхВыплатФССОрганизаций.Form.ФормаЗаписи</defaultRecordForm>
@@ -52,7 +52,7 @@
   <dataLockControlMode>Managed</dataLockControlMode>
   <recordPresentation>
     <key>ru</key>
-    <value>Настройки прямых выплат ФСС</value>
+    <value>Настройки прямых выплат СФР</value>
   </recordPresentation>
   <resources uuid="58b87800-a857-441e-965a-7715fc7c20c2">
     <name>ИспользоватьЗарплатныйПроект</name>
@@ -163,7 +163,7 @@
     <name>ИспользоватьПроектДляПрямыхВыплатФСС</name>
     <synonym>
       <key>ru</key>
-      <value>Использовать для прямых выплат ФСС</value>
+      <value>Использовать для выплаты пособий СФР</value>
     </synonym>
     <comment>АПК:58 Имя и синоним отображаются в разных контекстах. В контексте регистра может появиться команда с другим именем, но таким же синонимом &quot;Использовать для прямых выплат&quot; - для другого типа объектов, с совершенно другой реализацией.</comment>
     <group>FormCommandBarImportant</group>

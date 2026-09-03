@@ -112,6 +112,7 @@
     <types>DocumentObject.ФормированиеПартийЗЕРНО</types>
     <types>DocumentObject.ЗаявкаНаКредит</types>
     <types>DocumentObject.ВозвратВОборотИСМП</types>
+    <types>DocumentObject.УведомлениеОбОтсутствииОтветаСЭДО</types>
     <types>DocumentObject.ПринятиеКУчетуОС</types>
     <types>DocumentObject.РасходыПредпринимателя</types>
     <types>DocumentObject.РезервыПоОплатеТруда</types>

@@ -6,6 +6,10 @@
       <visible/>
     </visibilityFragments>
     <visibilityFragments>
+      <command>0:7acb6e86-8a5b-4ed6-bc6d-c08cde2e2d39</command>
+      <visible/>
+    </visibilityFragments>
+    <visibilityFragments>
       <command>DataProcessor.ОбменСКонтрагентами.Command.ОткрытьТекущиеДелаЭДО</command>
       <visible/>
     </visibilityFragments>
@@ -14,4 +18,10 @@
       <visible/>
     </visibilityFragments>
   </commandsVisibility>
+  <commandsOrder>
+    <orderFragments>
+      <group>NavigationPanelOrdinary</group>
+      <commands>0:38b773d7-0997-459e-9f6f-9da668377e7a</commands>
+    </orderFragments>
+  </commandsOrder>
 </cmi:CommandInterface>

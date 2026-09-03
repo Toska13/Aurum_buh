@@ -42,10 +42,6 @@
       <items xsi:type="form:Button">
         <name>ПолучитьНовыеСообщенияСЭДО</name>
         <id>224</id>
-        <title>
-          <key>ru</key>
-          <value>Получить из ФСС</value>
-        </title>
         <visible>true</visible>
         <enabled>true</enabled>
         <userVisible>
@@ -72,10 +68,6 @@
       <items xsi:type="form:Button">
         <name>ПолучитьСообщенияСЭДОЗаПериод</name>
         <id>226</id>
-        <title>
-          <key>ru</key>
-          <value>Получить сообщения за период</value>
-        </title>
         <visible>true</visible>
         <enabled>true</enabled>
         <userVisible>
@@ -107,6 +99,9 @@
         <userVisible>
           <common>true</common>
         </userVisible>
+        <dataPath xsi:type="form:DataPath">
+          <segments>Items.Список.CurrentData.Ссылка</segments>
+        </dataPath>
         <extendedTooltip>
           <name>ПовторноПолучитьИзФССРасширеннаяПодсказка</name>
           <id>229</id>

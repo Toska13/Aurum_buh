@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="697562a5-0dce-4c2c-8876-ad142570a3b1">
+  <producedTypes>
+    <objectType typeId="5c9f7f54-1676-4240-a0c3-9ce8a877031d" valueTypeId="ce080380-af74-4a68-898a-a520de20a409"/>
+    <managerType typeId="4951a422-28a4-4dd2-8eb6-ae335519c194" valueTypeId="03e95e2e-6445-4d68-bb34-dd86f721c876"/>
+  </producedTypes>
+  <name>РегламентированныйОтчетГОЗФорма11</name>
+  <synonym>
+    <key>ru</key>
+    <value>Форма 11 &quot;Смета и расчет общепроизводственных затрат&quot;</value>
+  </synonym>
+  <defaultForm>Report.РегламентированныйОтчетГОЗФорма11.Form.ОсновнаяФорма</defaultForm>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <forms uuid="82695c7e-4b2d-435e-b8c0-1d5681072e25">
+    <name>ОсновнаяФорма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма 11</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="c42b00db-3102-41c1-a692-a4ff0337fd94">
+    <name>ФормаОтчета2025Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма 11</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="e93db244-c0c6-4901-b6d7-b0e848ddfe86">
+    <name>ФормаОтчета2025Кв1_ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2025 кв1 форма отчета</value>
+    </synonym>
+  </templates>
+  <templates uuid="a358f781-63ed-4e15-9930-6a1bc7ed597f">
+    <name>СоставПоказателей2025Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав показателей2025 кв1</value>
+    </synonym>
+  </templates>
+</mdclass:Report>

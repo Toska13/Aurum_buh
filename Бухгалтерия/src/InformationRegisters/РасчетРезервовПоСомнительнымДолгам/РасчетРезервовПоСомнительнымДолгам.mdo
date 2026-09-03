@@ -275,6 +275,51 @@
     <dataHistory>Use</dataHistory>
     <fillValue xsi:type="core:UndefinedValue"/>
   </resources>
+  <resources uuid="6600c6d2-6b0a-40e3-aaa6-c888d0ab4765">
+    <name>ВидОбеспечения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид обеспечения</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ВидыОбеспеченийОбязательствИПлатежей</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="33e0f92c-c78d-4191-b65e-807d8d643b18">
+    <name>СуммаОбеспечения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма обеспечения</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ДенежнаяСуммаЛюбогоЗнака</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="c368bd47-1900-4522-b3e2-59c9813edfae">
+    <name>СомнительнаяЗадолженность</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сомнительная задолженность</value>
+    </synonym>
+    <type>
+      <types>DefinedType.ДенежнаяСуммаЛюбогоЗнака</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
   <dimensions uuid="0b220b9f-4354-4910-8fa6-e0b908d04cde">
     <name>ПериодРасчета</name>
     <synonym>

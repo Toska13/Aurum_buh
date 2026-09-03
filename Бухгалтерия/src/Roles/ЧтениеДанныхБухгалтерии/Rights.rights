@@ -870,17 +870,6 @@
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.ТорговыеПредложенияТорговойПлощадки.Resource.ПричинаИсключенияИзПубликации</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>DataProcessor.ПанелиПростойИнтерфейс.Command.НалогиНДФЛИП</name>
 		<right>
 			<name>View</name>
@@ -3527,17 +3516,6 @@
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.ТорговыеПредложенияТорговойПлощадки.Resource.ДатаИзменения</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.ОтчетОРозничныхПродажах.TabularSection.АгентскиеУслуги.Attribute.Сумма</name>
 		<right>
 			<name>Edit</name>
@@ -4487,17 +4465,6 @@
 	</object>
 	<object>
 		<name>Document.ИнвентаризацияРасчетовСКонтрагентами.TabularSection.Контрагенты.Attribute.ВидЗадолженности</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>InformationRegister.ТорговыеПредложенияТорговойПлощадки.Attribute.ОписаниеОшибки</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -6141,17 +6108,6 @@
 	</object>
 	<object>
 		<name>Document.ЗаписьКнигиУчетаДоходовИРасходовИП.TabularSection.Таблица2.Attribute.ДокументОплаты</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>InformationRegister.ТорговыеПредложенияТорговойПлощадки.Resource.ЕстьПредупреждения</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -12579,50 +12535,6 @@
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.ТорговыеПредложенияТорговойПлощадки.StandardAttribute.Active</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>InformationRegister.ТорговыеПредложенияТорговойПлощадки.StandardAttribute.LineNumber</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>InformationRegister.ТорговыеПредложенияТорговойПлощадки.StandardAttribute.Recorder</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>InformationRegister.ТорговыеПредложенияТорговойПлощадки.StandardAttribute.Period</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.ВводНачальныхОстатков.TabularSection.МПЗОтгруженные.Attribute.СуммаВР</name>
 		<right>
 			<name>Edit</name>
@@ -13764,6 +13676,13 @@
 	</object>
 	<object>
 		<name>CommonCommand.Интерфейс77СправочникиПодразделения</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>DataProcessor.ПанелиПростойИнтерфейс.Command.ИмуществоВыбытие</name>
 		<right>
 			<name>View</name>
 			<value>true</value>
@@ -15063,6 +14982,13 @@
 		<right>
 			<name>Edit</name>
 			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>DataProcessor.ПанелиПростойИнтерфейс.Command.ИмуществоПоступление</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -16427,17 +16353,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>InformationRegister.ТорговыеПредложенияТорговойПлощадки.Dimension.Номенклатура</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -23044,6 +22959,21 @@
 		</right>
 	</object>
 	<object>
+		<name>Catalog.ПоступлениеИзПереработкиПрисоединенныеФайлы</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InputByString</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ОтчетОРозничныхПродажах.TabularSection.Товары.Attribute.СтранаПроисхождения</name>
 		<right>
 			<name>Edit</name>
@@ -23255,6 +23185,13 @@
 	</object>
 	<object>
 		<name>DataProcessor.ПанелиПростойИнтерфейс.Command.ГлавноеПерсональныеНастройки</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>DataProcessor.ПанелиПростойИнтерфейс.Command.ИмуществоИзменение</name>
 		<right>
 			<name>View</name>
 			<value>true</value>
@@ -24585,17 +24522,6 @@
 	</object>
 	<object>
 		<name>AccumulationRegister.ИППрочиеРасходы.Dimension.РасчетныйДокумент</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>InformationRegister.ТорговыеПредложенияТорговойПлощадки.Resource.ОтключитьПубликацию</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -26377,17 +26303,6 @@
 	</object>
 	<object>
 		<name>Document.ОтражениеЗарплатыВУчете.TabularSection.ОтражениеВУчете.Attribute.ПодразделениеКт</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>InformationRegister.ТорговыеПредложенияТорговойПлощадки.Resource.ХешНоменклатуры</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -30949,17 +30864,6 @@
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.ТорговыеПредложенияТорговойПлощадки.Resource.ЕстьОшибки</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.ВводНачальныхОстатков.TabularSection.НМА.Attribute.СпособНачисленияАмортизацииБУ</name>
 		<right>
 			<name>Edit</name>
@@ -33619,17 +33523,6 @@
 	</object>
 	<object>
 		<name>Document.ИнвентаризацияТоваровНаСкладе.TabularSection.Товары.Attribute.СчетУчета</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>InformationRegister.ТорговыеПредложенияТорговойПлощадки.Resource.Хеш</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -36615,6 +36508,13 @@
 		<right>
 			<name>Edit</name>
 			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>CommonForm.МобильныйКлиентПросмотрРегОтчетности</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -41111,17 +41011,6 @@
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.ТорговыеПредложенияТорговойПлощадки.Resource.Публикуется</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.ЗаписьКнигиУчетаДоходовИРасходовИП.TabularSection.Таблица1.Attribute.Номенклатура</name>
 		<right>
 			<name>Edit</name>
@@ -41812,17 +41701,6 @@
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.ТорговыеПредложенияТорговойПлощадки.Resource.КонтрольРеквизитов</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>AccumulationRegister.ИПМПЗОбороты.Dimension.НоменклатураПоступившая</name>
 		<right>
 			<name>Edit</name>
@@ -42395,6 +42273,13 @@
 		<right>
 			<name>Edit</name>
 			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>DataProcessor.ПанелиПростойИнтерфейс.Command.ИмуществоНастройки</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -44662,6 +44547,17 @@
 		<right>
 			<name>Edit</name>
 			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Report.РасшифровкаБанковскойВыписки</name>
+		<right>
+			<name>Use</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -46964,17 +46860,6 @@
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.ТорговыеПредложенияТорговойПлощадки.Dimension.ПрайсЛист</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Report.РасчетыПоЕНС</name>
 		<right>
 			<name>Use</name>
@@ -49105,17 +48990,6 @@
 	</object>
 	<object>
 		<name>InformationRegister.РеквизитыУплатыНалоговИПлатежейВБюджет.Resource.ПоказательПериода</name>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>InformationRegister.ТорговыеПредложенияТорговойПлощадки.Resource.РеквизитыПредупреждений</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
 		<right>
 			<name>Edit</name>
 			<value>false</value>
@@ -52359,13 +52233,6 @@
 		</right>
 	</object>
 	<object>
-		<name>DocumentJournal.ЭлектронныеПеревозочныеДокументы.Command.ЭлектронныеПеревозочныеДокументы</name>
-		<right>
-			<name>View</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>CommonCommand.ВсеВыплаты</name>
 		<right>
 			<name>View</name>
@@ -54195,17 +54062,6 @@
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.ТорговыеПредложенияТорговойПлощадки.Resource.ХешИзображений</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.ОтражениеЗарплатыВУчете.TabularSection.ОтражениеВУчете</name>
 		<right>
 			<name>Edit</name>
@@ -54551,6 +54407,13 @@
 		<right>
 			<name>Edit</name>
 			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>CommonCommand.СверкаБанковскойВыписки</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -58422,17 +58285,6 @@
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.ТорговыеПредложенияТорговойПлощадки.Dimension.Характеристика</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.КомплектацияНоменклатуры.Attribute.СубконтоСписанияНДС3</name>
 		<right>
 			<name>Edit</name>
@@ -59104,17 +58956,6 @@
 		<right>
 			<name>Edit</name>
 			<value>false</value>
-		</right>
-	</object>
-	<object>
-		<name>DocumentJournal.ЭлектронныеПеревозочныеДокументы</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-		</right>
-		<right>
-			<name>View</name>
-			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -60700,17 +60541,6 @@
 		<right>
 			<name>View</name>
 			<value>true</value>
-		</right>
-	</object>
-	<object>
-		<name>InformationRegister.ТорговыеПредложенияТорговойПлощадки.Attribute.КратностьУпаковки</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
 		</right>
 	</object>
 	<object>
@@ -64208,17 +64038,6 @@
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.ТорговыеПредложенияТорговойПлощадки.Resource.СостояниеПубликацииТорговыхПредложений</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.ПередачаМатериаловВЭксплуатацию.TabularSection.ИнвентарьИХозяйственныеПринадлежности.Attribute.ФизЛицо</name>
 		<right>
 			<name>Edit</name>
@@ -66678,17 +66497,6 @@
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.ТорговыеПредложенияТорговойПлощадки.Resource.Идентификатор</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.ИзменениеПараметровНачисленияАмортизацииОС.TabularSection.ОС.Attribute.ОбъемПродукцииРаботБУ</name>
 		<right>
 			<name>Edit</name>
@@ -68253,6 +68061,13 @@
 		</right>
 	</object>
 	<object>
+		<name>DataProcessor.ПанелиПростойИнтерфейс.Command.ИмуществоИнвентаризация</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.ПодразделенияОрганизаций.Attribute.УдалитьКодПоОКАТО</name>
 		<right>
 			<name>Edit</name>
@@ -68990,17 +68805,6 @@
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.ТорговыеПредложенияТорговойПлощадки.Dimension.Упаковка</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Document.АвансовыйОтчет.Attribute.Ответственный</name>
 		<right>
 			<name>Edit</name>
@@ -69086,6 +68890,35 @@
 		<right>
 			<name>Edit</name>
 			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ЗагруженныеБанковскиеВыписки</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+			<restrictionByCondition>
+				<condition>#Если &amp;ОграничениеДоступаНаУровнеЗаписейУниверсально #Тогда
+#ДляРегистра("ИдентификаторыОбъектовМетаданных.РегистрСведенийЗагруженныеБанковскиеВыписки", "Организация", "", "", "", "")
+#Иначе
+// ОсновноеУсловиеЧтение
+// Можно читать если есть доступ к (по или)
+// Организации
+#ПоЗначениям("РегистрСведений.ЗагруженныеБанковскиеВыписки", "Чтение", "",
+"Организации", "Организация",
+"","",
+"","",
+"","",
+"","","","","","","","",
+"","","","","","","","",
+"","","","","","","",""
+)
+#КонецЕсли</condition>
+			</restrictionByCondition>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -69557,6 +69390,35 @@
 		<right>
 			<name>Edit</name>
 			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ОперацииЗагруженныхБанковскихВыписок</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+			<restrictionByCondition>
+				<condition>#Если &amp;ОграничениеДоступаНаУровнеЗаписейУниверсально #Тогда
+#ДляРегистра("ИдентификаторыОбъектовМетаданных.РегистрСведенийОперацииЗагруженныхБанковскихВыписок", "Организация", "", "", "", "")
+#Иначе
+// ОсновноеУсловиеЧтение
+// Можно читать если есть доступ к (по или)
+// Организации
+#ПоЗначениям("РегистрСведений.ОперацииЗагруженныхБанковскихВыписок", "Чтение", "",
+"Организации", "Организация",
+"","",
+"","",
+"","",
+"","","","","","","","",
+"","","","","","","","",
+"","","","","","","",""
+)
+#КонецЕсли</condition>
+			</restrictionByCondition>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>
@@ -73755,17 +73617,6 @@
 		</right>
 	</object>
 	<object>
-		<name>InformationRegister.ТорговыеПредложенияТорговойПлощадки.Resource.КоличествоОшибок</name>
-		<right>
-			<name>View</name>
-			<value>false</value>
-		</right>
-		<right>
-			<name>Edit</name>
-			<value>false</value>
-		</right>
-	</object>
-	<object>
 		<name>Constant.УдалитьФормированиеУставногоКапиталаПростойИнтерфейс</name>
 		<right>
 			<name>Read</name>
@@ -74985,6 +74836,17 @@
 		<name>Constant.ИспользоватьПредоплатыВРознице</name>
 		<right>
 			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Report.СверкаБанковскойВыписки</name>
+		<right>
+			<name>Use</name>
 			<value>true</value>
 		</right>
 		<right>
@@ -76404,6 +76266,21 @@
 		<right>
 			<name>Edit</name>
 			<value>false</value>
+		</right>
+	</object>
+	<object>
+		<name>Catalog.ДоверенностьПрисоединенныеФайлы</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>InputByString</name>
+			<value>true</value>
 		</right>
 	</object>
 	<object>

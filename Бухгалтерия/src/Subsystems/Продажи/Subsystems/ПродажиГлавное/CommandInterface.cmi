@@ -58,7 +58,7 @@
       <commands>CommonCommand.БезвозмезднаяПередача</commands>
       <commands>CommonCommand.Маркетплейсы</commands>
       <commands>CommonCommand.МаркетплейсыИКомиссионеры</commands>
-      <commands>DocumentJournal.ЭлектронныеПеревозочныеДокументы.Command.ЭлектронныеПеревозочныеДокументы</commands>
+      <commands>0:ad7eba98-574e-4b41-b9ba-bd810f3da69f</commands>
       <commands>Document.ОтчетМаркетплейса.StandardCommand.OpenList</commands>
       <commands>DataProcessor.СервисДоставки.Command.СписокЗаказов1СКурьерика</commands>
       <commands>DataProcessor.СервисДоставки.Command.СписокЗаказов</commands>

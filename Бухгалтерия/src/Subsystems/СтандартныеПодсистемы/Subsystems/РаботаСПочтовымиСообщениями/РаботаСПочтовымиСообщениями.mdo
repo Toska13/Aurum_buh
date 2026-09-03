@@ -34,9 +34,5 @@
   <content>HTTPService.ОткрытаяАвторизацияПочтовогоСервиса</content>
   <content>CommonPicture.КотОткрытаяАвторизацияПочтовогоСервиса</content>
   <content>Catalog.ОбщиеНастройкиАвторизацииИнтернетСервисов</content>
-  <content>CommonModule.СообщенияОткрытаяАвторизацияПочтовогоСервисаИнтерфейс</content>
-  <content>CommonModule.СообщенияОткрытаяАвторизацияПочтовогоСервисаИнтерфейсСлужебный</content>
-  <content>CommonModule.СообщенияОткрытаяАвторизацияПочтовогоСервисаОбработчикСообщения_1_0_0_1</content>
-  <content>XDTOPackage.ОткрытаяАвторизацияПочтовогоСервиса_1_0_0_1</content>
   <parentSubsystem>Subsystem.СтандартныеПодсистемы</parentSubsystem>
 </mdclass:Subsystem>

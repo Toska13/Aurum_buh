@@ -1454,7 +1454,15 @@
     <view>
       <for>
         <value>true</value>
+        <role>b1d9c8b4-d05c-45c7-8db2-abc84e597700</role>
+      </for>
+      <for>
+        <value>true</value>
         <role>Role.ПолныеПрава</role>
+      </for>
+      <for>
+        <value>true</value>
+        <role>01186cc2-f6b4-4465-8c11-ecac5e8374bc</role>
       </for>
     </view>
     <edit>
@@ -1475,7 +1483,15 @@
     <view>
       <for>
         <value>true</value>
+        <role>b1d9c8b4-d05c-45c7-8db2-abc84e597700</role>
+      </for>
+      <for>
+        <value>true</value>
         <role>Role.ПолныеПрава</role>
+      </for>
+      <for>
+        <value>true</value>
+        <role>01186cc2-f6b4-4465-8c11-ecac5e8374bc</role>
       </for>
     </view>
     <edit>

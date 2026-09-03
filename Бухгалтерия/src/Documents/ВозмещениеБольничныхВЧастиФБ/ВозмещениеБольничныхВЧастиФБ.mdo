@@ -10,7 +10,7 @@
   <name>ВозмещениеБольничныхВЧастиФБ</name>
   <synonym>
     <key>ru</key>
-    <value>Заявление в ФСС о возмещении больничных в части федерального бюджета</value>
+    <value>Заявление в СФР о возмещении больничных в части федерального бюджета</value>
   </synonym>
   <comment>АПК:58 Имя определяет задачу, синоним - актуальную реализацию в соответствии с НПА.</comment>
   <useStandardCommands>true</useStandardCommands>
@@ -107,7 +107,7 @@
   <fullTextSearch>Use</fullTextSearch>
   <listPresentation>
     <key>ru</key>
-    <value>Заявления в ФСС о возмещении больничных в части федерального бюджета</value>
+    <value>Заявления в СФР о возмещении больничных в части федерального бюджета</value>
   </listPresentation>
   <numberType>String</numberType>
   <numberLength>11</numberLength>
@@ -141,7 +141,7 @@
     <name>НаименованиеТерриториальногоОрганаФСС</name>
     <synonym>
       <key>ru</key>
-      <value>Территориальный орган ФСС</value>
+      <value>Территориальный орган СФР</value>
     </synonym>
     <type>
       <types>String</types>
@@ -151,7 +151,7 @@
     </type>
     <toolTip>
       <key>ru</key>
-      <value>Наименование территориального органа Фонда Социального Страхования</value>
+      <value>Наименование территориального органа Фонда</value>
     </toolTip>
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
@@ -163,7 +163,7 @@
     <name>РегистрационныйНомерФСС</name>
     <synonym>
       <key>ru</key>
-      <value>Регистрационный номер в ФСС</value>
+      <value>Регистрационный номер ОСС</value>
     </synonym>
     <type>
       <types>String</types>

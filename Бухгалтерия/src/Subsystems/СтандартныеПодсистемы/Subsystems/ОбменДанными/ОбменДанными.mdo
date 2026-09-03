@@ -186,6 +186,7 @@
   <content>XDTOPackage.EnterpriseData_1_22_1</content>
   <content>CommonModule.ОбменДаннымиКлиентПереопределяемый</content>
   <content>XDTOPackage.EnterpriseData_1_23_1</content>
+  <content>XDTOPackage.EnterpriseData_1_25_1</content>
   <subsystems>КонвертацияОбъектно</subsystems>
   <subsystems>Регистрация</subsystems>
   <subsystems>ТранспортСообщенийОбмена</subsystems>

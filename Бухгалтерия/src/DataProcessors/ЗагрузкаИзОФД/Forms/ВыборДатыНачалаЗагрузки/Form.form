@@ -14,6 +14,9 @@
       <userVisible>
         <common>true</common>
       </userVisible>
+      <dataPath xsi:type="form:DataPath">
+        <segments>5</segments>
+      </dataPath>
       <titleLocation>Right</titleLocation>
       <extendedTooltip>
         <name>ЗагрузитьИсториюПродажРасширеннаяПодсказка</name>

@@ -395,7 +395,7 @@
     <navigationPanel/>
     <commandBar>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:ff7d7688-fa42-41e5-82b3-9dc5d5d36fb6</command>
         <type>Added</type>
         <group>FormCommandBarImportant</group>
         <index>0</index>

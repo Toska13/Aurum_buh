@@ -4339,6 +4339,17 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.СобытияЭксплуатацииТСПИоТ</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.НазначенияИспользованияНоменклатуры</name>
 		<right>
 			<name>Read</name>
@@ -11735,6 +11746,17 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ДанныеВоинскогоУчетаОрганизаций</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.УдалитьРасчетЕСН</name>
 		<right>
 			<name>Read</name>
@@ -12121,6 +12143,17 @@
 	</object>
 	<object>
 		<name>InformationRegister.ПлатежныеДокументыПеречисленияЗарплаты</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.Отчетность24БРОЗапросы</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
@@ -13549,6 +13582,25 @@
 		</right>
 	</object>
 	<object>
+		<name>Catalog.ПоступлениеИзПереработкиПрисоединенныеФайлы</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Insert</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Delete</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ПриемкаТоваровИСМП</name>
 		<right>
 			<name>Read</name>
@@ -14349,6 +14401,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Constant.СекретШиныОтчетности</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>InformationRegister.СчетчикСобытийОценкаПриложения</name>
 		<right>
 			<name>Read</name>
@@ -14462,6 +14525,17 @@
 		</right>
 		<right>
 			<name>UndoPosting</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Constant.КлиентШиныОтчетности</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -22268,6 +22342,17 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.Отчетность24БРОСоответствиеСсылок</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.Справки2ЕГАИС</name>
 		<right>
 			<name>Read</name>
@@ -22365,6 +22450,33 @@
 		</right>
 		<right>
 			<name>Update</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ЭлектроннаяЭкспедиторскаяРасписка</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Insert</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Delete</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Posting</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>UndoPosting</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -23795,6 +23907,17 @@
 	</object>
 	<object>
 		<name>InformationRegister.РасчетОтложенногоНалога</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.Отчетность24БРОНастройкиПодтверждения</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
@@ -30343,6 +30466,17 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.Отчетность24БРОПодключения</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Constant.НастройкиОбменаВЕТИС</name>
 		<right>
 			<name>Read</name>
@@ -31813,6 +31947,17 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.Отчетность24БРООграниченияПоОрганизациям</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>InformationRegister.УдалитьИдентификаторыОплатыSWiP</name>
 		<right>
 			<name>Read</name>
@@ -31984,6 +32129,17 @@
 		</right>
 		<right>
 			<name>Delete</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.АутентификацияПользователяПИоТ</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -32192,6 +32348,33 @@
 		</right>
 		<right>
 			<name>Update</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.УведомлениеОбОтсутствииОтветаСЭДО</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Insert</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Delete</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Posting</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>UndoPosting</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -33953,6 +34136,33 @@
 		</right>
 	</object>
 	<object>
+		<name>Document.ЭлектроннаяCкладскаяРасписка</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Insert</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Delete</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Posting</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>UndoPosting</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Constant.ИспользоватьРазделениеДокументовПоОтветственнымЭДО</name>
 		<right>
 			<name>Read</name>
@@ -35595,13 +35805,6 @@
 		</right>
 	</object>
 	<object>
-		<name>DocumentJournal.ЭлектронныеПеревозочныеДокументы</name>
-		<right>
-			<name>Read</name>
-			<value>true</value>
-		</right>
-	</object>
-	<object>
 		<name>ExchangePlan.УдалитьОбменУправлениеТорговлейБухгалтерияКОРПФоновый</name>
 		<right>
 			<name>Read</name>
@@ -36807,6 +37010,33 @@
 		</right>
 		<right>
 			<name>Delete</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Document.ЭлектронноеПоручениеЭкспедитору</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Insert</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Delete</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Posting</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>UndoPosting</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -40606,6 +40836,25 @@
 		</right>
 	</object>
 	<object>
+		<name>Catalog.УведомлениеОбОтсутствииОтветаСЭДОПрисоединенныеФайлы</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Insert</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Delete</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.ЗапросСреднегоЗаработкаСЭДОПрисоединенныеФайлы</name>
 		<right>
 			<name>Read</name>
@@ -41830,6 +42079,17 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.ЗагруженныеБанковскиеВыписки</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>InformationRegister.РеестрЭПД</name>
 		<right>
 			<name>Read</name>
@@ -42156,6 +42416,17 @@
 	</object>
 	<object>
 		<name>InformationRegister.ОплатаВедомостейНаВыплатуЗарплаты</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.ОперацииЗагруженныхБанковскихВыписок</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
@@ -44827,6 +45098,17 @@
 		</right>
 	</object>
 	<object>
+		<name>Constant.СуществуетВнутреннийТСПИоТ</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ТТНВходящаяЕГАИС</name>
 		<right>
 			<name>Read</name>
@@ -45524,6 +45806,17 @@
 	</object>
 	<object>
 		<name>Constant.ПараметрыПереходаСРедакции20</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.Отчетность24БРОПараметрыШины</name>
 		<right>
 			<name>Read</name>
 			<value>true</value>
@@ -46429,6 +46722,25 @@
 		</right>
 		<right>
 			<name>Update</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Catalog.ДоверенностьПрисоединенныеФайлы</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Insert</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Delete</name>
 			<value>true</value>
 		</right>
 	</object>

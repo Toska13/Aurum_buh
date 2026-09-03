@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Subsystem xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c6b61a61-e72d-4840-8fd2-b0418dcc89f4">
+  <name>СПОТ</name>
+  <synonym>
+    <key>ru</key>
+    <value>СПОТ</value>
+  </synonym>
+  <includeHelpInContents>true</includeHelpInContents>
+  <content>Report.РегламентированноеУведомлениеДокументОПредстоящейПоставке</content>
+  <parentSubsystem>Subsystem.РегламентированнаяОтчетность.Subsystem.СообщенияВКонтролирующиеОрганы</parentSubsystem>
+</mdclass:Subsystem>

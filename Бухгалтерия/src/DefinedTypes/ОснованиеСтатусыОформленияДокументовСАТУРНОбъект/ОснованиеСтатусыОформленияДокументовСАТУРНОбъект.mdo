@@ -9,12 +9,26 @@
     <value>Основание статусы оформления документов САТУРН объект</value>
   </synonym>
   <type>
+    <types>DocumentObject.ОтчетПроизводстваЗаСмену</types>
+    <types>DocumentObject.ВозвратТоваровПоставщику</types>
+    <types>DocumentObject.РеализацияОтгруженныхТоваров</types>
+    <types>DocumentObject.РеализацияТоваровУслуг</types>
+    <types>DocumentObject.ПередачаТоваров</types>
+    <types>DocumentObject.ПоступлениеТоваровУслуг</types>
+    <types>DocumentObject.ВозвратТоваровОтПокупателя</types>
+    <types>DocumentObject.ПоступлениеИзПереработки</types>
     <types>DocumentObject.АктПримененияСАТУРН</types>
+    <types>DocumentObject.ОтчетОРозничныхПродажах</types>
     <types>DocumentObject.ИмпортПродукцииСАТУРН</types>
     <types>DocumentObject.ПроизводственнаяОперацияСАТУРН</types>
+    <types>DocumentObject.КомплектацияНоменклатуры</types>
+    <types>DocumentObject.ПеремещениеТоваров</types>
+    <types>DocumentObject.ОприходованиеТоваров</types>
     <types>CatalogObject.ИмпортируемаяПартияСАТУРН</types>
     <types>DocumentObject.АктИнвентаризацииСАТУРН</types>
     <types>DocumentObject.ПланПримененияСАТУРН</types>
+    <types>DocumentObject.СписаниеТоваров</types>
+    <types>DocumentObject.ТребованиеНакладная</types>
     <types>DocumentObject.НакладнаяСАТУРН</types>
   </type>
 </mdclass:DefinedType>

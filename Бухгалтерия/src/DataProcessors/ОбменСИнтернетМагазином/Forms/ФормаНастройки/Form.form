@@ -1783,7 +1783,7 @@
         </userVisible>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:38b8e357-f17c-4f17-b4b6-88cddbb0dda4</command>
         <type>Added</type>
         <group>FormNavigationPanelGoTo</group>
         <index>1</index>

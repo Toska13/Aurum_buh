@@ -7907,6 +7907,7 @@
     <edit>
       <common>true</common>
     </edit>
+    <functionalOptions>508fae88-684a-4e0f-99cc-4a88ace82152</functionalOptions>
   </attributes>
   <attributes>
     <name>ЗаголовокСтатуса</name>
@@ -7925,6 +7926,7 @@
     <edit>
       <common>true</common>
     </edit>
+    <functionalOptions>3a333362-948f-46f5-9d35-c2ead724bb80</functionalOptions>
   </attributes>
   <attributes>
     <name>ИспользоватьНесколькоБанковскихСчетовОрганизации</name>
@@ -9440,29 +9442,34 @@
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>4:83bef6c3-c320-44a1-9fa1-095bc6a9222e</command>
         <userVisible/>
       </cmiFragmentRecord>
     </navigationPanel>
     <commandBar>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:dce03ef8-4949-428a-a634-22eeae4b6432</command>
         <group>CommandGroup.Печать</group>
         <index>0</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:a2532c89-185d-455c-beff-7454f993c387</command>
+        <group>0395d4d7-261d-4ec5-8dd0-27035b3a6284</group>
         <index>2</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:dc3a4a7a-2e8c-4040-b0a8-7356275a37f5</command>
+        <group>0395d4d7-261d-4ec5-8dd0-27035b3a6284</group>
         <index>1</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:82b28ff9-63ce-47a2-9bcb-ab2839a77d77</command>
+        <group>0395d4d7-261d-4ec5-8dd0-27035b3a6284</group>
+        <index>0</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:35833a45-4e95-4f1b-94c6-52761d2721b5</command>
+        <group>0395d4d7-261d-4ec5-8dd0-27035b3a6284</group>
         <index>3</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>

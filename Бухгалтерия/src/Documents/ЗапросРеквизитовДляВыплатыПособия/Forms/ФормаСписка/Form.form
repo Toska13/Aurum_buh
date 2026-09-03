@@ -4015,12 +4015,12 @@
     <navigationPanel/>
     <commandBar>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:346d715b-3a88-4c71-9689-725027f09e8e</command>
         <group>FormCommandBarImportant</group>
         <index>0</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:99f8db00-2425-4e91-ae3d-fbd68cc38fef</command>
         <group>FormCommandBarImportant</group>
         <index>1</index>
       </cmiFragmentRecord>
@@ -4030,7 +4030,7 @@
         <index>3</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:6599c66f-e816-4486-b042-a8d61b1f81a7</command>
         <group>FormCommandBarImportant</group>
         <index>2</index>
       </cmiFragmentRecord>

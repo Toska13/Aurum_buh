@@ -16,5 +16,7 @@
   <content>CommonCommand.НаличиеСчетовФактур</content>
   <content>CommonCommand.СверкаДокументовСКонтрагентами</content>
   <content>CommonCommand.СверкаДекларацийПрибыльНДС</content>
+  <content>Report.СверкаБанковскойВыписки</content>
+  <content>CommonCommand.СверкаБанковскойВыписки</content>
   <parentSubsystem>Subsystem.Отчеты</parentSubsystem>
 </mdclass:Subsystem>

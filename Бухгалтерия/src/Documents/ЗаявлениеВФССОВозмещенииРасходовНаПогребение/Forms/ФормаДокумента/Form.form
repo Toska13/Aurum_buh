@@ -1127,7 +1127,7 @@
           <id>10</id>
           <title>
             <key>ru</key>
-            <value>Терр. орган ФСС</value>
+            <value>Терр. орган ОСС</value>
           </title>
           <visible>true</visible>
           <enabled>true</enabled>
@@ -1179,7 +1179,7 @@
             <id>125</id>
             <title>
               <key>ru</key>
-              <value>Рег. номер ФСС/доп. код</value>
+              <value>Рег. номер ОСС/доп. код</value>
             </title>
             <visible>true</visible>
             <enabled>true</enabled>
@@ -2586,7 +2586,7 @@
     </navigationPanel>
     <commandBar>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:2baf6d7a-12ed-4f22-ad96-92bb31b747ff</command>
         <userVisible/>
       </cmiFragmentRecord>
     </commandBar>

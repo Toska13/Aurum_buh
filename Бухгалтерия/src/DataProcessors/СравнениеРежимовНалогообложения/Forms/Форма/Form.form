@@ -13347,10 +13347,10 @@
         </extInfo>
       </items>
       <items xsi:type="form:FormGroup">
-        <name>ГруппаОСН</name>
+        <name>ГруппаДругиеРежимы</name>
         <id>838</id>
         <items xsi:type="form:Decoration">
-          <name>ОСНЗаголовок</name>
+          <name>ДругиеРежимыЗаголовок</name>
           <id>840</id>
           <title>
             <key>ru</key>
@@ -13362,7 +13362,7 @@
             <common>true</common>
           </userVisible>
           <extendedTooltip>
-            <name>ОСНЗаголовокРасширеннаяПодсказка</name>
+            <name>ДругиеРежимыЗаголовокРасширеннаяПодсказка</name>
             <id>842</id>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
@@ -13372,7 +13372,7 @@
             </extInfo>
           </extendedTooltip>
           <contextMenu>
-            <name>ОСНЗаголовокКонтекстноеМеню</name>
+            <name>ДругиеРежимыЗаголовокКонтекстноеМеню</name>
             <id>841</id>
             <autoFill>true</autoFill>
           </contextMenu>
@@ -13383,10 +13383,10 @@
           </extInfo>
         </items>
         <items xsi:type="form:FormGroup">
-          <name>ПереходНаОСНШаг1</name>
+          <name>ПереходНаДругиеРежимыШаг1</name>
           <id>843</id>
           <items xsi:type="form:Decoration">
-            <name>ПереходНаОСНШаг1Картинка</name>
+            <name>ПереходНаДругиеРежимыШаг1Картинка</name>
             <id>845</id>
             <title>
               <key>ru</key>
@@ -13398,7 +13398,7 @@
               <common>true</common>
             </userVisible>
             <extendedTooltip>
-              <name>ПереходНаОСНШаг1КартинкаРасширеннаяПодсказка</name>
+              <name>ПереходНаДругиеРежимыШаг1КартинкаРасширеннаяПодсказка</name>
               <id>847</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -13408,7 +13408,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ПереходНаОСНШаг1КартинкаКонтекстноеМеню</name>
+              <name>ПереходНаДругиеРежимыШаг1КартинкаКонтекстноеМеню</name>
               <id>846</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -13422,7 +13422,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:Decoration">
-            <name>ПереходНаОСНШаг1Пояснение</name>
+            <name>ПереходНаДругиеРежимыШаг1Пояснение</name>
             <id>848</id>
             <title>
               <key>ru</key>
@@ -13434,7 +13434,7 @@
               <common>true</common>
             </userVisible>
             <extendedTooltip>
-              <name>ПереходНаОСНШаг1ПояснениеРасширеннаяПодсказка</name>
+              <name>ПереходНаДругиеРежимыШаг1ПояснениеРасширеннаяПодсказка</name>
               <id>850</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -13444,7 +13444,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ПереходНаОСНШаг1ПояснениеКонтекстноеМеню</name>
+              <name>ПереходНаДругиеРежимыШаг1ПояснениеКонтекстноеМеню</name>
               <id>849</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -13463,10 +13463,10 @@
           </userVisible>
           <title>
             <key>ru</key>
-            <value>Переход на ОСН: шаг 1</value>
+            <value>Переход на другие режимы: шаг 1</value>
           </title>
           <extendedTooltip>
-            <name>ПереходНаОСНШаг1РасширеннаяПодсказка</name>
+            <name>ПереходНаДругиеРежимыШаг1РасширеннаяПодсказка</name>
             <id>844</id>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
@@ -13487,10 +13487,10 @@
           </extInfo>
         </items>
         <items xsi:type="form:FormGroup">
-          <name>ПереходНаОСНШаг2</name>
+          <name>ПереходНаДругиеРежимыШаг2</name>
           <id>1007</id>
           <items xsi:type="form:Decoration">
-            <name>ПереходНаОСНШаг2Картинка</name>
+            <name>ПереходНаДругиеРежимыШаг2Картинка</name>
             <id>1009</id>
             <title>
               <key>ru</key>
@@ -13502,7 +13502,7 @@
               <common>true</common>
             </userVisible>
             <extendedTooltip>
-              <name>ПереходНаОСНШаг2КартинкаРасширеннаяПодсказка</name>
+              <name>ПереходНаДругиеРежимыШаг2КартинкаРасширеннаяПодсказка</name>
               <id>1011</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -13512,7 +13512,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ПереходНаОСНШаг2КартинкаКонтекстноеМеню</name>
+              <name>ПереходНаДругиеРежимыШаг2КартинкаКонтекстноеМеню</name>
               <id>1010</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -13526,7 +13526,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:Decoration">
-            <name>ПереходНаОСНШаг2Пояснение</name>
+            <name>ПереходНаДругиеРежимыШаг2Пояснение</name>
             <id>1012</id>
             <title>
               <key>ru</key>
@@ -13539,7 +13539,7 @@
               <common>true</common>
             </userVisible>
             <extendedTooltip>
-              <name>ПереходНаОСНШаг2ПояснениеРасширеннаяПодсказка</name>
+              <name>ПереходНаДругиеРежимыШаг2ПояснениеРасширеннаяПодсказка</name>
               <id>1014</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -13549,7 +13549,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ПереходНаОСНШаг2ПояснениеКонтекстноеМеню</name>
+              <name>ПереходНаДругиеРежимыШаг2ПояснениеКонтекстноеМеню</name>
               <id>1013</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -13567,10 +13567,10 @@
           </userVisible>
           <title>
             <key>ru</key>
-            <value>Переход на ОСН: шаг 2</value>
+            <value>Переход на другие режимы: шаг 2</value>
           </title>
           <extendedTooltip>
-            <name>ПереходНаОСНШаг2РасширеннаяПодсказка</name>
+            <name>ПереходНаДругиеРежимыШаг2РасширеннаяПодсказка</name>
             <id>1008</id>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
@@ -13590,10 +13590,111 @@
           </extInfo>
         </items>
         <items xsi:type="form:FormGroup">
-          <name>ПереходНаОСНШаг3</name>
+          <name>ПереходНаДругиеРежимыШагАУСН</name>
+          <id>1395</id>
+          <items xsi:type="form:Decoration">
+            <name>ПереходНаДругиеРежимыШагАУСНКартинка</name>
+            <id>1397</id>
+            <title>
+              <key>ru</key>
+              <value>Шаг АУСН: картинка</value>
+            </title>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <extendedTooltip>
+              <name>ПереходНаДругиеРежимыШагАУСНКартинкаРасширеннаяПодсказка</name>
+              <id>1399</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <contextMenu>
+              <name>ПереходНаДругиеРежимыШагАУСНКартинкаКонтекстноеМеню</name>
+              <id>1398</id>
+              <autoFill>true</autoFill>
+            </contextMenu>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:PictureDecorationExtInfo">
+              <picture xsi:type="core:PictureRef">
+                <picture>CommonPicture.Нумерация3</picture>
+              </picture>
+              <fileDragMode>AsFileRef</fileDragMode>
+            </extInfo>
+          </items>
+          <items xsi:type="form:Decoration">
+            <name>ПереходНаДругиеРежимыШагАУСНПояснение</name>
+            <id>1400</id>
+            <title>
+              <key>ru</key>
+              <value>В течение 20 дней с даты снятия с учета в качестве плательщика Налога на профессиональный доход нужно подать уведомление о переходе на АУСН.</value>
+            </title>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <extendedTooltip>
+              <name>ПереходНаДругиеРежимыШагАУСНПояснениеРасширеннаяПодсказка</name>
+              <id>1402</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <contextMenu>
+              <name>ПереходНаДругиеРежимыШагАУСНПояснениеКонтекстноеМеню</name>
+              <id>1401</id>
+              <autoFill>true</autoFill>
+            </contextMenu>
+            <type>Label</type>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </items>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <title>
+            <key>ru</key>
+            <value>Переход на другие режимы: шаг АУСН</value>
+          </title>
+          <extendedTooltip>
+            <name>ПереходНаДругиеРежимыШагАУСНРасширеннаяПодсказка</name>
+            <id>1396</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <type>UsualGroup</type>
+          <extInfo xsi:type="form:UsualGroupExtInfo">
+            <group>AlwaysHorizontal</group>
+            <verticalAlign>Center</verticalAlign>
+            <showLeftMargin>true</showLeftMargin>
+            <united>true</united>
+            <throughAlign>Auto</throughAlign>
+            <currentRowUse>Auto</currentRowUse>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormGroup">
+          <name>ПереходНаДругиеРежимыШаг3</name>
           <id>851</id>
           <items xsi:type="form:Decoration">
-            <name>ПереходНаОСНШаг3Картинка</name>
+            <name>ПереходНаДругиеРежимыШаг3Картинка</name>
             <id>853</id>
             <title>
               <key>ru</key>
@@ -13605,7 +13706,7 @@
               <common>true</common>
             </userVisible>
             <extendedTooltip>
-              <name>ПереходНаОСНШаг3КартинкаРасширеннаяПодсказка</name>
+              <name>ПереходНаДругиеРежимыШаг3КартинкаРасширеннаяПодсказка</name>
               <id>855</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
@@ -13615,7 +13716,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ПереходНаОСНШаг3КартинкаКонтекстноеМеню</name>
+              <name>ПереходНаДругиеРежимыШаг3КартинкаКонтекстноеМеню</name>
               <id>854</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -13629,7 +13730,7 @@
             </extInfo>
           </items>
           <items xsi:type="form:Decoration">
-            <name>ПереходНаОСНШаг3Пояснение</name>
+            <name>ПереходНаДругиеРежимыШаг3Пояснение</name>
             <id>856</id>
             <title>
               <key>ru</key>
@@ -13642,7 +13743,7 @@
             </userVisible>
             <toolTipRepresentation>Button</toolTipRepresentation>
             <extendedTooltip>
-              <name>ПереходНаОСНШаг3ПояснениеРасширеннаяПодсказка</name>
+              <name>ПереходНаДругиеРежимыШаг3ПояснениеРасширеннаяПодсказка</name>
               <id>858</id>
               <title>
                 <key>ru</key>
@@ -13657,7 +13758,7 @@
               </extInfo>
             </extendedTooltip>
             <contextMenu>
-              <name>ПереходНаОСНШаг3ПояснениеКонтекстноеМеню</name>
+              <name>ПереходНаДругиеРежимыШаг3ПояснениеКонтекстноеМеню</name>
               <id>857</id>
               <autoFill>true</autoFill>
             </contextMenu>
@@ -13675,10 +13776,10 @@
           </userVisible>
           <title>
             <key>ru</key>
-            <value>Переход на ОСН: шаг 3</value>
+            <value>Переход на другие режимы: шаг 3</value>
           </title>
           <extendedTooltip>
-            <name>ПереходНаОСНШаг3РасширеннаяПодсказка</name>
+            <name>ПереходНаДругиеРежимыШаг3РасширеннаяПодсказка</name>
             <id>852</id>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
@@ -13704,10 +13805,10 @@
         </userVisible>
         <title>
           <key>ru</key>
-          <value>ОСН</value>
+          <value>Другие режимы</value>
         </title>
         <extendedTooltip>
-          <name>ГруппаОСНРасширеннаяПодсказка</name>
+          <name>ГруппаДругиеРежимыРасширеннаяПодсказка</name>
           <id>839</id>
           <type>Label</type>
           <autoMaxWidth>true</autoMaxWidth>

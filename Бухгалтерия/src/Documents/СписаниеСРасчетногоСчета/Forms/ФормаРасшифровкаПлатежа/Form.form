@@ -481,6 +481,12 @@
             <chooseType>true</chooseType>
             <typeDomainEnabled>true</typeDomainEnabled>
             <textEdit>true</textEdit>
+            <choiceParameterLinks>
+              <name>Отбор.Организация</name>
+              <datapath xsi:type="form:DataPath">
+                <segments>1/0:2b813188-1ee3-4827-8eef-2c5e6b29133a</segments>
+              </datapath>
+            </choiceParameterLinks>
             <inputHint>
               <key>ru</key>
               <value>&lt;документ></value>

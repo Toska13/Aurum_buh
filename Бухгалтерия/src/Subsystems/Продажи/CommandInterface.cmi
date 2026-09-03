@@ -187,5 +187,6 @@
     <subsystems>Subsystem.Продажи.Subsystem.ПродажиВзаимодействия</subsystems>
     <subsystems>Subsystem.Продажи.Subsystem.ЭкспортВЭД</subsystems>
     <subsystems>Subsystem.Продажи.Subsystem.ЯндексМаркет</subsystems>
+    <subsystems>6a38c897-86df-426f-aec2-4f81ae3644e0</subsystems>
   </subsystemsOrder>
 </cmi:CommandInterface>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="53caa3e0-2d8b-45d3-83f5-254bb13ac737">
+  <name>ОтображатьРазделНДСПоТекущимЗадачам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать раздел НДС в налогах</value>
+  </synonym>
+  <location>InformationRegister.ИспользованиеФункциональностиПоОрганизациям.Resource.ОтображатьРазделНДСПоТекущимЗадачам</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>DataProcessor.ПанелиПростойИнтерфейс.Command.НалогиНДС</content>
+</mdclass:FunctionalOption>

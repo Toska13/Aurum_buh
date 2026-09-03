@@ -18,10 +18,10 @@
 				<field>ТаблицаНовоеОрганизация</field>
 			</item>
 			<item>
-				<field>ТаблицаНовоеОбъектНаименованиеСсылка</field>
+				<field>ТаблицаНовоеЕстьКритическиеОшибкиОтправки</field>
 			</item>
 			<item>
-				<field>ТаблицаНовоеЕстьКритическиеОшибкиОтправки</field>
+				<field>НовоеПредставлениеПериода</field>
 			</item>
 		</selection>
 		<filter>
@@ -52,7 +52,7 @@
 	<item>
 		<selection>
 			<item>
-				<field>ТаблицаНовое</field>
+				<field>Новое</field>
 			</item>
 		</selection>
 		<filter>
@@ -93,7 +93,7 @@
 	<item>
 		<selection>
 			<item>
-				<field>ТаблицаНовое</field>
+				<field>Новое</field>
 			</item>
 		</selection>
 		<filter>
@@ -132,9 +132,6 @@
 				<field>ТаблицаНовоеДата</field>
 			</item>
 			<item>
-				<field>ТаблицаНовоеОбъектНаименованиеСсылка</field>
-			</item>
-			<item>
 				<field>ТаблицаНовоеСтатус</field>
 			</item>
 			<item>
@@ -148,6 +145,9 @@
 			</item>
 			<item>
 				<field>ТаблицаНовоеЕстьКритическиеОшибкиОтправки</field>
+			</item>
+			<item>
+				<field>НовоеПредставлениеПериода</field>
 			</item>
 		</selection>
 		<filter>
@@ -194,46 +194,6 @@
 	<item>
 		<selection>
 			<item>
-				<field>ТаблицаНовоеОбъектНаименование</field>
-			</item>
-		</selection>
-		<filter>
-			<item xsi:type="FilterItemComparison">
-				<left xsi:type="dcscor:Field">Новое.ЕстьОтвет</left>
-				<comparisonType>Equal</comparisonType>
-				<right xsi:type="xs:boolean">true</right>
-			</item>
-		</filter>
-		<appearance>
-			<dcscor:item xsi:type="SettingsParameterValue">
-				<dcscor:parameter>Видимость</dcscor:parameter>
-				<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
-			</dcscor:item>
-		</appearance>
-	</item>
-	<item>
-		<selection>
-			<item>
-				<field>ТаблицаНовоеОбъектНаименованиеСсылка</field>
-			</item>
-		</selection>
-		<filter>
-			<item xsi:type="FilterItemComparison">
-				<left xsi:type="dcscor:Field">Новое.ЕстьОтвет</left>
-				<comparisonType>Equal</comparisonType>
-				<right xsi:type="xs:boolean">false</right>
-			</item>
-		</filter>
-		<appearance>
-			<dcscor:item xsi:type="SettingsParameterValue">
-				<dcscor:parameter>Видимость</dcscor:parameter>
-				<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
-			</dcscor:item>
-		</appearance>
-	</item>
-	<item>
-		<selection>
-			<item>
 				<field>ТаблицаНовоеДата</field>
 			</item>
 			<item>
@@ -241,6 +201,9 @@
 			</item>
 			<item>
 				<field>ТаблицаНовоеКонтролирующийОрган</field>
+			</item>
+			<item>
+				<field>НовоеПредставлениеПериода</field>
 			</item>
 		</selection>
 		<filter>
@@ -258,9 +221,6 @@
 	</item>
 	<item>
 		<selection>
-			<item>
-				<field>ТаблицаНовоеОбъектНаименованиеСсылка</field>
-			</item>
 			<item>
 				<field>ТаблицаНовоеОбъектНаименование</field>
 			</item>
@@ -513,8 +473,8 @@
 			</dcscor:item>
 			<dcscor:item xsi:type="SettingsParameterValue">
 				<dcscor:use>false</dcscor:use>
-				<dcscor:parameter>Текст</dcscor:parameter>
-				<dcscor:value xsi:nil="true"/>
+				<dcscor:parameter>Видимость</dcscor:parameter>
+				<dcscor:value xsi:type="xs:boolean">false</dcscor:value>
 			</dcscor:item>
 		</appearance>
 	</item>
@@ -524,9 +484,6 @@
 				<field>ТаблицаНовоеДата</field>
 			</item>
 			<item>
-				<field>ТаблицаНовоеОбъектНаименованиеСсылка</field>
-			</item>
-			<item>
 				<field>ТаблицаНовоеСтатус</field>
 			</item>
 			<item>
@@ -534,6 +491,9 @@
 			</item>
 			<item>
 				<field>ТаблицаНовоеОрганизация</field>
+			</item>
+			<item>
+				<field>НовоеПредставлениеПериода</field>
 			</item>
 		</selection>
 		<filter>

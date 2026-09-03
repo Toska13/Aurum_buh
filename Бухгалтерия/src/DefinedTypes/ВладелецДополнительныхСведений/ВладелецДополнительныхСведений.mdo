@@ -208,6 +208,7 @@
     <types>DocumentRef.СведенияДляИсчисленияДоплатыКПенсииСЗВ_ДСО</types>
     <types>CatalogRef.НастройкиРасчетаРезервовПоОплатеТруда</types>
     <types>CatalogRef.КлассификаторЕдиницИзмерения</types>
+    <types>DocumentRef.УведомлениеОбОтсутствииОтветаСЭДО</types>
     <types>DocumentRef.ЗаявлениеОЗачетеВСчетПредстоящейОбязанности</types>
     <types>DocumentRef.РегистрацияСведенийОЗастрахованномЛицеФСС</types>
     <types>DocumentRef.ИзвещениеФСС</types>

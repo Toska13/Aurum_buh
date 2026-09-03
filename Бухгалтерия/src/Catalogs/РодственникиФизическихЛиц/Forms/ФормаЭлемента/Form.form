@@ -48,7 +48,7 @@
       <id>28</id>
       <title>
         <key>ru</key>
-        <value>Код связи ФСС</value>
+        <value>Код связи</value>
       </title>
       <visible>true</visible>
       <enabled>true</enabled>

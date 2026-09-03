@@ -9,7 +9,6 @@
   <content>CommonPicture.ПодключениеБЭДЗеленая</content>
   <content>CommonPicture.ПодключениеБЭДСерая</content>
   <content>InformationRegister.ОператорыЭДО</content>
-  <content>ScheduledJob.ПолучениеЭлектронныхДокументов</content>
   <content>ScheduledJob.ОтправкаЭлектронныхДокументов</content>
   <content>DataProcessor.СинхронизацияЭДО</content>
   <content>CommonModule.СинхронизацияЭДОСлужебныйКлиент</content>
@@ -23,6 +22,8 @@
   <content>CommonModule.СинхронизацияЭДОСобытия</content>
   <content>InformationRegister.ОшибкиПередачиЭДО</content>
   <content>InformationRegister.ТекущиеОтправляемыеТранспортныеКонтейнерыЭДО</content>
+  <content>ScheduledJob.ПолучениеЭлектронныхДокументов</content>
+  <content>CommonPicture.ПодключениеБЭДКоллекция</content>
   <subsystems>ОповещенияОСобытияхСлужебный</subsystems>
   <subsystems>РаботаСАбонентамиСлужебный</subsystems>
   <subsystems>СервисНастроекСлужебный</subsystems>

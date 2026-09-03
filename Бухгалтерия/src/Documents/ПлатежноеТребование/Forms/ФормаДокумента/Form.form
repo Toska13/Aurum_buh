@@ -1920,6 +1920,9 @@
           </extendedTooltip>
           <type>Popup</type>
           <extInfo xsi:type="form:PopupGroupExtInfo">
+            <picture xsi:type="core:PictureRef">
+              <picture>0:05f4dd91-2d70-4f80-accc-4f1980cba51a</picture>
+            </picture>
             <representation>Auto</representation>
           </extInfo>
         </items>
@@ -2518,13 +2521,13 @@
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>4:a54b0b7a-f743-4ad0-824a-07d250a9e63d</command>
         <userVisible/>
       </cmiFragmentRecord>
     </navigationPanel>
     <commandBar>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:a422ba76-5b7c-428f-955d-26b82240f5cd</command>
         <group>FormCommandBarCreateBasedOn</group>
         <index>0</index>
         <userVisible/>

@@ -3054,7 +3054,7 @@
             <autoMaxHeight>true</autoMaxHeight>
             <extInfo xsi:type="form:PictureDecorationExtInfo">
               <picture xsi:type="core:PictureRef">
-                <picture>CommonPicture.ДлительнаяОперация48БП</picture>
+                <picture>CommonPicture.ДлительнаяОперация48</picture>
               </picture>
               <fileDragMode>AsFileRef</fileDragMode>
             </extInfo>
@@ -5325,7 +5325,7 @@
                   <id>1032</id>
                   <title>
                     <key>ru</key>
-                    <value>Подключить сервис подписания xSign</value>
+                    <value>Подключить сервис подписания 1С:Сигнум</value>
                   </title>
                   <visible>true</visible>
                   <enabled>true</enabled>

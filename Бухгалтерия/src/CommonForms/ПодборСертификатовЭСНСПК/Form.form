@@ -19,13 +19,17 @@
     <items xsi:type="form:FormField">
       <name>ДеревоСертификатовСертификат</name>
       <id>14</id>
+      <title>
+        <key>ru</key>
+        <value>Сертификат/Скидка</value>
+      </title>
       <visible>true</visible>
       <enabled>true</enabled>
       <userVisible>
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>ДеревоСертификатов.Сертификат</segments>
+        <segments>ДеревоСертификатов.СертификатСкидка</segments>
       </dataPath>
       <extendedTooltip>
         <name>ДеревоСертификатовСертификатРасширеннаяПодсказка</name>
@@ -51,20 +55,128 @@
         <autoMaxHeight>true</autoMaxHeight>
       </extInfo>
     </items>
+    <items xsi:type="form:FormGroup">
+      <name>ДеревоСертификатовГруппаНоменклатура</name>
+      <id>45</id>
+      <items xsi:type="form:FormField">
+        <name>ДеревоСертификатовНоменклатура</name>
+        <id>17</id>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <dataPath xsi:type="form:DataPath">
+          <segments>ДеревоСертификатов.Номенклатура</segments>
+        </dataPath>
+        <extendedTooltip>
+          <name>ДеревоСертификатовНоменклатураРасширеннаяПодсказка</name>
+          <id>19</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>ДеревоСертификатовНоменклатураКонтекстноеМеню</name>
+          <id>18</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <type>LabelField</type>
+        <editMode>EnterOnInput</editMode>
+        <showInHeader>true</showInHeader>
+        <headerHorizontalAlign>Left</headerHorizontalAlign>
+        <showInFooter>true</showInFooter>
+        <extInfo xsi:type="form:LabelFieldExtInfo">
+          <autoMaxHeight>true</autoMaxHeight>
+        </extInfo>
+      </items>
+      <items xsi:type="form:FormField">
+        <name>ДеревоСертификатовКодТРУ</name>
+        <id>37</id>
+        <visible>true</visible>
+        <enabled>true</enabled>
+        <userVisible>
+          <common>true</common>
+        </userVisible>
+        <dataPath xsi:type="form:DataPath">
+          <segments>ДеревоСертификатов.КодТРУ</segments>
+        </dataPath>
+        <extendedTooltip>
+          <name>ДеревоСертификатовКодТРУРасширеннаяПодсказка</name>
+          <id>39</id>
+          <type>Label</type>
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <extInfo xsi:type="form:LabelDecorationExtInfo">
+            <horizontalAlign>Left</horizontalAlign>
+          </extInfo>
+        </extendedTooltip>
+        <contextMenu>
+          <name>ДеревоСертификатовКодТРУКонтекстноеМеню</name>
+          <id>38</id>
+          <autoFill>true</autoFill>
+        </contextMenu>
+        <type>InputField</type>
+        <editMode>EnterOnInput</editMode>
+        <showInHeader>true</showInHeader>
+        <headerHorizontalAlign>Left</headerHorizontalAlign>
+        <showInFooter>true</showInFooter>
+        <extInfo xsi:type="form:InputFieldExtInfo">
+          <autoMaxWidth>true</autoMaxWidth>
+          <autoMaxHeight>true</autoMaxHeight>
+          <wrap>true</wrap>
+          <extendedEditMultipleValues>true</extendedEditMultipleValues>
+          <chooseType>true</chooseType>
+          <typeDomainEnabled>true</typeDomainEnabled>
+          <textEdit>true</textEdit>
+        </extInfo>
+      </items>
+      <visible>true</visible>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <title>
+        <key>ru</key>
+        <value>Дерево сертификатов группа номенклатура</value>
+      </title>
+      <toolTip>
+        <key>ru</key>
+        <value>Дерево сертификатов группа номенклатура</value>
+      </toolTip>
+      <extendedTooltip>
+        <name>ДеревоСертификатовГруппаНоменклатураРасширеннаяПодсказка</name>
+        <id>46</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <type>ColumnGroup</type>
+      <extInfo xsi:type="form:ColumnGroupExtInfo">
+        <group>Vertical</group>
+        <showTitle>true</showTitle>
+      </extInfo>
+    </items>
     <items xsi:type="form:FormField">
-      <name>ДеревоСертификатовНоменклатура</name>
-      <id>17</id>
+      <name>ДеревоСертификатовПериодДействия</name>
+      <id>41</id>
       <visible>true</visible>
       <enabled>true</enabled>
       <userVisible>
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>ДеревоСертификатов.Номенклатура</segments>
+        <segments>ДеревоСертификатов.ПериодДействия</segments>
       </dataPath>
       <extendedTooltip>
-        <name>ДеревоСертификатовНоменклатураРасширеннаяПодсказка</name>
-        <id>19</id>
+        <name>ДеревоСертификатовПериодДействияРасширеннаяПодсказка</name>
+        <id>43</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -73,17 +185,23 @@
         </extInfo>
       </extendedTooltip>
       <contextMenu>
-        <name>ДеревоСертификатовНоменклатураКонтекстноеМеню</name>
-        <id>18</id>
+        <name>ДеревоСертификатовПериодДействияКонтекстноеМеню</name>
+        <id>42</id>
         <autoFill>true</autoFill>
       </contextMenu>
-      <type>LabelField</type>
+      <type>InputField</type>
       <editMode>EnterOnInput</editMode>
       <showInHeader>true</showInHeader>
       <headerHorizontalAlign>Left</headerHorizontalAlign>
       <showInFooter>true</showInFooter>
-      <extInfo xsi:type="form:LabelFieldExtInfo">
+      <extInfo xsi:type="form:InputFieldExtInfo">
+        <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
+        <wrap>true</wrap>
+        <extendedEditMultipleValues>true</extendedEditMultipleValues>
+        <chooseType>true</chooseType>
+        <typeDomainEnabled>true</typeDomainEnabled>
+        <textEdit>true</textEdit>
       </extInfo>
     </items>
     <items xsi:type="form:FormField">
@@ -275,10 +393,10 @@
       <common>true</common>
     </edit>
     <columns>
-      <name>Сертификат</name>
+      <name>СертификатСкидка</name>
       <title>
         <key>ru</key>
-        <value>Сертификат</value>
+        <value>Сертификат скидка</value>
       </title>
       <id>1</id>
       <valueType>
@@ -321,6 +439,42 @@
         <numberQualifiers>
           <nonNegative>true</nonNegative>
         </numberQualifiers>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
+    <columns>
+      <name>ПериодДействия</name>
+      <title>
+        <key>ru</key>
+        <value>Период действия</value>
+      </title>
+      <id>3</id>
+      <valueType>
+        <types>String</types>
+        <stringQualifiers/>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
+    <columns>
+      <name>КодТРУ</name>
+      <title>
+        <key>ru</key>
+        <value>Код ТРУ</value>
+      </title>
+      <id>5</id>
+      <valueType>
+        <types>String</types>
+        <stringQualifiers/>
       </valueType>
       <view>
         <common>true</common>

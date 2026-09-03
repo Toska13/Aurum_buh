@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="b8bc97ce-2d8d-4dc5-880d-ba11fc83b044">
+  <producedTypes>
+    <objectType typeId="adb7fc63-0316-46c4-9c3d-03deb7171179" valueTypeId="0024ee1d-41b5-4bde-ac6d-ac9b0d7dbc76"/>
+    <managerType typeId="33b63a11-6455-4cd5-b00c-8d0a43f4cb7a" valueTypeId="7fb032fb-a445-4a0c-8455-f49e5a53acb0"/>
+  </producedTypes>
+  <name>РегламентированныйОтчетГОЗФорма21</name>
+  <synonym>
+    <key>ru</key>
+    <value>Форма 21 &quot;Сведения об объемах поставки продукции, в том числе по государственному оборонному заказу, включая экспортные поставки&quot;</value>
+  </synonym>
+  <defaultForm>Report.РегламентированныйОтчетГОЗФорма21.Form.ОсновнаяФорма</defaultForm>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <forms uuid="445d770b-b4cb-477a-9c8a-984d5e64dd23">
+    <name>ОсновнаяФорма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма 21</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="4c495f3e-9ff6-4482-8ac6-f13bed2b7015">
+    <name>ФормаОтчета2025Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма 21</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="8dc4dd01-5aaf-4958-8721-5531d803f6c3">
+    <name>ФормаОтчета2025Кв1_ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2025 кв1 форма отчета</value>
+    </synonym>
+  </templates>
+  <templates uuid="357d3a11-2c59-411b-8bec-a317cd685ade">
+    <name>СоставПоказателей2025Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав показателей2025 кв1</value>
+    </synonym>
+  </templates>
+</mdclass:Report>

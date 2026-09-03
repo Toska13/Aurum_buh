@@ -61,6 +61,7 @@
     <types>DocumentRef.ЗапланированноеВзаимодействие</types>
     <types>DocumentRef.ЗаявкаНаВыпускКиЗГИСМ</types>
     <types>DocumentRef.УдалитьПроизвольныйЭД</types>
+    <types>DocumentRef.Доверенность</types>
     <types>DocumentRef.ЗаявлениеВПроизвольнойФормеКабинетСотрудника</types>
     <types>DocumentRef.ПринятиеКУчетуОС</types>
     <types>DocumentRef.ПоступлениеНаРасчетныйСчет</types>
@@ -208,6 +209,7 @@
     <types>DocumentRef.АктПримененияСАТУРН</types>
     <types>DocumentRef.ВедомостьНаВыплатуЗарплатыВБанк</types>
     <types>DocumentRef.СведенияДляИсчисленияДоплатыКПенсииСЗВ_ДСО</types>
+    <types>DocumentRef.УведомлениеОбОтсутствииОтветаСЭДО</types>
     <types>DocumentRef.ПачкаДокументовСПВ_1</types>
     <types>DocumentRef.ИзвещениеФСС</types>
     <types>DocumentRef.ОтпускБезСохраненияОплаты</types>

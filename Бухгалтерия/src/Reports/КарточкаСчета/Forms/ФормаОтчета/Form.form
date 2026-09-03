@@ -3549,7 +3549,7 @@
                 <horizontalAlign>Left</horizontalAlign>
               </extInfo>
             </extendedTooltip>
-            <commandName>0</commandName>
+            <commandName>0:198ea630-fda2-4cda-8a23-f999f4c67ee6</commandName>
             <representation>Auto</representation>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
@@ -6376,6 +6376,9 @@
     <edit>
       <common>true</common>
     </edit>
+    <settingsSavedData xsi:type="form:DataPath">
+      <segments>1/0:f7b09a1b-cc6a-4576-9d20-c56bf7993d30</segments>
+    </settingsSavedData>
     <settingsSavedData xsi:type="form:DataPath">
       <segments>Отчет.ВключатьОбособленныеПодразделения</segments>
     </settingsSavedData>

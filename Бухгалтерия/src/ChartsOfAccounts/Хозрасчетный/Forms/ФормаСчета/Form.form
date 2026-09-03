@@ -1709,11 +1709,11 @@
     </navigationPanel>
     <commandBar>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:937aac7e-0127-4094-a52a-2e36f962a11e</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:609c5594-0ff7-4ffe-b1b8-072568bfe949</command>
         <userVisible/>
       </cmiFragmentRecord>
     </commandBar>

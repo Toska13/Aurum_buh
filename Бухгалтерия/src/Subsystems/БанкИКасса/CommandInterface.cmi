@@ -2,6 +2,10 @@
 <cmi:CommandInterface xmlns:cmi="http://g5.1c.ru/v8/dt/cmi">
   <commandsVisibility>
     <visibilityFragments>
+      <command>CommonCommand.СверкаБанковскойВыписки</command>
+      <visible/>
+    </visibilityFragments>
+    <visibilityFragments>
       <command>Report.КассоваяКнига.StandardCommand.Open</command>
       <visible/>
     </visibilityFragments>
@@ -58,5 +62,6 @@
     <subsystems>Subsystem.БанкИКасса.Subsystem.БанкИКассаНДС</subsystems>
     <subsystems>Subsystem.БанкИКасса.Subsystem.ГосударственныеКонтракты</subsystems>
     <subsystems>Subsystem.БанкИКасса.Subsystem.ОнлайнКасса</subsystems>
+    <subsystems>Subsystem.БанкИКасса.Subsystem.Бюджет</subsystems>
   </subsystemsOrder>
 </cmi:CommandInterface>

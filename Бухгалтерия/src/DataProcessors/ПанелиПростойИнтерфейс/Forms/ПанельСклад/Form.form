@@ -199,6 +199,7 @@
         <items xsi:type="form:Button">
           <name>БезвозмезднаяПередача</name>
           <id>17</id>
+          <visible>true</visible>
           <enabled>true</enabled>
           <userVisible>
             <common>true</common>

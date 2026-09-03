@@ -3846,10 +3846,6 @@
         <key>ru</key>
         <value>Не закрыт группа</value>
       </title>
-      <toolTip>
-        <key>ru</key>
-        <value>Группа не проведен</value>
-      </toolTip>
       <extendedTooltip>
         <name>НеЗакрытГруппаРасширеннаяПодсказка</name>
         <id>1173</id>
@@ -3988,10 +3984,6 @@
         <key>ru</key>
         <value>Пособие выплачивается ФССГруппа</value>
       </title>
-      <toolTip>
-        <key>ru</key>
-        <value>Пособие выплачивается ФССГруппа</value>
-      </toolTip>
       <extendedTooltip>
         <name>ПособиеВыплачиваетсяФССГруппаРасширеннаяПодсказка</name>
         <id>1180</id>
@@ -4168,10 +4160,6 @@
             <key>ru</key>
             <value>Сообщить о страховом случае группа</value>
           </title>
-          <toolTip>
-            <key>ru</key>
-            <value>Сообщить о страховом случае группа</value>
-          </toolTip>
           <extendedTooltip>
             <name>СообщитьОСтраховомСлучаеГруппаРасширеннаяПодсказка</name>
             <id>1194</id>
@@ -4200,10 +4188,6 @@
           <key>ru</key>
           <value>Входящий запрос отсутствует группа</value>
         </title>
-        <toolTip>
-          <key>ru</key>
-          <value>Входящий запрос отсутствует группа</value>
-        </toolTip>
         <extendedTooltip>
           <name>ВходящийЗапросОтсутствуетГруппаРасширеннаяПодсказка</name>
           <id>1187</id>
@@ -4272,10 +4256,6 @@
           <key>ru</key>
           <value>Входящий запрос группа</value>
         </title>
-        <toolTip>
-          <key>ru</key>
-          <value>Входящий запрос группа</value>
-        </toolTip>
         <extendedTooltip>
           <name>ВходящийЗапросГруппаРасширеннаяПодсказка</name>
           <id>1198</id>
@@ -4344,10 +4324,6 @@
           <key>ru</key>
           <value>Данные СФРДля расчета пособия группа</value>
         </title>
-        <toolTip>
-          <key>ru</key>
-          <value>Входящий запрос группа</value>
-        </toolTip>
         <extendedTooltip>
           <name>ДанныеСФРДляРасчетаПособияГруппаРасширеннаяПодсказка</name>
           <id>1264</id>
@@ -4453,10 +4429,6 @@
           <key>ru</key>
           <value>Ответ на запрос отсутствует группа</value>
         </title>
-        <toolTip>
-          <key>ru</key>
-          <value>Ответ на запрос отсутствует группа</value>
-        </toolTip>
         <extendedTooltip>
           <name>ОтветНаЗапросОтсутствуетГруппаРасширеннаяПодсказка</name>
           <id>1203</id>
@@ -4525,10 +4497,6 @@
           <key>ru</key>
           <value>Ответ на запрос группа</value>
         </title>
-        <toolTip>
-          <key>ru</key>
-          <value>Ответ на запрос группа</value>
-        </toolTip>
         <extendedTooltip>
           <name>ОтветНаЗапросГруппаРасширеннаяПодсказка</name>
           <id>1210</id>
@@ -4672,10 +4640,6 @@
           <key>ru</key>
           <value>Аннулирован группа</value>
         </title>
-        <toolTip>
-          <key>ru</key>
-          <value>Аннулирован группа</value>
-        </toolTip>
         <extendedTooltip>
           <name>АннулированГруппаРасширеннаяПодсказка</name>
           <id>1215</id>
@@ -4705,10 +4669,6 @@
         <key>ru</key>
         <value>Отправка сведений через СЭДО</value>
       </title>
-      <toolTip>
-        <key>ru</key>
-        <value>СЭДОГруппа</value>
-      </toolTip>
       <extendedTooltip>
         <name>СЭДОГруппаРасширеннаяПодсказка</name>
         <id>1182</id>
@@ -5517,10 +5477,6 @@
         <key>ru</key>
         <value>Обмен с Фондом (устаревший формат)</value>
       </title>
-      <toolTip>
-        <key>ru</key>
-        <value>Устаревший обмен</value>
-      </toolTip>
       <extendedTooltip>
         <name>УстаревшийОбменРасширеннаяПодсказка</name>
         <id>1226</id>
@@ -7143,7 +7099,7 @@
     <id>3</id>
     <toolTip>
       <key>ru</key>
-      <value>Получить из ФСС</value>
+      <value>Получить данные листка нетрудоспособности из Фонда. Необходимо соединение с интернетом.</value>
     </toolTip>
     <use>
       <common>true</common>
@@ -7289,7 +7245,7 @@
     <id>7</id>
     <toolTip>
       <key>ru</key>
-      <value>Получить данные листка нетрудоспособности из ФСС без учета имеющихся данных (без кэша). Необходимо соединение с интернетом.</value>
+      <value>Получить данные листка нетрудоспособности из Фонда без учета имеющихся данных (без кэша). Необходимо соединение с интернетом.</value>
     </toolTip>
     <use>
       <common>true</common>
@@ -7315,11 +7271,11 @@
   <commandInterface>
     <navigationPanel>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>1</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>1</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
@@ -7329,7 +7285,7 @@
     </navigationPanel>
     <commandBar>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:2baf6d7a-12ed-4f22-ad96-92bb31b747ff</command>
         <userVisible/>
       </cmiFragmentRecord>
     </commandBar>

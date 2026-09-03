@@ -13,7 +13,7 @@
       <common>true</common>
     </userVisible>
     <dataPath xsi:type="form:DataPath">
-      <segments>Объект.ОбеспечительныеПлатежи</segments>
+      <segments>ДокументОтраженияДОПП.ОбеспечительныеПлатежи</segments>
     </dataPath>
     <titleLocation>None</titleLocation>
     <items xsi:type="form:FormField">
@@ -25,7 +25,7 @@
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Объект.ОбеспечительныеПлатежи.LineNumber</segments>
+        <segments>ДокументОтраженияДОПП.ОбеспечительныеПлатежи.LineNumber</segments>
       </dataPath>
       <extendedTooltip>
         <name>ОбеспечительныеПлатежиНомерСтрокиРасширеннаяПодсказка</name>
@@ -62,7 +62,7 @@
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Объект.ОбеспечительныеПлатежи.КБК</segments>
+        <segments>ДокументОтраженияДОПП.ОбеспечительныеПлатежи.КБК</segments>
       </dataPath>
       <extendedTooltip>
         <name>ОбеспечительныеПлатежиКБКРасширеннаяПодсказка</name>
@@ -113,7 +113,7 @@
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Объект.ОбеспечительныеПлатежи.ОбеспечительныйПлатежВсего</segments>
+        <segments>ДокументОтраженияДОПП.ОбеспечительныеПлатежи.ОбеспечительныйПлатежВсего</segments>
       </dataPath>
       <handlers>
         <event>OnChange</event>
@@ -140,7 +140,7 @@
       <headerHorizontalAlign>Left</headerHorizontalAlign>
       <showInFooter>true</showInFooter>
       <footerDataPath xsi:type="form:DataPath">
-        <segments>Объект.ОбеспечительныеПлатежи.TotalОбеспечительныйПлатежВсего</segments>
+        <segments>ДокументОтраженияДОПП.ОбеспечительныеПлатежи.TotalОбеспечительныйПлатежВсего</segments>
       </footerDataPath>
       <extInfo xsi:type="form:InputFieldExtInfo">
         <autoMaxWidth>true</autoMaxWidth>
@@ -165,7 +165,7 @@
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Объект.ОбеспечительныеПлатежи.ОбеспечительныйПлатежКОтражению</segments>
+        <segments>ДокументОтраженияДОПП.ОбеспечительныеПлатежи.ОбеспечительныйПлатежКОтражению</segments>
       </dataPath>
       <handlers>
         <event>OnChange</event>
@@ -192,7 +192,7 @@
       <headerHorizontalAlign>Left</headerHorizontalAlign>
       <showInFooter>true</showInFooter>
       <footerDataPath xsi:type="form:DataPath">
-        <segments>Объект.ОбеспечительныеПлатежи.TotalОбеспечительныйПлатежКОтражению</segments>
+        <segments>ДокументОтраженияДОПП.ОбеспечительныеПлатежи.TotalОбеспечительныйПлатежКОтражению</segments>
       </footerDataPath>
       <extInfo xsi:type="form:InputFieldExtInfo">
         <autoMaxWidth>true</autoMaxWidth>
@@ -213,7 +213,7 @@
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Объект.ОбеспечительныеПлатежи.НачисленоПриВвозе</segments>
+        <segments>ДокументОтраженияДОПП.ОбеспечительныеПлатежи.НачисленоПриВвозе</segments>
       </dataPath>
       <extendedTooltip>
         <name>ОбеспечительныеПлатежиНачисленоПриВвозеРасширеннаяПодсказка</name>
@@ -236,7 +236,7 @@
       <headerHorizontalAlign>Left</headerHorizontalAlign>
       <showInFooter>true</showInFooter>
       <footerDataPath xsi:type="form:DataPath">
-        <segments>Объект.ОбеспечительныеПлатежи.TotalНачисленоПриВвозе</segments>
+        <segments>ДокументОтраженияДОПП.ОбеспечительныеПлатежи.TotalНачисленоПриВвозе</segments>
       </footerDataPath>
       <extInfo xsi:type="form:InputFieldExtInfo">
         <autoMaxWidth>true</autoMaxWidth>
@@ -257,7 +257,7 @@
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Объект.ОбеспечительныеПлатежи.КДоплате</segments>
+        <segments>ДокументОтраженияДОПП.ОбеспечительныеПлатежи.КДоплате</segments>
       </dataPath>
       <extendedTooltip>
         <name>ОбеспечительныеПлатежиКДоплатеРасширеннаяПодсказка</name>
@@ -280,7 +280,7 @@
       <headerHorizontalAlign>Left</headerHorizontalAlign>
       <showInFooter>true</showInFooter>
       <footerDataPath xsi:type="form:DataPath">
-        <segments>Объект.ОбеспечительныеПлатежи.TotalКДоплате</segments>
+        <segments>ДокументОтраженияДОПП.ОбеспечительныеПлатежи.TotalКДоплате</segments>
       </footerDataPath>
       <extInfo xsi:type="form:InputFieldExtInfo">
         <autoMaxWidth>true</autoMaxWidth>
@@ -301,7 +301,7 @@
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Объект.ОбеспечительныеПлатежи.Отступ</segments>
+        <segments>ДокументОтраженияДОПП.ОбеспечительныеПлатежи.Отступ</segments>
       </dataPath>
       <titleLocation>None</titleLocation>
       <extendedTooltip>
@@ -516,6 +516,14 @@
     <horizontalAlign>Right</horizontalAlign>
   </autoCommandBar>
   <handlers>
+    <event>213d1900-dcad-4616-9f20-3f077156a40f</event>
+    <name>ПослеЗаписиНаСервере</name>
+  </handlers>
+  <handlers>
+    <event>390d5e4b-e732-4c88-8748-9e211a416984</event>
+    <name>ПриЧтенииНаСервере</name>
+  </handlers>
+  <handlers>
     <event>BeforeClose</event>
     <name>ПередЗакрытием</name>
   </handlers>
@@ -529,20 +537,11 @@
   </handlers>
   <excludedCommands>Abort</excludedCommands>
   <excludedCommands>Close</excludedCommands>
-  <excludedCommands>Copy</excludedCommands>
-  <excludedCommands>Delete</excludedCommands>
   <excludedCommands>Ignore</excludedCommands>
   <excludedCommands>No</excludedCommands>
-  <excludedCommands>Post</excludedCommands>
-  <excludedCommands>PostAndClose</excludedCommands>
-  <excludedCommands>Reread</excludedCommands>
   <excludedCommands>RestoreValues</excludedCommands>
   <excludedCommands>Retry</excludedCommands>
   <excludedCommands>SaveValues</excludedCommands>
-  <excludedCommands>SetDeletionMark</excludedCommands>
-  <excludedCommands>ShowInList</excludedCommands>
-  <excludedCommands>UndoPosting</excludedCommands>
-  <excludedCommands>Write</excludedCommands>
   <excludedCommands>Yes</excludedCommands>
   <width>100</width>
   <windowOpeningMode>LockOwnerWindow</windowOpeningMode>
@@ -555,10 +554,10 @@
   <showTitle>true</showTitle>
   <showCloseButton>true</showCloseButton>
   <attributes>
-    <name>Объект</name>
+    <name>ДокументОтраженияДОПП</name>
     <title>
       <key>ru</key>
-      <value>Объект</value>
+      <value>Документ отражения ДОПП</value>
     </title>
     <id>2</id>
     <valueType>
@@ -571,13 +570,12 @@
       <common>true</common>
     </edit>
     <notDefaultUseAlwaysAttributes xsi:type="form:DataPath">
-      <segments>Объект.RegisterRecords</segments>
+      <segments>ДокументОтраженияДОПП.RegisterRecords</segments>
     </notDefaultUseAlwaysAttributes>
-    <main>true</main>
     <savedData>true</savedData>
     <additionalColumns>
       <tablePath xsi:type="form:DataPath">
-        <segments>Объект.ОбеспечительныеПлатежи</segments>
+        <segments>ДокументОтраженияДОПП.ОбеспечительныеПлатежи</segments>
       </tablePath>
       <columns>
         <name>Отступ</name>
@@ -831,15 +829,4 @@
     <navigationPanel/>
     <commandBar/>
   </commandInterface>
-  <extInfo xsi:type="form:DocumentFormExtInfo">
-    <handlers>
-      <event>AfterWriteAtServer</event>
-      <name>ПослеЗаписиНаСервере</name>
-    </handlers>
-    <handlers>
-      <event>OnReadAtServer</event>
-      <name>ПриЧтенииНаСервере</name>
-    </handlers>
-    <repostOnWrite>true</repostOnWrite>
-  </extInfo>
 </form:Form>

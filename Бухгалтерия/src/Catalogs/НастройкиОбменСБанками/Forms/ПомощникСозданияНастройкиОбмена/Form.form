@@ -9749,6 +9749,23 @@
       <common>true</common>
     </edit>
   </attributes>
+  <attributes>
+    <name>ЕстьЗарплатныйДоговорSberAPI</name>
+    <title>
+      <key>ru</key>
+      <value>Есть зарплатный договор sber API</value>
+    </title>
+    <id>94</id>
+    <valueType>
+      <types>Boolean</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
   <formCommands>
     <name>Далее</name>
     <title>

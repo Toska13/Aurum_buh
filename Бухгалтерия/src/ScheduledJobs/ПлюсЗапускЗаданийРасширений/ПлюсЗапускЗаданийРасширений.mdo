@@ -6,7 +6,6 @@
     <value>Запуск заданий расширений 1С: Плюс</value>
   </synonym>
   <methodName>CommonModule.ПлюсСервис.ВыполнитьЗаданиеРасширения</methodName>
-  <use>true</use>
   <restartCountOnFailure>3</restartCountOnFailure>
   <restartIntervalOnFailure>10</restartIntervalOnFailure>
 </mdclass:ScheduledJob>

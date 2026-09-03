@@ -87,8 +87,8 @@
 		</columnsItem>
 	</columns>
 	<columns>
-		<id>a6a1352f-09e9-40ef-a67d-7f4dde098267</id>
-		<size>4</size>
+		<id>4f5cb6b9-0ae3-4c86-a5ee-ae400509682f</id>
+		<size>7</size>
 		<columnsItem>
 			<index>0</index>
 			<column>
@@ -109,6 +109,24 @@
 		</columnsItem>
 		<columnsItem>
 			<index>3</index>
+			<column>
+				<formatIndex>9</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>4</index>
+			<column>
+				<formatIndex>10</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>5</index>
+			<column>
+				<formatIndex>11</formatIndex>
+			</column>
+		</columnsItem>
+		<columnsItem>
+			<index>6</index>
 			<column>
 				<formatIndex>1</formatIndex>
 			</column>
@@ -137,52 +155,6 @@
 		</columnsItem>
 	</columns>
 	<columns>
-		<id>4f5cb6b9-0ae3-4c86-a5ee-ae400509682f</id>
-		<size>7</size>
-		<columnsItem>
-			<index>0</index>
-			<column>
-				<formatIndex>1</formatIndex>
-			</column>
-		</columnsItem>
-		<columnsItem>
-			<index>1</index>
-			<column>
-				<formatIndex>9</formatIndex>
-			</column>
-		</columnsItem>
-		<columnsItem>
-			<index>2</index>
-			<column>
-				<formatIndex>10</formatIndex>
-			</column>
-		</columnsItem>
-		<columnsItem>
-			<index>3</index>
-			<column>
-				<formatIndex>11</formatIndex>
-			</column>
-		</columnsItem>
-		<columnsItem>
-			<index>4</index>
-			<column>
-				<formatIndex>12</formatIndex>
-			</column>
-		</columnsItem>
-		<columnsItem>
-			<index>5</index>
-			<column>
-				<formatIndex>13</formatIndex>
-			</column>
-		</columnsItem>
-		<columnsItem>
-			<index>6</index>
-			<column>
-				<formatIndex>1</formatIndex>
-			</column>
-		</columnsItem>
-	</columns>
-	<columns>
 		<id>94b3ce35-1058-4182-ba58-007629f1e084</id>
 		<size>5</size>
 		<columnsItem>
@@ -194,19 +166,19 @@
 		<columnsItem>
 			<index>1</index>
 			<column>
-				<formatIndex>14</formatIndex>
+				<formatIndex>12</formatIndex>
 			</column>
 		</columnsItem>
 		<columnsItem>
 			<index>2</index>
 			<column>
-				<formatIndex>11</formatIndex>
+				<formatIndex>9</formatIndex>
 			</column>
 		</columnsItem>
 		<columnsItem>
 			<index>3</index>
 			<column>
-				<formatIndex>15</formatIndex>
+				<formatIndex>13</formatIndex>
 			</column>
 		</columnsItem>
 		<columnsItem>
@@ -220,15 +192,15 @@
 		<index>0</index>
 		<row>
 			<columnsID>4edba011-b609-46d4-9012-8506bde6efa5</columnsID>
-			<formatIndex>16</formatIndex>
+			<formatIndex>14</formatIndex>
 			<c>
 				<c>
-					<f>17</f>
+					<f>15</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>18</f>
+					<f>16</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -239,7 +211,7 @@
 			</c>
 			<c>
 				<c>
-					<f>19</f>
+					<f>17</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -250,12 +222,12 @@
 			</c>
 			<c>
 				<c>
-					<f>20</f>
+					<f>18</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>21</f>
+					<f>19</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -266,7 +238,7 @@
 			</c>
 			<c>
 				<c>
-					<f>19</f>
+					<f>17</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -277,7 +249,7 @@
 			</c>
 			<c>
 				<c>
-					<f>22</f>
+					<f>20</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -303,11 +275,11 @@
 		<index>1</index>
 		<row>
 			<columnsID>d6c7fc30-455e-4fa3-b15e-7d2ff5128f56</columnsID>
-			<formatIndex>23</formatIndex>
+			<formatIndex>21</formatIndex>
 			<c>
 				<i>1</i>
 				<c>
-					<f>24</f>
+					<f>22</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -332,11 +304,22 @@
 	<rowsItem>
 		<index>2</index>
 		<row>
-			<columnsID>a6a1352f-09e9-40ef-a67d-7f4dde098267</columnsID>
-			<formatIndex>25</formatIndex>
+			<columnsID>4f5cb6b9-0ae3-4c86-a5ee-ae400509682f</columnsID>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>22</f>
+					<f>24</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>25</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>1. Расчет налоговой базы (руб. коп.)</v8:content>
+						</v8:item>
+					</tl>
 				</c>
 			</c>
 			<c>
@@ -345,19 +328,41 @@
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Заполнить Раздел 2 по данным декларации</v8:content>
+							<v8:content>Код группы доходов</v8:content>
 						</v8:item>
 					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>22</f>
+					<f>27</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>001</v8:content>
+						</v8:item>
+					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>22</f>
+					<f>28</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>29</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>30</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content> </v8:content>
+						</v8:item>
+					</tl>
 				</c>
 			</c>
 		</row>
@@ -366,11 +371,11 @@
 		<index>3</index>
 		<row>
 			<columnsID>6223c440-dac1-49a3-9d9e-1e99923f0c31</columnsID>
-			<formatIndex>27</formatIndex>
+			<formatIndex>31</formatIndex>
 			<c>
 				<i>1</i>
 				<c>
-					<f>28</f>
+					<f>32</f>
 					<tl/>
 				</c>
 			</c>
@@ -390,33 +395,11 @@
 	<rowsItem>
 		<index>4</index>
 		<row>
-			<columnsID>4f5cb6b9-0ae3-4c86-a5ee-ae400509682f</columnsID>
-			<formatIndex>29</formatIndex>
+			<columnsID>94b3ce35-1058-4182-ba58-007629f1e084</columnsID>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>30</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>31</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>1. Расчет налоговой базы (руб. коп.)</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>32</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>Код группы доходов</v8:content>
-						</v8:item>
-					</tl>
+					<f>24</f>
 				</c>
 			</c>
 			<c>
@@ -425,7 +408,7 @@
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>001</v8:content>
+							<v8:content> 1.1. Сумма доходов</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -433,6 +416,12 @@
 			<c>
 				<c>
 					<f>34</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>010</v8:content>
+						</v8:item>
+					</tl>
 				</c>
 			</c>
 			<c>
@@ -442,7 +431,7 @@
 			</c>
 			<c>
 				<c>
-					<f>36</f>
+					<f>30</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -456,18 +445,43 @@
 	<rowsItem>
 		<index>5</index>
 		<row>
-			<columnsID>6223c440-dac1-49a3-9d9e-1e99923f0c31</columnsID>
-			<formatIndex>27</formatIndex>
+			<columnsID>94b3ce35-1058-4182-ba58-007629f1e084</columnsID>
+			<formatIndex>23</formatIndex>
 			<c>
-				<i>1</i>
 				<c>
-					<f>28</f>
-					<tl/>
+					<f>24</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>0</f>
+					<f>36</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content> 1.2. Сумма доходов, не подлежащих налогообложению</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>37</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>020</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>38</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>30</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -482,10 +496,21 @@
 		<index>6</index>
 		<row>
 			<columnsID>94b3ce35-1058-4182-ba58-007629f1e084</columnsID>
-			<formatIndex>29</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>30</f>
+					<f>24</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>36</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content> 1.3. Сумма доходов, подлежащих налогообложению</v8:content>
+						</v8:item>
+					</tl>
 				</c>
 			</c>
 			<c>
@@ -494,7 +519,7 @@
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content> 1.1. Сумма доходов</v8:content>
+							<v8:content>030</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -502,22 +527,11 @@
 			<c>
 				<c>
 					<f>38</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>010</v8:content>
-						</v8:item>
-					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>39</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>36</f>
+					<f>30</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -532,42 +546,42 @@
 		<index>7</index>
 		<row>
 			<columnsID>94b3ce35-1058-4182-ba58-007629f1e084</columnsID>
-			<formatIndex>29</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>30</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>40</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content> 1.2. Сумма доходов, не подлежащих налогообложению</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>41</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>020</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>42</f>
+					<f>24</f>
 				</c>
 			</c>
 			<c>
 				<c>
 					<f>36</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content> 1.4. Сумма налоговых вычетов</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>37</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>040</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>38</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>30</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -582,42 +596,42 @@
 		<index>8</index>
 		<row>
 			<columnsID>94b3ce35-1058-4182-ba58-007629f1e084</columnsID>
-			<formatIndex>29</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>30</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>40</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content> 1.3. Сумма доходов, подлежащих налогообложению</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>41</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>030</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>42</f>
+					<f>24</f>
 				</c>
 			</c>
 			<c>
 				<c>
 					<f>36</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content> 1.5. Сумма расходов, принимаемых в уменьшение полученных доходов</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>37</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>050</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>38</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>30</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -632,42 +646,42 @@
 		<index>9</index>
 		<row>
 			<columnsID>94b3ce35-1058-4182-ba58-007629f1e084</columnsID>
-			<formatIndex>29</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>30</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>40</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content> 1.4. Сумма налоговых вычетов</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>41</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>040</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>42</f>
+					<f>24</f>
 				</c>
 			</c>
 			<c>
 				<c>
 					<f>36</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content> 1.6. Налоговая база для исчисления налога</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>37</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>060</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>38</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>30</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -681,116 +695,16 @@
 	<rowsItem>
 		<index>10</index>
 		<row>
-			<columnsID>94b3ce35-1058-4182-ba58-007629f1e084</columnsID>
-			<formatIndex>29</formatIndex>
-			<c>
-				<c>
-					<f>30</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>40</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content> 1.5. Сумма расходов, принимаемых в уменьшение полученных доходов</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>41</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>050</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>42</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>36</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content> </v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-		</row>
-	</rowsItem>
-	<rowsItem>
-		<index>11</index>
-		<row>
-			<columnsID>94b3ce35-1058-4182-ba58-007629f1e084</columnsID>
-			<formatIndex>29</formatIndex>
-			<c>
-				<c>
-					<f>30</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>40</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content> 1.6. Налоговая база для исчисления налога</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>41</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>060</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>42</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>36</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content> </v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-		</row>
-	</rowsItem>
-	<rowsItem>
-		<index>12</index>
-		<row>
 			<columnsID>6223c440-dac1-49a3-9d9e-1e99923f0c31</columnsID>
-			<formatIndex>29</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>43</f>
+					<f>39</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>31</f>
+					<f>25</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -813,18 +727,18 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>13</index>
+		<index>11</index>
 		<row>
 			<columnsID>94b3ce35-1058-4182-ba58-007629f1e084</columnsID>
-			<formatIndex>29</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>30</f>
+					<f>24</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>37</f>
+					<f>33</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -835,7 +749,7 @@
 			</c>
 			<c>
 				<c>
-					<f>38</f>
+					<f>34</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -846,12 +760,112 @@
 			</c>
 			<c>
 				<c>
-					<f>44</f>
+					<f>40</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>30</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content> </v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>12</index>
+		<row>
+			<columnsID>94b3ce35-1058-4182-ba58-007629f1e084</columnsID>
+			<formatIndex>23</formatIndex>
+			<c>
+				<c>
+					<f>24</f>
 				</c>
 			</c>
 			<c>
 				<c>
 					<f>36</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content> 2.2. Сумма налога, удержанная у источника выплаты</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>37</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>080</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>41</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>30</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content> </v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>13</index>
+		<row>
+			<columnsID>94b3ce35-1058-4182-ba58-007629f1e084</columnsID>
+			<formatIndex>23</formatIndex>
+			<c>
+				<c>
+					<f>24</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>36</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content> 2.3. Сумма налога, удержанная c доходов в виде материальной выгоды</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>37</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>090</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>41</f>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>30</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -866,19 +880,31 @@
 		<index>14</index>
 		<row>
 			<columnsID>94b3ce35-1058-4182-ba58-007629f1e084</columnsID>
-			<formatIndex>29</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>30</f>
+					<f>42</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>40</f>
+					<f>36</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content> 2.2. Сумма налога, удержанная у источника выплаты</v8:content>
+							<v8:content> 2.4. Сумма торгового сбора, уплаченная в налоговом периоде,
+         подлежащая зачету</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>37</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>100</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -886,22 +912,11 @@
 			<c>
 				<c>
 					<f>41</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>080</v8:content>
-						</v8:item>
-					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>45</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>36</f>
+					<f>30</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -916,19 +931,32 @@
 		<index>15</index>
 		<row>
 			<columnsID>94b3ce35-1058-4182-ba58-007629f1e084</columnsID>
-			<formatIndex>29</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>30</f>
+					<f>43</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>40</f>
+					<f>36</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content> 2.3. Сумма налога, удержанная c доходов в виде материальной выгоды</v8:content>
+							<v8:content> 2.5. Сумма фиксированных авансовых платежей, уплаченная
+         налогоплательщиком, или сумма налога на прибыль организаций,
+         подлежащие зачету</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>37</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>120</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -936,22 +964,11 @@
 			<c>
 				<c>
 					<f>41</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>090</v8:content>
-						</v8:item>
-					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>45</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>36</f>
+					<f>30</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -966,20 +983,31 @@
 		<index>16</index>
 		<row>
 			<columnsID>94b3ce35-1058-4182-ba58-007629f1e084</columnsID>
-			<formatIndex>29</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>46</f>
+					<f>42</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>40</f>
+					<f>36</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content> 2.4. Сумма торгового сбора, уплаченная в налоговом периоде,
-         подлежащая зачету</v8:content>
+							<v8:content> 2.6. Сумма налога, уплаченная в иностранных государствах,
+         подлежащая зачету в РФ</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>37</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>130</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -987,22 +1015,11 @@
 			<c>
 				<c>
 					<f>41</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>100</v8:content>
-						</v8:item>
-					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>45</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>36</f>
+					<f>30</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1017,21 +1034,31 @@
 		<index>17</index>
 		<row>
 			<columnsID>94b3ce35-1058-4182-ba58-007629f1e084</columnsID>
-			<formatIndex>29</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>47</f>
+					<f>42</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>40</f>
+					<f>36</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content> 2.5. Сумма фиксированных авансовых платежей, уплаченная
-         налогоплательщиком, или сумма налога на прибыль организаций,
-         подлежащие зачету</v8:content>
+							<v8:content> 2.7. Сумма налога, уплаченная в связи с применением патентной
+         системы налогообложения, подлежащая зачету</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>37</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>140</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -1039,22 +1066,11 @@
 			<c>
 				<c>
 					<f>41</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>120</v8:content>
-						</v8:item>
-					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>45</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>36</f>
+					<f>30</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1069,20 +1085,30 @@
 		<index>18</index>
 		<row>
 			<columnsID>94b3ce35-1058-4182-ba58-007629f1e084</columnsID>
-			<formatIndex>29</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>46</f>
+					<f>24</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>40</f>
+					<f>36</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content> 2.6. Сумма налога, уплаченная в иностранных государствах,
-         подлежащая зачету в РФ</v8:content>
+							<v8:content> 2.8. Сумма налога, подлежащая уплате (доплате) в бюджет</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>37</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>150</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -1090,22 +1116,11 @@
 			<c>
 				<c>
 					<f>41</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>130</v8:content>
-						</v8:item>
-					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>45</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>36</f>
+					<f>30</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1120,20 +1135,30 @@
 		<index>19</index>
 		<row>
 			<columnsID>94b3ce35-1058-4182-ba58-007629f1e084</columnsID>
-			<formatIndex>29</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>46</f>
+					<f>24</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>40</f>
+					<f>36</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content> 2.7. Сумма налога, уплаченная в связи с применением патентной
-         системы налогообложения, подлежащая зачету</v8:content>
+							<v8:content> 2.9. Сумма налога, подлежащая возврату из бюджета</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>37</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>160</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -1141,22 +1166,11 @@
 			<c>
 				<c>
 					<f>41</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>140</v8:content>
-						</v8:item>
-					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>45</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>36</f>
+					<f>30</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1171,19 +1185,31 @@
 		<index>20</index>
 		<row>
 			<columnsID>94b3ce35-1058-4182-ba58-007629f1e084</columnsID>
-			<formatIndex>29</formatIndex>
+			<formatIndex>23</formatIndex>
 			<c>
 				<c>
-					<f>30</f>
+					<f>42</f>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>40</f>
+					<f>36</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content> 2.8. Сумма налога, подлежащая уплате (доплате) в бюджет</v8:content>
+							<v8:content> 2.10. Сумма налога, возвращенная (зачтенная) в связи с применением
+           вычета в упрощенном порядке</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>37</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>170</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -1191,22 +1217,11 @@
 			<c>
 				<c>
 					<f>41</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>150</v8:content>
-						</v8:item>
-					</tl>
 				</c>
 			</c>
 			<c>
 				<c>
-					<f>45</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>36</f>
+					<f>30</f>
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
@@ -1220,113 +1235,12 @@
 	<rowsItem>
 		<index>21</index>
 		<row>
-			<columnsID>94b3ce35-1058-4182-ba58-007629f1e084</columnsID>
-			<formatIndex>29</formatIndex>
-			<c>
-				<c>
-					<f>30</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>40</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content> 2.9. Сумма налога, подлежащая возврату из бюджета</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>41</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>160</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>45</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>36</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content> </v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-		</row>
-	</rowsItem>
-	<rowsItem>
-		<index>22</index>
-		<row>
-			<columnsID>94b3ce35-1058-4182-ba58-007629f1e084</columnsID>
-			<formatIndex>29</formatIndex>
-			<c>
-				<c>
-					<f>46</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>40</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content> 2.10. Сумма налога, возвращенная (зачтенная) в связи с применением
-           вычета в упрощенном порядке</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>41</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content>170</v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>45</f>
-				</c>
-			</c>
-			<c>
-				<c>
-					<f>36</f>
-					<tl>
-						<v8:item>
-							<v8:lang>ru</v8:lang>
-							<v8:content> </v8:content>
-						</v8:item>
-					</tl>
-				</c>
-			</c>
-		</row>
-	</rowsItem>
-	<rowsItem>
-		<index>23</index>
-		<row>
 			<columnsID>6223c440-dac1-49a3-9d9e-1e99923f0c31</columnsID>
-			<formatIndex>27</formatIndex>
+			<formatIndex>31</formatIndex>
 			<c>
 				<i>1</i>
 				<c>
-					<f>28</f>
+					<f>32</f>
 					<tl/>
 				</c>
 			</c>
@@ -1344,9 +1258,9 @@
 		</row>
 	</rowsItem>
 	<templateMode>true</templateMode>
-	<defaultFormatIndex>48</defaultFormatIndex>
-	<height>24</height>
-	<vgRows>24</vgRows>
+	<defaultFormatIndex>44</defaultFormatIndex>
+	<height>22</height>
+	<vgRows>22</vgRows>
 	<namedItem xsi:type="NamedItemCells">
 		<name>ДобавитьСтраницу</name>
 		<area>
@@ -1374,7 +1288,7 @@
 		<area>
 			<type>Rows</type>
 			<beginRow>1</beginRow>
-			<endRow>23</endRow>
+			<endRow>21</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -1383,8 +1297,8 @@
 		<name>П000020000103</name>
 		<area>
 			<type>Rectangle</type>
-			<beginRow>4</beginRow>
-			<endRow>4</endRow>
+			<beginRow>2</beginRow>
+			<endRow>2</endRow>
 			<beginColumn>4</beginColumn>
 			<endColumn>4</endColumn>
 			<columnsID>4f5cb6b9-0ae3-4c86-a5ee-ae400509682f</columnsID>
@@ -1392,6 +1306,28 @@
 	</namedItem>
 	<namedItem xsi:type="NamedItemCells">
 		<name>П000020001003</name>
+		<area>
+			<type>Rectangle</type>
+			<beginRow>4</beginRow>
+			<endRow>4</endRow>
+			<beginColumn>3</beginColumn>
+			<endColumn>3</endColumn>
+			<columnsID>94b3ce35-1058-4182-ba58-007629f1e084</columnsID>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>П000020002003</name>
+		<area>
+			<type>Rectangle</type>
+			<beginRow>5</beginRow>
+			<endRow>5</endRow>
+			<beginColumn>3</beginColumn>
+			<endColumn>3</endColumn>
+			<columnsID>94b3ce35-1058-4182-ba58-007629f1e084</columnsID>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>П000020003003</name>
 		<area>
 			<type>Rectangle</type>
 			<beginRow>6</beginRow>
@@ -1402,7 +1338,7 @@
 		</area>
 	</namedItem>
 	<namedItem xsi:type="NamedItemCells">
-		<name>П000020002003</name>
+		<name>П000020004003</name>
 		<area>
 			<type>Rectangle</type>
 			<beginRow>7</beginRow>
@@ -1413,7 +1349,7 @@
 		</area>
 	</namedItem>
 	<namedItem xsi:type="NamedItemCells">
-		<name>П000020003003</name>
+		<name>П000020005003</name>
 		<area>
 			<type>Rectangle</type>
 			<beginRow>8</beginRow>
@@ -1424,7 +1360,7 @@
 		</area>
 	</namedItem>
 	<namedItem xsi:type="NamedItemCells">
-		<name>П000020004003</name>
+		<name>П000020006003</name>
 		<area>
 			<type>Rectangle</type>
 			<beginRow>9</beginRow>
@@ -1435,18 +1371,7 @@
 		</area>
 	</namedItem>
 	<namedItem xsi:type="NamedItemCells">
-		<name>П000020005003</name>
-		<area>
-			<type>Rectangle</type>
-			<beginRow>10</beginRow>
-			<endRow>10</endRow>
-			<beginColumn>3</beginColumn>
-			<endColumn>3</endColumn>
-			<columnsID>94b3ce35-1058-4182-ba58-007629f1e084</columnsID>
-		</area>
-	</namedItem>
-	<namedItem xsi:type="NamedItemCells">
-		<name>П000020006003</name>
+		<name>П000020007003</name>
 		<area>
 			<type>Rectangle</type>
 			<beginRow>11</beginRow>
@@ -1457,7 +1382,18 @@
 		</area>
 	</namedItem>
 	<namedItem xsi:type="NamedItemCells">
-		<name>П000020007003</name>
+		<name>П000020008003</name>
+		<area>
+			<type>Rectangle</type>
+			<beginRow>12</beginRow>
+			<endRow>12</endRow>
+			<beginColumn>3</beginColumn>
+			<endColumn>3</endColumn>
+			<columnsID>94b3ce35-1058-4182-ba58-007629f1e084</columnsID>
+		</area>
+	</namedItem>
+	<namedItem xsi:type="NamedItemCells">
+		<name>П000020009003</name>
 		<area>
 			<type>Rectangle</type>
 			<beginRow>13</beginRow>
@@ -1468,7 +1404,7 @@
 		</area>
 	</namedItem>
 	<namedItem xsi:type="NamedItemCells">
-		<name>П000020008003</name>
+		<name>П000020010003</name>
 		<area>
 			<type>Rectangle</type>
 			<beginRow>14</beginRow>
@@ -1479,7 +1415,7 @@
 		</area>
 	</namedItem>
 	<namedItem xsi:type="NamedItemCells">
-		<name>П000020009003</name>
+		<name>П000020012003</name>
 		<area>
 			<type>Rectangle</type>
 			<beginRow>15</beginRow>
@@ -1490,7 +1426,7 @@
 		</area>
 	</namedItem>
 	<namedItem xsi:type="NamedItemCells">
-		<name>П000020010003</name>
+		<name>П000020013003</name>
 		<area>
 			<type>Rectangle</type>
 			<beginRow>16</beginRow>
@@ -1501,7 +1437,7 @@
 		</area>
 	</namedItem>
 	<namedItem xsi:type="NamedItemCells">
-		<name>П000020012003</name>
+		<name>П000020014003</name>
 		<area>
 			<type>Rectangle</type>
 			<beginRow>17</beginRow>
@@ -1512,7 +1448,7 @@
 		</area>
 	</namedItem>
 	<namedItem xsi:type="NamedItemCells">
-		<name>П000020013003</name>
+		<name>П000020015003</name>
 		<area>
 			<type>Rectangle</type>
 			<beginRow>18</beginRow>
@@ -1523,7 +1459,7 @@
 		</area>
 	</namedItem>
 	<namedItem xsi:type="NamedItemCells">
-		<name>П000020014003</name>
+		<name>П000020016003</name>
 		<area>
 			<type>Rectangle</type>
 			<beginRow>19</beginRow>
@@ -1534,7 +1470,7 @@
 		</area>
 	</namedItem>
 	<namedItem xsi:type="NamedItemCells">
-		<name>П000020015003</name>
+		<name>П000020017003</name>
 		<area>
 			<type>Rectangle</type>
 			<beginRow>20</beginRow>
@@ -1542,39 +1478,6 @@
 			<beginColumn>3</beginColumn>
 			<endColumn>3</endColumn>
 			<columnsID>94b3ce35-1058-4182-ba58-007629f1e084</columnsID>
-		</area>
-	</namedItem>
-	<namedItem xsi:type="NamedItemCells">
-		<name>П000020016003</name>
-		<area>
-			<type>Rectangle</type>
-			<beginRow>21</beginRow>
-			<endRow>21</endRow>
-			<beginColumn>3</beginColumn>
-			<endColumn>3</endColumn>
-			<columnsID>94b3ce35-1058-4182-ba58-007629f1e084</columnsID>
-		</area>
-	</namedItem>
-	<namedItem xsi:type="NamedItemCells">
-		<name>П000020017003</name>
-		<area>
-			<type>Rectangle</type>
-			<beginRow>22</beginRow>
-			<endRow>22</endRow>
-			<beginColumn>3</beginColumn>
-			<endColumn>3</endColumn>
-			<columnsID>94b3ce35-1058-4182-ba58-007629f1e084</columnsID>
-		</area>
-	</namedItem>
-	<namedItem xsi:type="NamedItemCells">
-		<name>СобратьДанные</name>
-		<area>
-			<type>Rectangle</type>
-			<beginRow>2</beginRow>
-			<endRow>2</endRow>
-			<beginColumn>1</beginColumn>
-			<endColumn>1</endColumn>
-			<columnsID>a6a1352f-09e9-40ef-a67d-7f4dde098267</columnsID>
 		</area>
 	</namedItem>
 	<namedItem xsi:type="NamedItemCells">
@@ -1608,7 +1511,6 @@
 	<font faceName="Arial" height="11" bold="true" italic="false" underline="false" strikeout="false" kind="Absolute" scale="100"/>
 	<font faceName="Arial" height="10" bold="false" italic="false" underline="true" strikeout="false" kind="Absolute" scale="100"/>
 	<font faceName="Arial" height="10" bold="true" italic="false" underline="false" strikeout="false" kind="Absolute" scale="100"/>
-	<font ref="style:ШрифтЗаполненияРазделаПоДаннымДругихРазделов" kind="StyleItem"/>
 	<font faceName="Arial" height="9" bold="true" italic="false" underline="false" strikeout="false" kind="Absolute" scale="100"/>
 	<font faceName="Arial" height="9" bold="false" italic="false" underline="false" strikeout="false" kind="Absolute" scale="100"/>
 	<font faceName="Arial" height="9" bold="true" italic="false" underline="false" strikeout="false" kind="Absolute" scale="100"/>
@@ -1632,12 +1534,6 @@
 	</format>
 	<format>
 		<width>712</width>
-	</format>
-	<format>
-		<width>400</width>
-	</format>
-	<format>
-		<width>312</width>
 	</format>
 	<format>
 		<width>320</width>
@@ -1731,29 +1627,6 @@
 		<indent>0</indent>
 	</format>
 	<format>
-		<height>80</height>
-	</format>
-	<format>
-		<font>3</font>
-		<bottomBorder>0</bottomBorder>
-		<height>15</height>
-		<width>26</width>
-		<horizontalAlignment>Left</horizontalAlignment>
-		<verticalAlignment>Center</verticalAlignment>
-		<textColor>#1C55AE</textColor>
-		<textPlacement>Cut</textPlacement>
-		<hyperLink>true</hyperLink>
-	</format>
-	<format>
-		<height>20</height>
-	</format>
-	<format>
-		<font>2</font>
-		<leftBorder>0</leftBorder>
-		<horizontalAlignment>Center</horizontalAlignment>
-		<verticalAlignment>Center</verticalAlignment>
-	</format>
-	<format>
 		<height>0</height>
 	</format>
 	<format>
@@ -1767,7 +1640,7 @@
 		<hyperLink>false</hyperLink>
 	</format>
 	<format>
-		<font>4</font>
+		<font>3</font>
 		<border>0</border>
 		<height>60</height>
 		<width>26</width>
@@ -1776,7 +1649,7 @@
 		<protection>true</protection>
 	</format>
 	<format>
-		<font>5</font>
+		<font>4</font>
 		<border>0</border>
 		<height>60</height>
 		<width>26</width>
@@ -1787,7 +1660,7 @@
 		<indent>1</indent>
 	</format>
 	<format>
-		<font>5</font>
+		<font>4</font>
 		<border>0</border>
 		<height>0</height>
 		<width>56</width>
@@ -1795,7 +1668,7 @@
 		<verticalAlignment>Center</verticalAlignment>
 	</format>
 	<format>
-		<font>6</font>
+		<font>5</font>
 		<border>1</border>
 		<height>60</height>
 		<width>26</width>
@@ -1830,7 +1703,16 @@
 		<protection>true</protection>
 	</format>
 	<format>
-		<font>5</font>
+		<height>20</height>
+	</format>
+	<format>
+		<font>2</font>
+		<leftBorder>0</leftBorder>
+		<horizontalAlignment>Center</horizontalAlignment>
+		<verticalAlignment>Center</verticalAlignment>
+	</format>
+	<format>
+		<font>4</font>
 		<leftBorder>1</leftBorder>
 		<topBorder>1</topBorder>
 		<rightBorder>0</rightBorder>
@@ -1842,7 +1724,7 @@
 		<protection>true</protection>
 	</format>
 	<format>
-		<font>5</font>
+		<font>4</font>
 		<leftBorder>1</leftBorder>
 		<topBorder>1</topBorder>
 		<rightBorder>0</rightBorder>
@@ -1853,7 +1735,7 @@
 		<verticalAlignment>Center</verticalAlignment>
 	</format>
 	<format>
-		<font>6</font>
+		<font>5</font>
 		<border>1</border>
 		<height>60</height>
 		<width>26</width>
@@ -1877,7 +1759,7 @@
 		<mask/>
 	</format>
 	<format>
-		<font>5</font>
+		<font>4</font>
 		<leftBorder>1</leftBorder>
 		<topBorder>0</topBorder>
 		<rightBorder>0</rightBorder>
@@ -1889,7 +1771,7 @@
 		<protection>true</protection>
 	</format>
 	<format>
-		<font>5</font>
+		<font>4</font>
 		<leftBorder>1</leftBorder>
 		<topBorder>0</topBorder>
 		<rightBorder>0</rightBorder>
@@ -1900,7 +1782,7 @@
 		<verticalAlignment>Center</verticalAlignment>
 	</format>
 	<format>
-		<font>6</font>
+		<font>5</font>
 		<leftBorder>1</leftBorder>
 		<topBorder>0</topBorder>
 		<rightBorder>1</rightBorder>
@@ -1919,6 +1801,60 @@
 			<v8:NumberQualifiers>
 				<v8:Digits>15</v8:Digits>
 				<v8:FractionDigits>2</v8:FractionDigits>
+				<v8:AllowedSign>Any</v8:AllowedSign>
+			</v8:NumberQualifiers>
+		</valueType>
+		<format/>
+		<controlType>381ed624-9217-4e63-85db-c4c3cb87daae</controlType>
+		<mask/>
+	</format>
+	<format>
+		<font>6</font>
+	</format>
+	<format>
+		<font>5</font>
+		<border>1</border>
+		<height>60</height>
+		<width>26</width>
+		<horizontalAlignment>Right</horizontalAlignment>
+		<verticalAlignment>Center</verticalAlignment>
+		<backColor>#FFFFC0</backColor>
+		<textPlacement>Wrap</textPlacement>
+		<protection>false</protection>
+		<hidden>false</hidden>
+		<containsValue>true</containsValue>
+		<valueType>
+			<v8:Type>xs:decimal</v8:Type>
+			<v8:NumberQualifiers>
+				<v8:Digits>13</v8:Digits>
+				<v8:FractionDigits>0</v8:FractionDigits>
+				<v8:AllowedSign>Any</v8:AllowedSign>
+			</v8:NumberQualifiers>
+		</valueType>
+		<format/>
+		<controlType>381ed624-9217-4e63-85db-c4c3cb87daae</controlType>
+		<mask/>
+	</format>
+	<format>
+		<font>5</font>
+		<leftBorder>1</leftBorder>
+		<topBorder>0</topBorder>
+		<rightBorder>1</rightBorder>
+		<bottomBorder>1</bottomBorder>
+		<height>60</height>
+		<width>26</width>
+		<horizontalAlignment>Right</horizontalAlignment>
+		<verticalAlignment>Center</verticalAlignment>
+		<backColor>#FFFFC0</backColor>
+		<textPlacement>Wrap</textPlacement>
+		<protection>false</protection>
+		<hidden>false</hidden>
+		<containsValue>true</containsValue>
+		<valueType>
+			<v8:Type>xs:decimal</v8:Type>
+			<v8:NumberQualifiers>
+				<v8:Digits>13</v8:Digits>
+				<v8:FractionDigits>0</v8:FractionDigits>
 				<v8:AllowedSign>Any</v8:AllowedSign>
 			</v8:NumberQualifiers>
 		</valueType>
@@ -1928,60 +1864,6 @@
 	</format>
 	<format>
 		<font>7</font>
-	</format>
-	<format>
-		<font>6</font>
-		<border>1</border>
-		<height>60</height>
-		<width>26</width>
-		<horizontalAlignment>Right</horizontalAlignment>
-		<verticalAlignment>Center</verticalAlignment>
-		<backColor>#FFFFC0</backColor>
-		<textPlacement>Wrap</textPlacement>
-		<protection>false</protection>
-		<hidden>false</hidden>
-		<containsValue>true</containsValue>
-		<valueType>
-			<v8:Type>xs:decimal</v8:Type>
-			<v8:NumberQualifiers>
-				<v8:Digits>13</v8:Digits>
-				<v8:FractionDigits>0</v8:FractionDigits>
-				<v8:AllowedSign>Any</v8:AllowedSign>
-			</v8:NumberQualifiers>
-		</valueType>
-		<format/>
-		<controlType>381ed624-9217-4e63-85db-c4c3cb87daae</controlType>
-		<mask/>
-	</format>
-	<format>
-		<font>6</font>
-		<leftBorder>1</leftBorder>
-		<topBorder>0</topBorder>
-		<rightBorder>1</rightBorder>
-		<bottomBorder>1</bottomBorder>
-		<height>60</height>
-		<width>26</width>
-		<horizontalAlignment>Right</horizontalAlignment>
-		<verticalAlignment>Center</verticalAlignment>
-		<backColor>#FFFFC0</backColor>
-		<textPlacement>Wrap</textPlacement>
-		<protection>false</protection>
-		<hidden>false</hidden>
-		<containsValue>true</containsValue>
-		<valueType>
-			<v8:Type>xs:decimal</v8:Type>
-			<v8:NumberQualifiers>
-				<v8:Digits>13</v8:Digits>
-				<v8:FractionDigits>0</v8:FractionDigits>
-				<v8:AllowedSign>Any</v8:AllowedSign>
-			</v8:NumberQualifiers>
-		</valueType>
-		<format/>
-		<controlType>381ed624-9217-4e63-85db-c4c3cb87daae</controlType>
-		<mask/>
-	</format>
-	<format>
-		<font>8</font>
 		<height>60</height>
 		<width>24</width>
 		<horizontalAlignment>Center</horizontalAlignment>
@@ -1991,7 +1873,7 @@
 		<hyperLink>false</hyperLink>
 	</format>
 	<format>
-		<font>9</font>
+		<font>8</font>
 		<height>60</height>
 		<width>24</width>
 		<horizontalAlignment>Center</horizontalAlignment>

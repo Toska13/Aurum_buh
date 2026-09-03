@@ -4250,6 +4250,34 @@
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
+							<v8:content>30052</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>3</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Величина Кдемп, определяемая уполномоченной организацией, в соответствии с пунктом 27.6 статьи 200 НК РФ</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>154</index>
+		<row>
+			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
+			<c>
+				<c>
+					<f>2</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
 							<v8:content>30060</v8:content>
 						</v8:item>
 					</tl>
@@ -4269,7 +4297,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>154</index>
+		<index>155</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -4297,7 +4325,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>155</index>
+		<index>156</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -4325,7 +4353,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>156</index>
+		<index>157</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -4353,7 +4381,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>157</index>
+		<index>158</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<formatIndex>6</formatIndex>
@@ -4371,7 +4399,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>158</index>
+		<index>159</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -4393,7 +4421,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>159</index>
+		<index>160</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -4421,7 +4449,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>160</index>
+		<index>161</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -4449,7 +4477,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>161</index>
+		<index>162</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -4477,7 +4505,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>162</index>
+		<index>163</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -4505,7 +4533,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>163</index>
+		<index>164</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<formatIndex>6</formatIndex>
@@ -4523,7 +4551,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>164</index>
+		<index>165</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -4545,7 +4573,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>165</index>
+		<index>166</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -4573,7 +4601,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>166</index>
+		<index>167</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -4601,7 +4629,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>167</index>
+		<index>168</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -4629,7 +4657,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>168</index>
+		<index>169</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -4657,7 +4685,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>169</index>
+		<index>170</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -4685,7 +4713,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>170</index>
+		<index>171</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -4713,7 +4741,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>171</index>
+		<index>172</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -4741,7 +4769,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>172</index>
+		<index>173</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -4769,7 +4797,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>173</index>
+		<index>174</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -4797,7 +4825,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>174</index>
+		<index>175</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -4825,7 +4853,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>175</index>
+		<index>176</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -4853,7 +4881,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>176</index>
+		<index>177</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -4881,7 +4909,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>177</index>
+		<index>178</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -4909,7 +4937,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>178</index>
+		<index>179</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<formatIndex>6</formatIndex>
@@ -4927,7 +4955,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>179</index>
+		<index>180</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -4949,7 +4977,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>180</index>
+		<index>181</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -4977,7 +5005,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>181</index>
+		<index>182</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<formatIndex>6</formatIndex>
@@ -4995,7 +5023,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>182</index>
+		<index>183</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5017,7 +5045,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>183</index>
+		<index>184</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5045,7 +5073,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>184</index>
+		<index>185</index>
 		<row>
 			<columnsID>35f9beee-9c29-41f6-8de1-6bfeadc738a4</columnsID>
 			<formatIndex>15</formatIndex>
@@ -5068,7 +5096,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>185</index>
+		<index>186</index>
 		<row>
 			<columnsID>35f9beee-9c29-41f6-8de1-6bfeadc738a4</columnsID>
 			<formatIndex>18</formatIndex>
@@ -5091,7 +5119,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>186</index>
+		<index>187</index>
 		<row>
 			<columnsID>35f9beee-9c29-41f6-8de1-6bfeadc738a4</columnsID>
 			<formatIndex>18</formatIndex>
@@ -5120,7 +5148,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>187</index>
+		<index>188</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<formatIndex>26</formatIndex>
@@ -5143,7 +5171,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>188</index>
+		<index>189</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5166,7 +5194,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>189</index>
+		<index>190</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5194,7 +5222,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>190</index>
+		<index>191</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5222,7 +5250,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>191</index>
+		<index>192</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<formatIndex>6</formatIndex>
@@ -5240,7 +5268,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>192</index>
+		<index>193</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5262,7 +5290,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>193</index>
+		<index>194</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5290,7 +5318,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>194</index>
+		<index>195</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5318,7 +5346,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>195</index>
+		<index>196</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5346,7 +5374,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>196</index>
+		<index>197</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5374,7 +5402,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>197</index>
+		<index>198</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5402,7 +5430,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>198</index>
+		<index>199</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5430,7 +5458,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>199</index>
+		<index>200</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5458,7 +5486,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>200</index>
+		<index>201</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5486,7 +5514,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>201</index>
+		<index>202</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<formatIndex>6</formatIndex>
@@ -5504,7 +5532,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>202</index>
+		<index>203</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5526,7 +5554,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>203</index>
+		<index>204</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5554,7 +5582,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>204</index>
+		<index>205</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5582,7 +5610,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>205</index>
+		<index>206</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<formatIndex>6</formatIndex>
@@ -5600,7 +5628,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>206</index>
+		<index>207</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5622,7 +5650,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>207</index>
+		<index>208</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5650,7 +5678,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>208</index>
+		<index>209</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5678,7 +5706,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>209</index>
+		<index>210</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5706,7 +5734,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>210</index>
+		<index>211</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5734,7 +5762,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>211</index>
+		<index>212</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5762,7 +5790,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>212</index>
+		<index>213</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5790,7 +5818,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>213</index>
+		<index>214</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5818,7 +5846,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>214</index>
+		<index>215</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5846,7 +5874,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>215</index>
+		<index>216</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5874,7 +5902,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>216</index>
+		<index>217</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5902,7 +5930,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>217</index>
+		<index>218</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5930,7 +5958,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>218</index>
+		<index>219</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5958,7 +5986,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>219</index>
+		<index>220</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -5986,7 +6014,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>220</index>
+		<index>221</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6014,7 +6042,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>221</index>
+		<index>222</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6042,7 +6070,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>222</index>
+		<index>223</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6070,7 +6098,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>223</index>
+		<index>224</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6098,7 +6126,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>224</index>
+		<index>225</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6126,7 +6154,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>225</index>
+		<index>226</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6154,7 +6182,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>226</index>
+		<index>227</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6182,7 +6210,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>227</index>
+		<index>228</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6210,7 +6238,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>228</index>
+		<index>229</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6238,7 +6266,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>229</index>
+		<index>230</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6266,7 +6294,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>230</index>
+		<index>231</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6294,7 +6322,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>231</index>
+		<index>232</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6322,7 +6350,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>232</index>
+		<index>233</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6350,7 +6378,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>233</index>
+		<index>234</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6378,7 +6406,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>234</index>
+		<index>235</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6406,7 +6434,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>235</index>
+		<index>236</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6434,7 +6462,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>236</index>
+		<index>237</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6462,7 +6490,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>237</index>
+		<index>238</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6490,7 +6518,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>238</index>
+		<index>239</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6518,7 +6546,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>239</index>
+		<index>240</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6546,7 +6574,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>240</index>
+		<index>241</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6574,7 +6602,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>241</index>
+		<index>242</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6602,7 +6630,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>242</index>
+		<index>243</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6630,7 +6658,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>243</index>
+		<index>244</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6658,7 +6686,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>244</index>
+		<index>245</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6686,7 +6714,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>245</index>
+		<index>246</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<formatIndex>26</formatIndex>
@@ -6709,7 +6737,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>246</index>
+		<index>247</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6732,7 +6760,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>247</index>
+		<index>248</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6760,7 +6788,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>248</index>
+		<index>249</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6788,7 +6816,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>249</index>
+		<index>250</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<formatIndex>6</formatIndex>
@@ -6806,7 +6834,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>250</index>
+		<index>251</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6828,7 +6856,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>251</index>
+		<index>252</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6856,7 +6884,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>252</index>
+		<index>253</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6884,7 +6912,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>253</index>
+		<index>254</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6912,7 +6940,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>254</index>
+		<index>255</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<formatIndex>6</formatIndex>
@@ -6930,7 +6958,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>255</index>
+		<index>256</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6952,7 +6980,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>256</index>
+		<index>257</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -6980,7 +7008,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>257</index>
+		<index>258</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7008,7 +7036,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>258</index>
+		<index>259</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7036,7 +7064,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>259</index>
+		<index>260</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<formatIndex>26</formatIndex>
@@ -7059,7 +7087,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>260</index>
+		<index>261</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7082,7 +7110,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>261</index>
+		<index>262</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7110,7 +7138,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>262</index>
+		<index>263</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7138,7 +7166,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>263</index>
+		<index>264</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<formatIndex>6</formatIndex>
@@ -7156,7 +7184,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>264</index>
+		<index>265</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7178,7 +7206,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>265</index>
+		<index>266</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7206,7 +7234,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>266</index>
+		<index>267</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7234,7 +7262,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>267</index>
+		<index>268</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7262,7 +7290,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>268</index>
+		<index>269</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7290,7 +7318,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>269</index>
+		<index>270</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<formatIndex>6</formatIndex>
@@ -7308,7 +7336,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>270</index>
+		<index>271</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7330,7 +7358,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>271</index>
+		<index>272</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7358,7 +7386,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>272</index>
+		<index>273</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<formatIndex>6</formatIndex>
@@ -7376,7 +7404,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>273</index>
+		<index>274</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7398,7 +7426,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>274</index>
+		<index>275</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7426,7 +7454,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>275</index>
+		<index>276</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<formatIndex>6</formatIndex>
@@ -7444,7 +7472,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>276</index>
+		<index>277</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7466,7 +7494,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>277</index>
+		<index>278</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7494,7 +7522,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>278</index>
+		<index>279</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<formatIndex>6</formatIndex>
@@ -7512,7 +7540,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>279</index>
+		<index>280</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7534,7 +7562,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>280</index>
+		<index>281</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7562,7 +7590,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>281</index>
+		<index>282</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7590,7 +7618,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>282</index>
+		<index>283</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<formatIndex>6</formatIndex>
@@ -7608,7 +7636,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>283</index>
+		<index>284</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7630,7 +7658,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>284</index>
+		<index>285</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7658,7 +7686,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>285</index>
+		<index>286</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<formatIndex>26</formatIndex>
@@ -7681,7 +7709,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>286</index>
+		<index>287</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7704,7 +7732,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>287</index>
+		<index>288</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7732,7 +7760,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>288</index>
+		<index>289</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7760,7 +7788,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>289</index>
+		<index>290</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<formatIndex>6</formatIndex>
@@ -7778,7 +7806,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>290</index>
+		<index>291</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7800,7 +7828,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>291</index>
+		<index>292</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7828,7 +7856,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>292</index>
+		<index>293</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7856,7 +7884,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>293</index>
+		<index>294</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7884,7 +7912,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>294</index>
+		<index>295</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7912,7 +7940,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>295</index>
+		<index>296</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7940,7 +7968,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>296</index>
+		<index>297</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7968,7 +7996,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>297</index>
+		<index>298</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -7996,7 +8024,7 @@
 		</row>
 	</rowsItem>
 	<rowsItem>
-		<index>298</index>
+		<index>299</index>
 		<row>
 			<columnsID>06c4b3fe-e122-456a-a9c2-e28a48eeb1c0</columnsID>
 			<c>
@@ -8043,9 +8071,9 @@
 	</rightFooter>
 	<templateMode>true</templateMode>
 	<defaultFormatIndex>27</defaultFormatIndex>
-	<height>299</height>
+	<height>300</height>
 	<vgLevels>1</vgLevels>
-	<vgRows>299</vgRows>
+	<vgRows>300</vgRows>
 	<vg>
 		<b>1</b>
 		<e>7</e>
@@ -8080,91 +8108,91 @@
 	</vg>
 	<vg>
 		<b>124</b>
-		<e>156</e>
+		<e>157</e>
 	</vg>
 	<vg>
-		<b>158</b>
-		<e>162</e>
+		<b>159</b>
+		<e>163</e>
 	</vg>
 	<vg>
-		<b>164</b>
-		<e>177</e>
+		<b>165</b>
+		<e>178</e>
 	</vg>
 	<vg>
-		<b>179</b>
-		<e>180</e>
+		<b>180</b>
+		<e>181</e>
 	</vg>
 	<vg>
-		<b>182</b>
-		<e>183</e>
+		<b>183</b>
+		<e>184</e>
 	</vg>
 	<vg>
-		<b>185</b>
-		<e>186</e>
+		<b>186</b>
+		<e>187</e>
 	</vg>
 	<vg>
-		<b>188</b>
-		<e>190</e>
+		<b>189</b>
+		<e>191</e>
 	</vg>
 	<vg>
-		<b>192</b>
-		<e>200</e>
+		<b>193</b>
+		<e>201</e>
 	</vg>
 	<vg>
-		<b>202</b>
-		<e>204</e>
+		<b>203</b>
+		<e>205</e>
 	</vg>
 	<vg>
-		<b>206</b>
-		<e>244</e>
+		<b>207</b>
+		<e>245</e>
 	</vg>
 	<vg>
-		<b>246</b>
-		<e>248</e>
+		<b>247</b>
+		<e>249</e>
 	</vg>
 	<vg>
-		<b>250</b>
-		<e>253</e>
+		<b>251</b>
+		<e>254</e>
 	</vg>
 	<vg>
-		<b>255</b>
-		<e>258</e>
+		<b>256</b>
+		<e>259</e>
 	</vg>
 	<vg>
-		<b>260</b>
-		<e>262</e>
+		<b>261</b>
+		<e>263</e>
 	</vg>
 	<vg>
-		<b>264</b>
-		<e>268</e>
+		<b>265</b>
+		<e>269</e>
 	</vg>
 	<vg>
-		<b>270</b>
-		<e>271</e>
+		<b>271</b>
+		<e>272</e>
 	</vg>
 	<vg>
-		<b>273</b>
-		<e>274</e>
+		<b>274</b>
+		<e>275</e>
 	</vg>
 	<vg>
-		<b>276</b>
-		<e>277</e>
+		<b>277</b>
+		<e>278</e>
 	</vg>
 	<vg>
-		<b>279</b>
-		<e>281</e>
+		<b>280</b>
+		<e>282</e>
 	</vg>
 	<vg>
-		<b>283</b>
-		<e>284</e>
+		<b>284</b>
+		<e>285</e>
 	</vg>
 	<vg>
-		<b>286</b>
-		<e>288</e>
+		<b>287</b>
+		<e>289</e>
 	</vg>
 	<vg>
-		<b>290</b>
-		<e>298</e>
+		<b>291</b>
+		<e>299</e>
 	</vg>
 	<merge>
 		<r>0</r>
@@ -8194,8 +8222,8 @@
 		<name>КБК_Р3</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>185</beginRow>
-			<endRow>186</endRow>
+			<beginRow>186</beginRow>
+			<endRow>187</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -8204,8 +8232,8 @@
 		<name>КодыВидаПТ_П1</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>192</beginRow>
-			<endRow>200</endRow>
+			<beginRow>193</beginRow>
+			<endRow>201</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -8214,8 +8242,8 @@
 		<name>КодыВидаПТ_П3</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>270</beginRow>
-			<endRow>271</endRow>
+			<beginRow>271</beginRow>
+			<endRow>272</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -8224,8 +8252,8 @@
 		<name>КодыВидаПТ_П4</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>273</beginRow>
-			<endRow>274</endRow>
+			<beginRow>274</beginRow>
+			<endRow>275</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -8234,8 +8262,8 @@
 		<name>КодыВидаПТ_П5</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>283</beginRow>
-			<endRow>284</endRow>
+			<beginRow>284</beginRow>
+			<endRow>285</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -8254,8 +8282,8 @@
 		<name>КодыВидаПТ_Р3</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>179</beginRow>
-			<endRow>180</endRow>
+			<beginRow>180</beginRow>
+			<endRow>181</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -8264,8 +8292,8 @@
 		<name>КодыПоказателя_П1</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>206</beginRow>
-			<endRow>244</endRow>
+			<beginRow>207</beginRow>
+			<endRow>245</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -8274,8 +8302,8 @@
 		<name>КодыПоказателя_П2_Стр080</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>250</beginRow>
-			<endRow>253</endRow>
+			<beginRow>251</beginRow>
+			<endRow>254</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -8284,8 +8312,8 @@
 		<name>КодыПоказателя_П2_Стр090и100</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>255</beginRow>
-			<endRow>258</endRow>
+			<beginRow>256</beginRow>
+			<endRow>259</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -8294,8 +8322,8 @@
 		<name>КодыПоказателя_П4_Стр020</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>276</beginRow>
-			<endRow>277</endRow>
+			<beginRow>277</beginRow>
+			<endRow>278</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -8304,8 +8332,8 @@
 		<name>КодыПоказателя_П4_Стр070</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>279</beginRow>
-			<endRow>281</endRow>
+			<beginRow>280</beginRow>
+			<endRow>282</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -8314,8 +8342,8 @@
 		<name>КодыПоказателя_П5</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>290</beginRow>
-			<endRow>298</endRow>
+			<beginRow>291</beginRow>
+			<endRow>299</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -8345,7 +8373,7 @@
 		<area>
 			<type>Rows</type>
 			<beginRow>124</beginRow>
-			<endRow>156</endRow>
+			<endRow>157</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -8354,8 +8382,8 @@
 		<name>КодыПоказателя_Р24</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>158</beginRow>
-			<endRow>162</endRow>
+			<beginRow>159</beginRow>
+			<endRow>163</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -8364,8 +8392,8 @@
 		<name>КодыПоказателя_Р25</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>164</beginRow>
-			<endRow>177</endRow>
+			<beginRow>165</beginRow>
+			<endRow>178</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -8374,8 +8402,8 @@
 		<name>КодыПоказателя_Р3</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>182</beginRow>
-			<endRow>183</endRow>
+			<beginRow>183</beginRow>
+			<endRow>184</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -8384,8 +8412,8 @@
 		<name>КодыПоОКЕИ_П1</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>202</beginRow>
-			<endRow>204</endRow>
+			<beginRow>203</beginRow>
+			<endRow>205</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -8414,8 +8442,8 @@
 		<name>ПризнакиДокумента_П2</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>246</beginRow>
-			<endRow>248</endRow>
+			<beginRow>247</beginRow>
+			<endRow>249</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -8424,8 +8452,8 @@
 		<name>ПризнакиОрганизации_П3</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>260</beginRow>
-			<endRow>262</endRow>
+			<beginRow>261</beginRow>
+			<endRow>263</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -8434,8 +8462,8 @@
 		<name>ПризнакиПоказателяДдт_П5</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>286</beginRow>
-			<endRow>288</endRow>
+			<beginRow>287</beginRow>
+			<endRow>289</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -8444,8 +8472,8 @@
 		<name>ПризнакиСвид_П3</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>264</beginRow>
-			<endRow>268</endRow>
+			<beginRow>265</beginRow>
+			<endRow>269</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
@@ -8454,8 +8482,8 @@
 		<name>ПризнакиСЗПК_П1</name>
 		<area>
 			<type>Rows</type>
-			<beginRow>188</beginRow>
-			<endRow>190</endRow>
+			<beginRow>189</beginRow>
+			<endRow>191</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>

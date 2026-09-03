@@ -81,6 +81,13 @@
       <value>Схема выгрузки версии 1.0.3</value>
     </synonym>
   </templates>
+  <templates uuid="9cac6b7b-acce-47e5-8dc4-720ebdeb6e67">
+    <name>СхемаВыгрузки109</name>
+    <synonym>
+      <key>ru</key>
+      <value>Схема выгрузки версии 1.0.9</value>
+    </synonym>
+  </templates>
   <templates uuid="542b04d8-8a6e-4ace-9fea-c8659e2eb1bf">
     <name>ФормаОтчета2023Кв1_Реестр</name>
     <synonym>

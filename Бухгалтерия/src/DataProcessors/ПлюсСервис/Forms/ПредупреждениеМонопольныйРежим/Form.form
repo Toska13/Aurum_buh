@@ -107,6 +107,10 @@
     <event>OnCreateAtServer</event>
     <name>ПриСозданииНаСервере</name>
   </handlers>
+  <handlers>
+    <event>OnClose</event>
+    <name>ПриЗакрытии</name>
+  </handlers>
   <autoTitle>true</autoTitle>
   <autoUrl>true</autoUrl>
   <group>Vertical</group>
@@ -150,15 +154,30 @@
     </edit>
   </attributes>
   <attributes>
-    <name>МонопольныйРежим</name>
+    <name>МонопольныйРежимУстановлен</name>
     <title>
       <key>ru</key>
-      <value>Монопольный режим</value>
+      <value>Монопольный режим установлен</value>
     </title>
     <id>3</id>
     <valueType>
       <types>Boolean</types>
     </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>ДополнительныеПараметры</name>
+    <title>
+      <key>ru</key>
+      <value>Дополнительные параметры</value>
+    </title>
+    <id>5</id>
+    <valueType/>
     <view>
       <common>true</common>
     </view>
@@ -211,6 +230,10 @@
     <valueType>
       <types>Boolean</types>
     </valueType>
+  </parameters>
+  <parameters>
+    <name>ДополнительныеПараметры</name>
+    <valueType/>
   </parameters>
   <commandInterface>
     <navigationPanel/>

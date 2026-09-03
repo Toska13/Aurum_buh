@@ -8,6 +8,7 @@
   <includeHelpInContents>true</includeHelpInContents>
   <includeInCommandInterface>true</includeInCommandInterface>
   <content>Document.ЗаявкаНаОткрытиеЛицевыхСчетовСотрудников</content>
+  <content>4db88f24-1056-4acf-bcc2-ca757e8e2a27</content>
   <content>Document.ПодтверждениеОткрытияЛицевыхСчетовСотрудников</content>
   <content>Document.ПодтверждениеЗачисленияЗарплаты</content>
   <content>DataProcessor.ОбменСБанкамиПоЗарплатнымПроектам</content>

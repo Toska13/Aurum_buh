@@ -230,7 +230,7 @@
     <name>ФормаСписка</name>
     <synonym>
       <key>ru</key>
-      <value>Настройки прямых выплат ФСС по сотрудникам</value>
+      <value>Настройки прямых выплат СФР по сотрудникам</value>
     </synonym>
     <group>NavigationPanelOrdinary</group>
     <representation>Auto</representation>
@@ -242,7 +242,7 @@
     <name>ИспользоватьКартуДляПрямыхВыплатФСС</name>
     <synonym>
       <key>ru</key>
-      <value>Использовать для прямых выплат ФСС</value>
+      <value>Использовать для выплаты пособий СФР</value>
     </synonym>
     <comment>АПК:58 Имя и синоним отображаются в разных контекстах. В контексте регистра может появиться команда с другим именем, но таким же синонимом &quot;Использовать для прямых выплат&quot; - для другого типа объектов, с совершенно другой реализацией.</comment>
     <group>FormCommandBarImportant</group>

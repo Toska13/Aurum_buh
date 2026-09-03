@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="0e1bfdd0-4b11-4cd6-a808-57367daaee09">
+  <producedTypes>
+    <objectType typeId="1dad3888-3799-4720-917e-d7b8261b204f" valueTypeId="37af4309-088b-4b4a-9ca8-3ba67c03007e"/>
+    <managerType typeId="d62c0898-fe48-44c3-86ea-5d5e825ff315" valueTypeId="6cc0af2d-40a3-4123-b976-9f19fb25d02a"/>
+  </producedTypes>
+  <name>РегламентированныйОтчетГОЗФорма2</name>
+  <synonym>
+    <key>ru</key>
+    <value>Форма 2 &quot;Плановая калькуляция затрат&quot;</value>
+  </synonym>
+  <defaultForm>Report.РегламентированныйОтчетГОЗФорма2.Form.ОсновнаяФорма</defaultForm>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <forms uuid="18194833-a1b9-4a93-8e26-7f0d58394f54">
+    <name>ОсновнаяФорма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма 2</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="2ae29ce6-5897-4187-a02b-37a9f6361999">
+    <name>ФормаОтчета2025Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма 2</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="05f9bc29-d1b0-4f47-b3de-f34a71d0ccc4">
+    <name>ФормаОтчета2025Кв1_ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2025 кв1 форма отчета</value>
+    </synonym>
+  </templates>
+  <templates uuid="c666263c-042c-4c83-982f-b33368a9327f">
+    <name>СоставПоказателей2025Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав показателей2025 кв1</value>
+    </synonym>
+  </templates>
+</mdclass:Report>

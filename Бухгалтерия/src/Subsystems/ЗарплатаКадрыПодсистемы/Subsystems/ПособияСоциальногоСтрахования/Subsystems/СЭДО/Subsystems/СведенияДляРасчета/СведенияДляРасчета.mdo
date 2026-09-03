@@ -20,5 +20,7 @@
   <content>InformationRegister.РегистрацииУведомленийОПрекращенииОтпускаПоУходуЗаРебенком</content>
   <content>Document.ДанныеСФРДляРасчетаПособия</content>
   <content>Catalog.ДанныеСФРДляРасчетаПособияПрисоединенныеФайлы</content>
+  <content>Document.УведомлениеОбОтсутствииОтветаСЭДО</content>
+  <content>Catalog.УведомлениеОбОтсутствииОтветаСЭДОПрисоединенныеФайлы</content>
   <parentSubsystem>Subsystem.ЗарплатаКадрыПодсистемы.Subsystem.ПособияСоциальногоСтрахования.Subsystem.СЭДО</parentSubsystem>
 </mdclass:Subsystem>

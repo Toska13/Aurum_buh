@@ -306,6 +306,9 @@
     <extInfo xsi:type="form:UsualGroupExtInfo">
       <showLeftMargin>true</showLeftMargin>
       <united>true</united>
+      <titleDataPath xsi:type="form:DataPath">
+        <segments>10</segments>
+      </titleDataPath>
       <throughAlign>Auto</throughAlign>
       <currentRowUse>Auto</currentRowUse>
     </extInfo>

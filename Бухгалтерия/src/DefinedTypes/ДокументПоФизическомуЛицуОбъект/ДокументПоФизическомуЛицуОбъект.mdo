@@ -39,6 +39,7 @@
     <types>DocumentObject.КадровыйПеревод</types>
     <types>DocumentObject.ОтпускБезСохраненияОплаты</types>
     <types>DocumentObject.ИзмененияСведенийСотрудниковДляВоенкомата</types>
+    <types>DocumentObject.УведомлениеОбОтсутствииОтветаСЭДО</types>
     <types>DocumentObject.РезервыПоОплатеТруда</types>
     <types>DocumentObject.ЗаявлениеВФССОВозмещенииВыплатРодителямДетейИнвалидов</types>
     <types>DocumentObject.ПервоначальнаяПостановкаНаВоинскийУчет</types>

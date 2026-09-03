@@ -1624,7 +1624,7 @@
             <horizontalAlign>Left</horizontalAlign>
           </extInfo>
         </extendedTooltip>
-        <commandName>0</commandName>
+        <commandName>9:c0519548-2a9a-44de-a25e-faf01e089d4d</commandName>
         <representation>Picture</representation>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -1650,7 +1650,7 @@
             <horizontalAlign>Left</horizontalAlign>
           </extInfo>
         </extendedTooltip>
-        <commandName>0</commandName>
+        <commandName>9:44ad3ec9-f3c2-4913-9224-5f9fb6418743</commandName>
         <representation>Picture</representation>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -1715,7 +1715,7 @@
         <id>385</id>
         <title>
           <key>ru</key>
-          <value>Проверить наличие ответов ФСС</value>
+          <value>Проверить наличие ответов</value>
         </title>
         <visible>true</visible>
         <enabled>true</enabled>
@@ -2032,6 +2032,7 @@
     <type>CommandBar</type>
     <extInfo xsi:type="form:CommandBarExtInfo">
       <horizontalAlign>Left</horizontalAlign>
+      <commandSource>9:02023637-7868-4a5f-8576-835a76e0c9ba</commandSource>
     </extInfo>
   </items>
   <items xsi:type="form:FormGroup">
@@ -2079,7 +2080,7 @@
       <id>376</id>
       <title>
         <key>ru</key>
-        <value>Ожидается 5 сообщений ФСС о регистрации сведений о застрахованных лицах</value>
+        <value>Ожидается 5 сообщений о регистрации сведений о застрахованных лицах</value>
       </title>
       <visible>true</visible>
       <enabled>true</enabled>
@@ -2112,7 +2113,7 @@
       <id>381</id>
       <title>
         <key>ru</key>
-        <value>Проверить наличие ответов ФСС</value>
+        <value>Проверить наличие ответов</value>
       </title>
       <visible>true</visible>
       <enabled>true</enabled>

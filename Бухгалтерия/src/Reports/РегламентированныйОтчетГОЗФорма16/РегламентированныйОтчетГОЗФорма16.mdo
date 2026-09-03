@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="227793bd-7393-4edd-99dd-38d04a1c35b0">
+  <producedTypes>
+    <objectType typeId="3214a007-af06-4dd7-940c-d4ec8d56f09e" valueTypeId="cb6e8e1c-fb28-41a8-82c2-0fd3ed4ef171"/>
+    <managerType typeId="62331bb0-b712-476d-95dc-2e3f212480c9" valueTypeId="94566e83-e79f-4d95-9727-fe388b812fa9"/>
+  </producedTypes>
+  <name>РегламентированныйОтчетГОЗФорма16</name>
+  <synonym>
+    <key>ru</key>
+    <value>Форма 16 &quot;Расшифровка затрат на специальную технологическую оснастку&quot;</value>
+  </synonym>
+  <defaultForm>Report.РегламентированныйОтчетГОЗФорма16.Form.ОсновнаяФорма</defaultForm>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <forms uuid="b53dfa53-a7d1-44ac-af1b-a00240d48f4a">
+    <name>ОсновнаяФорма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма 16</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="f0e81606-3bd1-41dd-9af6-f5f070a245fb">
+    <name>ФормаОтчета2025Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма 16</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="8663bc1c-aa77-405c-b3e1-14c4799cb149">
+    <name>ФормаОтчета2025Кв1_ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2025 кв1 форма отчета</value>
+    </synonym>
+  </templates>
+  <templates uuid="471a8697-b4ec-462a-8315-6d80725c4c7a">
+    <name>СоставПоказателей2025Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав показателей2025 кв1</value>
+    </synonym>
+  </templates>
+</mdclass:Report>

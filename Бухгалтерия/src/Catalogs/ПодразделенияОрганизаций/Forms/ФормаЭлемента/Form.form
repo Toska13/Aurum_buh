@@ -3032,7 +3032,7 @@
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:a98a5a14-607a-4136-9558-830956d404c8</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
@@ -3074,17 +3074,17 @@
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:2a61ef12-d3f2-4da5-999b-3f1388421bd7</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>4:23ba043a-b2e0-47ed-8661-4396e5f894e2</command>
         <group>FormNavigationPanelGoTo</group>
         <index>0</index>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>5:23ba043a-b2e0-47ed-8661-4396e5f894e2</command>
         <group>FormNavigationPanelGoTo</group>
         <index>2</index>
         <userVisible/>

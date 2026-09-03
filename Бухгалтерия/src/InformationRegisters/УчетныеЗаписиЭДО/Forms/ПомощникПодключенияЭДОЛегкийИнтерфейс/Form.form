@@ -1449,7 +1449,7 @@
       </items>
       <items xsi:type="form:FormField">
         <name>ВидОрганизацииДляПодключения</name>
-        <id>636</id>
+        <id>751</id>
         <visible>true</visible>
         <enabled>true</enabled>
         <userVisible>
@@ -1465,7 +1465,7 @@
         </handlers>
         <extendedTooltip>
           <name>ВидОрганизацииДляПодключенияРасширеннаяПодсказка</name>
-          <id>638</id>
+          <id>755</id>
           <type>Label</type>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
@@ -1475,7 +1475,7 @@
         </extendedTooltip>
         <contextMenu>
           <name>ВидОрганизацииДляПодключенияКонтекстноеМеню</name>
-          <id>637</id>
+          <id>754</id>
           <autoFill>true</autoFill>
         </contextMenu>
         <type>RadioButtonField</type>
@@ -1640,7 +1640,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>Label</type>
-            <width>10</width>
+            <width>11</width>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
             <extInfo xsi:type="form:LabelDecorationExtInfo">
@@ -1801,7 +1801,7 @@
                 <autoFill>true</autoFill>
               </contextMenu>
               <type>Label</type>
-              <width>10</width>
+              <width>11</width>
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
               <extInfo xsi:type="form:LabelDecorationExtInfo">
@@ -2032,7 +2032,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>Label</type>
-            <width>10</width>
+            <width>11</width>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
             <extInfo xsi:type="form:LabelDecorationExtInfo">
@@ -2145,7 +2145,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>Label</type>
-            <width>10</width>
+            <width>11</width>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
             <extInfo xsi:type="form:LabelDecorationExtInfo">
@@ -2262,7 +2262,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>Label</type>
-            <width>10</width>
+            <width>11</width>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
             <extInfo xsi:type="form:LabelDecorationExtInfo">
@@ -2380,7 +2380,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>Label</type>
-            <width>10</width>
+            <width>11</width>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
             <extInfo xsi:type="form:LabelDecorationExtInfo">
@@ -2499,7 +2499,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>Label</type>
-            <width>10</width>
+            <width>11</width>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
             <extInfo xsi:type="form:LabelDecorationExtInfo">
@@ -2617,7 +2617,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>Label</type>
-            <width>10</width>
+            <width>11</width>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
             <extInfo xsi:type="form:LabelDecorationExtInfo">
@@ -2740,7 +2740,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>Label</type>
-            <width>10</width>
+            <width>11</width>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
             <extInfo xsi:type="form:LabelDecorationExtInfo">
@@ -2862,7 +2862,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>Label</type>
-            <width>10</width>
+            <width>11</width>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
             <extInfo xsi:type="form:LabelDecorationExtInfo">
@@ -2987,7 +2987,7 @@
             </userVisible>
             <extendedTooltip>
               <name>ДекорацияЗаголовокОператорЭДОРасширеннаяПодсказка</name>
-              <id>633</id>
+              <id>757</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
@@ -3001,7 +3001,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>Label</type>
-            <width>10</width>
+            <width>11</width>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
             <extInfo xsi:type="form:LabelDecorationExtInfo">
@@ -3120,7 +3120,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>Label</type>
-            <width>10</width>
+            <width>11</width>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
             <extInfo xsi:type="form:LabelDecorationExtInfo">
@@ -3232,7 +3232,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>Label</type>
-            <width>10</width>
+            <width>11</width>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
             <extInfo xsi:type="form:LabelDecorationExtInfo">
@@ -3348,7 +3348,7 @@
               <autoFill>true</autoFill>
             </contextMenu>
             <type>Label</type>
-            <width>10</width>
+            <width>11</width>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
             <extInfo xsi:type="form:LabelDecorationExtInfo">
@@ -3511,21 +3511,56 @@
         <items xsi:type="form:FormGroup">
           <name>ГруппаНазначение</name>
           <id>612</id>
-          <items xsi:type="form:Decoration">
-            <name>ДекорацияНазначение</name>
-            <id>614</id>
-            <title>
-              <key>ru</key>
-              <value>Назначение учетной записи:</value>
-            </title>
+          <items xsi:type="form:FormGroup">
+            <name>ГруппаСвойстваУчетнойЗаписи</name>
+            <id>633</id>
+            <items xsi:type="form:Decoration">
+              <name>ДекорацияНазначение</name>
+              <id>614</id>
+              <title>
+                <key>ru</key>
+                <value>Назначение учетной записи:</value>
+              </title>
+              <visible>true</visible>
+              <enabled>true</enabled>
+              <userVisible>
+                <common>true</common>
+              </userVisible>
+              <extendedTooltip>
+                <name>ДекорацияНазначениеРасширеннаяПодсказка</name>
+                <id>616</id>
+                <type>Label</type>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </extendedTooltip>
+              <contextMenu>
+                <name>ДекорацияНазначениеКонтекстноеМеню</name>
+                <id>615</id>
+                <autoFill>true</autoFill>
+              </contextMenu>
+              <type>Label</type>
+              <width>11</width>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </items>
             <visible>true</visible>
             <enabled>true</enabled>
             <userVisible>
               <common>true</common>
             </userVisible>
+            <title>
+              <key>ru</key>
+              <value>Группа свойства учетной записи</value>
+            </title>
             <extendedTooltip>
-              <name>ДекорацияНазначениеРасширеннаяПодсказка</name>
-              <id>616</id>
+              <name>ГруппаСвойстваУчетнойЗаписиРасширеннаяПодсказка</name>
+              <id>634</id>
               <type>Label</type>
               <autoMaxWidth>true</autoMaxWidth>
               <autoMaxHeight>true</autoMaxHeight>
@@ -3533,17 +3568,14 @@
                 <horizontalAlign>Left</horizontalAlign>
               </extInfo>
             </extendedTooltip>
-            <contextMenu>
-              <name>ДекорацияНазначениеКонтекстноеМеню</name>
-              <id>615</id>
-              <autoFill>true</autoFill>
-            </contextMenu>
-            <type>Label</type>
-            <width>10</width>
-            <autoMaxWidth>true</autoMaxWidth>
-            <autoMaxHeight>true</autoMaxHeight>
-            <extInfo xsi:type="form:LabelDecorationExtInfo">
-              <horizontalAlign>Left</horizontalAlign>
+            <type>UsualGroup</type>
+            <extInfo xsi:type="form:UsualGroupExtInfo">
+              <group>Vertical</group>
+              <behavior>Auto</behavior>
+              <showLeftMargin>true</showLeftMargin>
+              <united>true</united>
+              <throughAlign>Auto</throughAlign>
+              <currentRowUse>Auto</currentRowUse>
             </extInfo>
           </items>
           <items xsi:type="form:FormGroup">
@@ -3674,6 +3706,122 @@
           <extendedTooltip>
             <name>ГруппаНазначениеРасширеннаяПодсказка</name>
             <id>613</id>
+            <type>Label</type>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </extendedTooltip>
+          <type>UsualGroup</type>
+          <extInfo xsi:type="form:UsualGroupExtInfo">
+            <group>AlwaysHorizontal</group>
+            <behavior>Auto</behavior>
+            <showLeftMargin>true</showLeftMargin>
+            <united>true</united>
+            <throughAlign>Auto</throughAlign>
+            <currentRowUse>Auto</currentRowUse>
+          </extInfo>
+        </items>
+        <items xsi:type="form:FormGroup">
+          <name>ГруппаКодыДокументов</name>
+          <id>764</id>
+          <items xsi:type="form:Decoration">
+            <name>ДекорацияДляДокументов</name>
+            <id>761</id>
+            <title>
+              <key>ru</key>
+              <value>Для документов:</value>
+            </title>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <extendedTooltip>
+              <name>ДекорацияДляДокументовРасширеннаяПодсказка</name>
+              <id>763</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <contextMenu>
+              <name>ДекорацияДляДокументовКонтекстноеМеню</name>
+              <id>762</id>
+              <autoFill>true</autoFill>
+            </contextMenu>
+            <type>Label</type>
+            <width>11</width>
+            <autoMaxWidth>true</autoMaxWidth>
+            <autoMaxHeight>true</autoMaxHeight>
+            <extInfo xsi:type="form:LabelDecorationExtInfo">
+              <horizontalAlign>Left</horizontalAlign>
+            </extInfo>
+          </items>
+          <items xsi:type="form:FormField">
+            <name>ПолеНаименованиеТиповДокументов</name>
+            <id>758</id>
+            <title>
+              <key>ru</key>
+              <value>Для документов</value>
+            </title>
+            <visible>true</visible>
+            <enabled>true</enabled>
+            <userVisible>
+              <common>true</common>
+            </userVisible>
+            <dataPath xsi:type="form:DataPath">
+              <segments>НаименованиеТиповДокументов</segments>
+            </dataPath>
+            <titleLocation>None</titleLocation>
+            <extendedTooltip>
+              <name>ПолеНаименованиеТиповДокументовРасширеннаяПодсказка</name>
+              <id>760</id>
+              <type>Label</type>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <extInfo xsi:type="form:LabelDecorationExtInfo">
+                <horizontalAlign>Left</horizontalAlign>
+              </extInfo>
+            </extendedTooltip>
+            <contextMenu>
+              <name>ПолеНаименованиеТиповДокументовКонтекстноеМеню</name>
+              <id>759</id>
+              <autoFill>true</autoFill>
+            </contextMenu>
+            <type>InputField</type>
+            <editMode>Enter</editMode>
+            <showInHeader>true</showInHeader>
+            <headerHorizontalAlign>Left</headerHorizontalAlign>
+            <showInFooter>true</showInFooter>
+            <extInfo xsi:type="form:InputFieldExtInfo">
+              <handlers>
+                <event>StartChoice</event>
+                <name>НаименованиеТиповДокументовНачалоВыбора</name>
+              </handlers>
+              <autoMaxWidth>true</autoMaxWidth>
+              <autoMaxHeight>true</autoMaxHeight>
+              <wrap>true</wrap>
+              <choiceButton>true</choiceButton>
+              <chooseType>true</chooseType>
+              <typeDomainEnabled>true</typeDomainEnabled>
+            </extInfo>
+          </items>
+          <visible>true</visible>
+          <enabled>true</enabled>
+          <userVisible>
+            <common>true</common>
+          </userVisible>
+          <title>
+            <key>ru</key>
+            <value>Группа коды документов</value>
+          </title>
+          <extendedTooltip>
+            <name>ГруппаКодыДокументовРасширеннаяПодсказка</name>
+            <id>765</id>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
@@ -5644,7 +5792,7 @@
     </items>
     <items xsi:type="form:FormGroup">
       <name>ГруппаУсловияИспользования</name>
-      <id>639</id>
+      <id>750</id>
       <items xsi:type="form:FormField">
         <name>СоглашаюсьСУсловиямиИспользования</name>
         <id>641</id>
@@ -5729,7 +5877,7 @@
       </title>
       <extendedTooltip>
         <name>ГруппаУсловияИспользованияРасширеннаяПодсказка</name>
-        <id>640</id>
+        <id>752</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -5779,7 +5927,7 @@
       </items>
       <items xsi:type="form:Button">
         <name>Далее</name>
-        <id>634</id>
+        <id>753</id>
         <visible>true</visible>
         <enabled>true</enabled>
         <userVisible>
@@ -5787,7 +5935,7 @@
         </userVisible>
         <extendedTooltip>
           <name>ДалееРасширеннаяПодсказка</name>
-          <id>635</id>
+          <id>756</id>
           <type>Label</type>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
@@ -7208,6 +7356,78 @@
     </edit>
   </attributes>
   <attributes>
+    <name>КодыТиповДокументов</name>
+    <title>
+      <key>ru</key>
+      <value>Коды типов документов</value>
+    </title>
+    <id>154</id>
+    <valueType>
+      <types>ValueTable</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+    <columns>
+      <name>Используется</name>
+      <title>
+        <key>ru</key>
+        <value>Используется</value>
+      </title>
+      <id>155</id>
+      <valueType>
+        <types>Boolean</types>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
+    <columns>
+      <name>Наименование</name>
+      <title>
+        <key>ru</key>
+        <value>Наименование</value>
+      </title>
+      <id>156</id>
+      <valueType>
+        <types>String</types>
+        <stringQualifiers/>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
+    <columns>
+      <name>Код</name>
+      <title>
+        <key>ru</key>
+        <value>Код</value>
+      </title>
+      <id>157</id>
+      <valueType>
+        <types>String</types>
+        <stringQualifiers>
+          <length>4</length>
+        </stringQualifiers>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
+  </attributes>
+  <attributes>
     <name>АдресОрганизации</name>
     <title>
       <key>ru</key>
@@ -7333,12 +7553,47 @@
       <key>ru</key>
       <value>Должность по сертификату</value>
     </title>
-    <id>154</id>
+    <id>158</id>
     <valueType>
       <types>String</types>
       <stringQualifiers>
         <length>100</length>
       </stringQualifiers>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>ТипыДокументовВыбраны</name>
+    <title>
+      <key>ru</key>
+      <value>Типы документов выбраны</value>
+    </title>
+    <id>159</id>
+    <valueType>
+      <types>Boolean</types>
+    </valueType>
+    <view>
+      <common>true</common>
+    </view>
+    <edit>
+      <common>true</common>
+    </edit>
+  </attributes>
+  <attributes>
+    <name>НаименованиеТиповДокументов</name>
+    <title>
+      <key>ru</key>
+      <value>Наименование типов документов</value>
+    </title>
+    <id>160</id>
+    <valueType>
+      <types>String</types>
+      <stringQualifiers/>
     </valueType>
     <view>
       <common>true</common>

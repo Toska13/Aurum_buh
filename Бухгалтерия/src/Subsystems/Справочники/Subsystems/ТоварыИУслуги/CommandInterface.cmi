@@ -18,11 +18,19 @@
       <visible/>
     </visibilityFragments>
     <visibilityFragments>
+      <command>0:c50c382a-c55f-4f88-93be-faf99358acb8</command>
+      <visible/>
+    </visibilityFragments>
+    <visibilityFragments>
       <command>Catalog.НомераГТД.StandardCommand.OpenList</command>
       <visible/>
     </visibilityFragments>
     <visibilityFragments>
       <command>Catalog.СтраныМира.StandardCommand.OpenList</command>
+      <visible/>
+    </visibilityFragments>
+    <visibilityFragments>
+      <command>0:ee3d40a8-0651-4b3b-8523-008d5b4d46d6</command>
       <visible/>
     </visibilityFragments>
     <visibilityFragments>
@@ -38,8 +46,10 @@
       <commands>InformationRegister.СчетаУчетаНоменклатуры.StandardCommand.OpenList</commands>
       <commands>Catalog.ТипыЦенНоменклатуры.StandardCommand.OpenList</commands>
       <commands>Catalog.Склады.StandardCommand.OpenList</commands>
+      <commands>0:c50c382a-c55f-4f88-93be-faf99358acb8</commands>
       <commands>Catalog.НомераГТД.StandardCommand.OpenList</commands>
       <commands>Catalog.СтраныМира.StandardCommand.OpenList</commands>
+      <commands>0:ee3d40a8-0651-4b3b-8523-008d5b4d46d6</commands>
       <commands>InformationRegister.СведенияОбАлкогольнойПродукции.StandardCommand.OpenList</commands>
     </orderFragments>
   </commandsOrder>

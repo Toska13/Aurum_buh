@@ -79,6 +79,111 @@
     <dataHistory>Use</dataHistory>
     <fillValue xsi:type="core:UndefinedValue"/>
   </resources>
+  <resources uuid="ca1f7f6f-64ea-4871-81d3-ace98ef5c32e">
+    <name>ОтображатьРазделАУСНПоТекущимЗадачам</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отображать раздел АУСН по текущим задачам</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="5af0557d-5130-4cf8-9daa-dbbee724987e">
+    <name>ОтображатьРазделУСНПоТекущимЗадачам</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отображать раздел УСН по текущим задачам</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="1ed9a431-2265-4b10-9528-fa8bd54388a2">
+    <name>ОтображатьРазделПСНПоТекущимЗадачам</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отображать раздел ПСН по текущим задачам</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="f0e6acfc-49cd-473e-b717-d1d8aeaae9b2">
+    <name>ОтображатьРазделНДФЛИППоТекущимЗадачам</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отображать раздел НДФЛ ИП по текущим задачам</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="36a3ce07-e7ec-4b69-ae99-d0bd72d67776">
+    <name>ОтображатьРазделНПДПоТекущимЗадачам</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отображать раздел НПД по текущим задачам</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="9700c2cc-b993-40d7-bef1-1ff08eea2c9f">
+    <name>ОтображатьРазделНДСПоТекущимЗадачам</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отображать раздел НДС по текущим задачам</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="b0cf7a37-3053-4cda-8c56-986289c7908a">
+    <name>ОтображатьРазделПрибыльПоТекущимЗадачам</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отображать раздел Прибыль по текущим задачам</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
   <dimensions uuid="50b205b6-1783-4851-908c-453ba8099e75">
     <name>Организация</name>
     <synonym>

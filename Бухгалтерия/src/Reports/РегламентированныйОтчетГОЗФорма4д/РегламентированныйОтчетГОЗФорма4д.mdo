@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="11746e8c-82f5-4e7c-a2e3-1b14b83d7453">
+  <producedTypes>
+    <objectType typeId="65e4ddc2-83b9-4a26-8f6c-247961fb9ad7" valueTypeId="a580a07b-4e6e-47f0-ad80-d2a37124cca3"/>
+    <managerType typeId="f7d79104-3976-4156-921d-d9b7353d8efd" valueTypeId="f6d2c654-7b47-494f-a2b4-cddd1a65d855"/>
+  </producedTypes>
+  <name>РегламентированныйОтчетГОЗФорма4д</name>
+  <synonym>
+    <key>ru</key>
+    <value>Форма 4д &quot;Расшифровка затрат на приобретение сырья, материалов и вспомогательных материалов&quot;</value>
+  </synonym>
+  <defaultForm>Report.РегламентированныйОтчетГОЗФорма4д.Form.ОсновнаяФорма</defaultForm>
+  <includeHelpInContents>true</includeHelpInContents>
+  <help>
+    <pages>
+      <lang>ru</lang>
+    </pages>
+  </help>
+  <forms uuid="ec1af638-9ff4-41f9-882d-0a631ac03daa">
+    <name>ОсновнаяФорма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма 4д</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <forms uuid="0a011a51-8b61-4ebb-985c-14ad9f90dac5">
+    <name>ФормаОтчета2025Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма 4д</value>
+    </synonym>
+    <help>
+      <pages>
+        <lang>ru</lang>
+      </pages>
+    </help>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <templates uuid="23cb4dde-5bd5-4e50-9cc4-d9ad98228d4a">
+    <name>ФормаОтчета2025Кв1_ФормаОтчета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма отчета2025 кв1 форма отчета</value>
+    </synonym>
+  </templates>
+  <templates uuid="7fecd545-fc07-47a2-aa6c-35ba8bfb8369">
+    <name>СоставПоказателей2025Кв1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состав показателей2025 кв1</value>
+    </synonym>
+  </templates>
+</mdclass:Report>

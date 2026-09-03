@@ -777,4 +777,39 @@
       <value>Отправлен документ по черновику</value>
     </synonym>
   </enumValues>
+  <enumValues uuid="507e983d-ab96-41fe-adc0-0bac22745f12">
+    <name>ЭПЭ_Титул1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Информация заказчика</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="846fecab-d830-4a51-a0d1-0dfb8bc361e9">
+    <name>ЭПЭ_Титул2</name>
+    <synonym>
+      <key>ru</key>
+      <value>Информация экспедитора</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3597357e-a9cd-4957-870e-6399827cb5ab">
+    <name>ЭПЭ_Титул3</name>
+    <synonym>
+      <key>ru</key>
+      <value>Информация заказчика об отзыве</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d8aa96a3-3d1d-4b13-aada-e64edbce03c2">
+    <name>ЭЭР_Титул1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Информация экспедитора</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="34db1116-b335-44e3-be9f-abe2b806d86f">
+    <name>ЭСР_Титул1</name>
+    <synonym>
+      <key>ru</key>
+      <value>Информация экспедитора</value>
+    </synonym>
+  </enumValues>
 </mdclass:Enum>

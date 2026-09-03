@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="a589f4f8-8f59-48a1-ad00-b73089aade7b">
+  <name>ОтображатьРазделНДФЛИППоТекущимЗадачам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать раздел НДФЛ ИП в налогах</value>
+  </synonym>
+  <location>InformationRegister.ИспользованиеФункциональностиПоОрганизациям.Resource.ОтображатьРазделНДФЛИППоТекущимЗадачам</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>DataProcessor.ПанелиПростойИнтерфейс.Command.НалогиНДФЛИП</content>
+</mdclass:FunctionalOption>

@@ -3994,7 +3994,7 @@
   <commandInterface>
     <navigationPanel>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:45235ca2-c901-42b8-b27f-6510fe95376d</command>
         <group>FormNavigationPanelGoTo</group>
         <index>0</index>
         <userVisible/>

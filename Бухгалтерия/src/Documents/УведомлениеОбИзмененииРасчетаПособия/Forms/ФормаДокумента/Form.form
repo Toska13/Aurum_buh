@@ -4,23 +4,19 @@
     <name>ГруппаОрганизация</name>
     <id>90</id>
     <items xsi:type="form:FormField">
-      <name>Страхователь</name>
-      <id>13</id>
+      <name>Организация</name>
+      <id>214</id>
       <visible>true</visible>
       <enabled>true</enabled>
       <userVisible>
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>Объект.Страхователь</segments>
+        <segments>Объект.Организация</segments>
       </dataPath>
-      <handlers>
-        <event>OnChange</event>
-        <name>СтраховательПриИзменении</name>
-      </handlers>
       <extendedTooltip>
-        <name>СтраховательРасширеннаяПодсказка</name>
-        <id>15</id>
+        <name>ОрганизацияРасширеннаяПодсказка</name>
+        <id>216</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -29,21 +25,21 @@
         </extInfo>
       </extendedTooltip>
       <contextMenu>
-        <name>СтраховательКонтекстноеМеню</name>
-        <id>14</id>
+        <name>ОрганизацияКонтекстноеМеню</name>
+        <id>215</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>InputField</type>
       <readOnly>true</readOnly>
-      <editMode>EnterOnInput</editMode>
+      <editMode>Enter</editMode>
       <showInHeader>true</showInHeader>
       <headerHorizontalAlign>Left</headerHorizontalAlign>
       <showInFooter>true</showInFooter>
       <extInfo xsi:type="form:InputFieldExtInfo">
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
-        <horizontalStretch>true</horizontalStretch>
         <wrap>true</wrap>
+        <extendedEditMultipleValues>true</extendedEditMultipleValues>
         <chooseType>true</chooseType>
         <typeDomainEnabled>true</typeDomainEnabled>
         <textEdit>true</textEdit>
@@ -82,7 +78,7 @@
       <headerHorizontalAlign>Left</headerHorizontalAlign>
       <showInFooter>true</showInFooter>
       <extInfo xsi:type="form:InputFieldExtInfo">
-        <maxWidth>10</maxWidth>
+        <maxWidth>8</maxWidth>
         <autoMaxHeight>true</autoMaxHeight>
         <horizontalStretch>false</horizontalStretch>
         <wrap>true</wrap>
@@ -373,7 +369,7 @@
         </items>
         <items xsi:type="form:Button">
           <name>КнопкаПроверитьПолучение</name>
-          <id>159</id>
+          <id>217</id>
           <title>
             <key>ru</key>
             <value>Проверить получение</value>
@@ -385,7 +381,7 @@
           </userVisible>
           <extendedTooltip>
             <name>КнопкаПроверитьПолучениеРасширеннаяПодсказка</name>
-            <id>160</id>
+            <id>218</id>
             <type>Label</type>
             <autoMaxWidth>true</autoMaxWidth>
             <autoMaxHeight>true</autoMaxHeight>
@@ -394,10 +390,10 @@
             </extInfo>
           </extendedTooltip>
           <type>Hyperlink</type>
-          <commandName>Form.Command.ПолучитьИзФСС</commandName>
-          <representation>Auto</representation>
+          <commandName>DataProcessor.ОбщиеФормыСЭДОФСС.Command.ПолучитьНовыеСообщенияСЭДОФСС</commandName>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
+          <groupVerticalAlign>Center</groupVerticalAlign>
           <placementArea>UserCmds</placementArea>
           <representationInContextMenu>Auto</representationInContextMenu>
         </items>
@@ -1101,16 +1097,16 @@
         </extInfo>
       </items>
       <items xsi:type="form:Button">
-        <name>ПолучитьИзФСС</name>
-        <id>210</id>
+        <name>ПолучитьНовыеСообщенияСЭДОФСС</name>
+        <id>219</id>
         <visible>true</visible>
         <enabled>true</enabled>
         <userVisible>
           <common>true</common>
         </userVisible>
         <extendedTooltip>
-          <name>ПолучитьИзФССРасширеннаяПодсказка</name>
-          <id>211</id>
+          <name>ПолучитьНовыеСообщенияСЭДОФССРасширеннаяПодсказка</name>
+          <id>220</id>
           <type>Label</type>
           <autoMaxWidth>true</autoMaxWidth>
           <autoMaxHeight>true</autoMaxHeight>
@@ -1119,7 +1115,7 @@
           </extInfo>
         </extendedTooltip>
         <type>Hyperlink</type>
-        <commandName>Form.Command.ПолучитьИзФСС</commandName>
+        <commandName>DataProcessor.ОбщиеФормыСЭДОФСС.Command.ПолучитьНовыеСообщенияСЭДОФСС</commandName>
         <representation>Auto</representation>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -1546,6 +1542,52 @@
       <extInfo xsi:type="form:InputFieldExtInfo">
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
+        <wrap>true</wrap>
+        <chooseType>true</chooseType>
+        <typeDomainEnabled>true</typeDomainEnabled>
+        <textEdit>true</textEdit>
+      </extInfo>
+    </items>
+    <items xsi:type="form:FormField">
+      <name>Страхователь</name>
+      <id>13</id>
+      <visible>true</visible>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <dataPath xsi:type="form:DataPath">
+        <segments>Объект.Страхователь</segments>
+      </dataPath>
+      <handlers>
+        <event>OnChange</event>
+        <name>СтраховательПриИзменении</name>
+      </handlers>
+      <extendedTooltip>
+        <name>СтраховательРасширеннаяПодсказка</name>
+        <id>15</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <contextMenu>
+        <name>СтраховательКонтекстноеМеню</name>
+        <id>14</id>
+        <autoFill>true</autoFill>
+      </contextMenu>
+      <type>InputField</type>
+      <readOnly>true</readOnly>
+      <editMode>EnterOnInput</editMode>
+      <showInHeader>true</showInHeader>
+      <headerHorizontalAlign>Left</headerHorizontalAlign>
+      <showInFooter>true</showInFooter>
+      <extInfo xsi:type="form:InputFieldExtInfo">
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <horizontalStretch>true</horizontalStretch>
         <wrap>true</wrap>
         <chooseType>true</chooseType>
         <typeDomainEnabled>true</typeDomainEnabled>
@@ -2463,30 +2505,6 @@
     <action xsi:type="form:FormCommandHandlerContainer">
       <handler>
         <name>ВопросВПоддержку</name>
-      </handler>
-    </action>
-    <currentRowUse>Auto</currentRowUse>
-  </formCommands>
-  <formCommands>
-    <name>ПолучитьИзФСС</name>
-    <title>
-      <key>ru</key>
-      <value>Получить из ФСС</value>
-    </title>
-    <id>3</id>
-    <toolTip>
-      <key>ru</key>
-      <value>Получить из ФСС</value>
-    </toolTip>
-    <use>
-      <common>true</common>
-    </use>
-    <picture xsi:type="core:PictureRef">
-      <picture>CommonPicture.ВКонвертПодписатьИОтправить</picture>
-    </picture>
-    <action xsi:type="form:FormCommandHandlerContainer">
-      <handler>
-        <name>ПолучитьИзФСС</name>
       </handler>
     </action>
     <currentRowUse>Auto</currentRowUse>

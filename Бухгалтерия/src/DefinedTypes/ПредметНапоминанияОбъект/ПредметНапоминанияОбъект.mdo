@@ -14,6 +14,7 @@
     <types>DocumentObject.СообщениеОНеСостоящихНаВоинскомУчетеГражданах</types>
     <types>DocumentObject.ЗапросРеквизитовДляВыплатыПособия</types>
     <types>DocumentObject.ИзмененияСведенийСотрудниковДляВоенкомата</types>
+    <types>DocumentObject.УведомлениеОбОтсутствииОтветаСЭДО</types>
     <types>DocumentObject.ПервоначальнаяПостановкаНаВоинскийУчет</types>
     <types>DocumentObject.ЗапросСтатусовВыплатыПособия</types>
     <types>DocumentObject.УведомлениеОСтатусеВыплатыПособия</types>

@@ -946,15 +946,15 @@
     <navigationPanel/>
     <commandBar>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:2926a167-4b07-487a-a18e-87e7386318f5</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:fc8c6cf2-fceb-4d79-852c-1a8cf82598c3</command>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:ba1f97bd-0bf5-4495-b6c2-a98b14435c3f</command>
         <userVisible/>
       </cmiFragmentRecord>
     </commandBar>

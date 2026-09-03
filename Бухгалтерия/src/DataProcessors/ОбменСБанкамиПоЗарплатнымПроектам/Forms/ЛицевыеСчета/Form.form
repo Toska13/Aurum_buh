@@ -350,6 +350,12 @@
           <chooseType>true</chooseType>
           <typeDomainEnabled>true</typeDomainEnabled>
           <textEdit>true</textEdit>
+          <choiceParameterLinks>
+            <name>Отбор.Организация</name>
+            <datapath xsi:type="form:DataPath">
+              <segments>3</segments>
+            </datapath>
+          </choiceParameterLinks>
         </extInfo>
       </items>
       <items xsi:type="form:FormField">

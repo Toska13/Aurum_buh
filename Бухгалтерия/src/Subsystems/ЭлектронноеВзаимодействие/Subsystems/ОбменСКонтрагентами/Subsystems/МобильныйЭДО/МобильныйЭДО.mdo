@@ -8,11 +8,11 @@
   <includeHelpInContents>true</includeHelpInContents>
   <content>CommonModule.МобильныйЭДОКлиент</content>
   <content>CommonTemplate.КомпонентаРутокенМобильногоЭДО</content>
-  <content>Enum.ОперацииРутокенМобильногоЭДО</content>
   <content>CommonModule.МобильныйЭДО</content>
-  <content>DataProcessor.ПодписаниеДанныхВМобильномЭДО</content>
+  <content>DataProcessor.ПодписаниеИШифрованиеДанныхВМобильномЭДО</content>
   <content>InformationRegister.СертификатыПодписантовМобильнойПодписиБЭД</content>
   <content>CommonModule.МобильныйЭДОСлужебныйКлиент</content>
   <content>CommonModule.МобильныйЭДОСлужебныйВызовСервера</content>
+  <content>CommonModule.МобильныйЭДОСлужебный</content>
   <parentSubsystem>Subsystem.ЭлектронноеВзаимодействие.Subsystem.ОбменСКонтрагентами</parentSubsystem>
 </mdclass:Subsystem>

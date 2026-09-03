@@ -6,5 +6,6 @@
     <value>Рекламный сервис</value>
   </synonym>
   <content>CommonModule.РекламныйСервисБП</content>
+  <content>922e267a-ed69-4ded-8faa-a354ddcea632</content>
   <parentSubsystem>Subsystem.БухгалтерияПредприятияПодсистемы</parentSubsystem>
 </mdclass:Subsystem>

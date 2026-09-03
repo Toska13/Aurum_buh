@@ -159,7 +159,7 @@
     <name>РегистрационныйНомерФСС</name>
     <synonym>
       <key>ru</key>
-      <value>Регистрационный номер ФСС</value>
+      <value>Регистрационный номер ОСС</value>
     </synonym>
     <type>
       <types>String</types>

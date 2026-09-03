@@ -15,6 +15,7 @@
   <content>Enum.СпособПодключенияДрайвера</content>
   <content>Enum.СпособыФорматноЛогическогоКонтроля</content>
   <content>CommonModule.ОборудованиеПринтерыЭтикеток</content>
+  <content>a786340b-1ca9-48ee-8517-6bd389390bcc</content>
   <subsystems>РедакторЭтикеток</subsystems>
   <parentSubsystem>Subsystem.ПоддержкаОборудования.Subsystem.ПодключаемоеОборудование</parentSubsystem>
 </mdclass:Subsystem>

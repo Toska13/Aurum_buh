@@ -27,6 +27,76 @@
     <excludedCommands>SortListAsc</excludedCommands>
     <excludedCommands>SortListDesc</excludedCommands>
     <items xsi:type="form:FormField">
+      <name>НаборЗаписейПериод</name>
+      <id>21</id>
+      <title>
+        <key>ru</key>
+        <value>Действует с</value>
+      </title>
+      <visible>true</visible>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <dataPath xsi:type="form:DataPath">
+        <segments>НаборЗаписей.ПериодСтрокой</segments>
+      </dataPath>
+      <handlers>
+        <event>OnChange</event>
+        <name>НаборЗаписейПериодСтрокойПриИзменении</name>
+      </handlers>
+      <extendedTooltip>
+        <name>НаборЗаписейПериодExtendedTooltip</name>
+        <id>43</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <contextMenu>
+        <name>НаборЗаписейПериодКонтекстноеМеню</name>
+        <id>22</id>
+        <autoFill>true</autoFill>
+      </contextMenu>
+      <type>InputField</type>
+      <editMode>EnterOnInput</editMode>
+      <showInHeader>true</showInHeader>
+      <headerHorizontalAlign>Left</headerHorizontalAlign>
+      <showInFooter>true</showInFooter>
+      <extInfo xsi:type="form:InputFieldExtInfo">
+        <handlers>
+          <event>AutoComplete</event>
+          <name>НаборЗаписейПериодСтрокойАвтоПодбор</name>
+        </handlers>
+        <handlers>
+          <event>StartChoice</event>
+          <name>НаборЗаписейПериодСтрокойНачалоВыбора</name>
+        </handlers>
+        <handlers>
+          <event>Tuning</event>
+          <name>НаборЗаписейПериодСтрокойРегулирование</name>
+        </handlers>
+        <handlers>
+          <event>TextEditEnd</event>
+          <name>НаборЗаписейПериодСтрокойОкончаниеВводаТекста</name>
+        </handlers>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <horizontalStretch>false</horizontalStretch>
+        <wrap>true</wrap>
+        <choiceButton>true</choiceButton>
+        <choiceButtonPicture xsi:type="core:PictureRef">
+          <picture>StdPicture.InputFieldCalendar</picture>
+        </choiceButtonPicture>
+        <spinButton>true</spinButton>
+        <chooseType>true</chooseType>
+        <typeDomainEnabled>true</typeDomainEnabled>
+        <textEdit>true</textEdit>
+      </extInfo>
+    </items>
+    <items xsi:type="form:FormField">
       <name>НаборЗаписейСтавка</name>
       <id>35</id>
       <visible>true</visible>
@@ -149,27 +219,19 @@
       </extInfo>
     </items>
     <items xsi:type="form:FormField">
-      <name>НаборЗаписейПериод</name>
-      <id>21</id>
-      <title>
-        <key>ru</key>
-        <value>Действует с</value>
-      </title>
+      <name>НаборЗаписейНадбавкаБюджетная</name>
+      <id>59</id>
       <visible>true</visible>
       <enabled>true</enabled>
       <userVisible>
         <common>true</common>
       </userVisible>
       <dataPath xsi:type="form:DataPath">
-        <segments>НаборЗаписей.ПериодСтрокой</segments>
+        <segments>НаборЗаписей.НадбавкаБюджетная</segments>
       </dataPath>
-      <handlers>
-        <event>OnChange</event>
-        <name>НаборЗаписейПериодСтрокойПриИзменении</name>
-      </handlers>
       <extendedTooltip>
-        <name>НаборЗаписейПериодExtendedTooltip</name>
-        <id>43</id>
+        <name>НаборЗаписейНадбавкаБюджетнаяРасширеннаяПодсказка</name>
+        <id>61</id>
         <type>Label</type>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
@@ -178,8 +240,8 @@
         </extInfo>
       </extendedTooltip>
       <contextMenu>
-        <name>НаборЗаписейПериодКонтекстноеМеню</name>
-        <id>22</id>
+        <name>НаборЗаписейНадбавкаБюджетнаяКонтекстноеМеню</name>
+        <id>60</id>
         <autoFill>true</autoFill>
       </contextMenu>
       <type>InputField</type>
@@ -188,31 +250,51 @@
       <headerHorizontalAlign>Left</headerHorizontalAlign>
       <showInFooter>true</showInFooter>
       <extInfo xsi:type="form:InputFieldExtInfo">
-        <handlers>
-          <event>AutoComplete</event>
-          <name>НаборЗаписейПериодСтрокойАвтоПодбор</name>
-        </handlers>
-        <handlers>
-          <event>StartChoice</event>
-          <name>НаборЗаписейПериодСтрокойНачалоВыбора</name>
-        </handlers>
-        <handlers>
-          <event>Tuning</event>
-          <name>НаборЗаписейПериодСтрокойРегулирование</name>
-        </handlers>
-        <handlers>
-          <event>TextEditEnd</event>
-          <name>НаборЗаписейПериодСтрокойОкончаниеВводаТекста</name>
-        </handlers>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
-        <horizontalStretch>false</horizontalStretch>
         <wrap>true</wrap>
-        <choiceButton>true</choiceButton>
-        <choiceButtonPicture xsi:type="core:PictureRef">
-          <picture>StdPicture.InputFieldCalendar</picture>
-        </choiceButtonPicture>
-        <spinButton>true</spinButton>
+        <extendedEditMultipleValues>true</extendedEditMultipleValues>
+        <chooseType>true</chooseType>
+        <typeDomainEnabled>true</typeDomainEnabled>
+        <textEdit>true</textEdit>
+      </extInfo>
+    </items>
+    <items xsi:type="form:FormField">
+      <name>НаборЗаписейСкидкаБюджетная</name>
+      <id>62</id>
+      <visible>true</visible>
+      <enabled>true</enabled>
+      <userVisible>
+        <common>true</common>
+      </userVisible>
+      <dataPath xsi:type="form:DataPath">
+        <segments>НаборЗаписей.СкидкаБюджетная</segments>
+      </dataPath>
+      <extendedTooltip>
+        <name>НаборЗаписейСкидкаБюджетнаяРасширеннаяПодсказка</name>
+        <id>64</id>
+        <type>Label</type>
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <extInfo xsi:type="form:LabelDecorationExtInfo">
+          <horizontalAlign>Left</horizontalAlign>
+        </extInfo>
+      </extendedTooltip>
+      <contextMenu>
+        <name>НаборЗаписейСкидкаБюджетнаяКонтекстноеМеню</name>
+        <id>63</id>
+        <autoFill>true</autoFill>
+      </contextMenu>
+      <type>InputField</type>
+      <editMode>EnterOnInput</editMode>
+      <showInHeader>true</showInHeader>
+      <headerHorizontalAlign>Left</headerHorizontalAlign>
+      <showInFooter>true</showInFooter>
+      <extInfo xsi:type="form:InputFieldExtInfo">
+        <autoMaxWidth>true</autoMaxWidth>
+        <autoMaxHeight>true</autoMaxHeight>
+        <wrap>true</wrap>
+        <extendedEditMultipleValues>true</extendedEditMultipleValues>
         <chooseType>true</chooseType>
         <typeDomainEnabled>true</typeDomainEnabled>
         <textEdit>true</textEdit>

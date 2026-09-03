@@ -233,13 +233,13 @@
   <commandInterface>
     <navigationPanel>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>4:17f52a1c-282f-4299-8027-74fd47dfd74a</command>
         <group>FormNavigationPanelGoTo</group>
         <index>0</index>
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>3:17f52a1c-282f-4299-8027-74fd47dfd74a</command>
         <group>FormNavigationPanelGoTo</group>
         <index>1</index>
         <userVisible/>

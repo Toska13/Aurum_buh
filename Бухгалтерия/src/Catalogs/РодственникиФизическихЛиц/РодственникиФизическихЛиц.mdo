@@ -284,7 +284,7 @@
     <name>КодСвязи</name>
     <synonym>
       <key>ru</key>
-      <value>Код родственной связи ФСС</value>
+      <value>Код родственной связи</value>
     </synonym>
     <type>
       <types>String</types>

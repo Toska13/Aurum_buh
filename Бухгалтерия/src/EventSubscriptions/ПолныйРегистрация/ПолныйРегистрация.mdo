@@ -213,6 +213,7 @@
     <types>CatalogObject.ТелефонныйЗвонокПрисоединенныеФайлы</types>
     <types>CatalogObject.СведенияОТрудовойДеятельностиРаботникаСТД_РПрисоединенныеФайлы</types>
     <types>CatalogObject.РеестрЭлеваторовЗЕРНО</types>
+    <types>CatalogObject.УведомлениеОбОтсутствииОтветаСЭДОПрисоединенныеФайлы</types>
     <types>CatalogObject.СпособыОтраженияРасходовПоАмортизации</types>
     <types>CatalogObject.ИнвентаризацияОбъектовУчетаПрисоединенныеФайлы</types>
     <types>CatalogObject.ПодписантыОрганизацийЕИС</types>

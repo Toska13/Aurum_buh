@@ -6,7 +6,6 @@
     <value>Синхронизация рекомендаций 1С:Плюс</value>
   </synonym>
   <methodName>CommonModule.ПлюсСервис.СинхронизацияРекомендаций</methodName>
-  <use>true</use>
   <restartCountOnFailure>3</restartCountOnFailure>
   <restartIntervalOnFailure>10</restartIntervalOnFailure>
 </mdclass:ScheduledJob>

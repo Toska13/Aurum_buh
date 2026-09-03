@@ -400,7 +400,7 @@
     <navigationPanel/>
     <commandBar>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:f4f94778-3dbe-49e5-8aec-1368dd375dfb</command>
         <type>Added</type>
         <commandParameter xsi:type="form:DataPath">
           <segments>Items.Список.CurrentData.Номенклатура</segments>

@@ -1482,7 +1482,8 @@
 							</dcscor:item>
 							<dcscor:item>
 								<dcscor:parameter>СтильГраницы.Справа</dcscor:parameter>
-								<dcscor:value xsi:type="v8ui:Line" width="0" gap="false"/>
+								<dcscor:value xsi:type="v8ui:Line" width="0" gap="false">
+								</dcscor:value>
 							</dcscor:item>
 							<dcscor:item>
 								<dcscor:parameter>СтильГраницы.Снизу</dcscor:parameter>
@@ -2794,6 +2795,22 @@
 								<dcsset:field>ВыводитьПогрешность</dcsset:field>
 								<dcsset:orderType>Asc</dcsset:orderType>
 							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:OrderItemField">
+								<dcsset:field>Контрагент</dcsset:field>
+								<dcsset:orderType>Asc</dcsset:orderType>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:OrderItemField">
+								<dcsset:field>Договор</dcsset:field>
+								<dcsset:orderType>Asc</dcsset:orderType>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:OrderItemField">
+								<dcsset:field>ДокументОснованиеДата</dcsset:field>
+								<dcsset:orderType>Asc</dcsset:orderType>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:OrderItemField">
+								<dcsset:field>ДокументОснованиеНомер</dcsset:field>
+								<dcsset:orderType>Asc</dcsset:orderType>
+							</dcsset:item>
 						</dcsset:order>
 						<dcsset:selection>
 							<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
@@ -2852,6 +2869,22 @@
 						<dcsset:order>
 							<dcsset:item xsi:type="dcsset:OrderItemField">
 								<dcsset:field>ВыводитьПогрешность</dcsset:field>
+								<dcsset:orderType>Asc</dcsset:orderType>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:OrderItemField">
+								<dcsset:field>Контрагент</dcsset:field>
+								<dcsset:orderType>Asc</dcsset:orderType>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:OrderItemField">
+								<dcsset:field>Договор</dcsset:field>
+								<dcsset:orderType>Asc</dcsset:orderType>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:OrderItemField">
+								<dcsset:field>ДокументОснованиеДата</dcsset:field>
+								<dcsset:orderType>Asc</dcsset:orderType>
+							</dcsset:item>
+							<dcsset:item xsi:type="dcsset:OrderItemField">
+								<dcsset:field>ДокументОснованиеНомер</dcsset:field>
 								<dcsset:orderType>Asc</dcsset:orderType>
 							</dcsset:item>
 						</dcsset:order>

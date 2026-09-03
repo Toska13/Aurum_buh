@@ -56,4 +56,11 @@
       <value>Платежная система ЮКасса</value>
     </synonym>
   </enumValues>
+  <enumValues uuid="c473629d-ea89-47a5-b27c-7ed52bdf7c8a">
+    <name>ЯндексПэй</name>
+    <synonym>
+      <key>ru</key>
+      <value>Яндекс Пэй</value>
+    </synonym>
+  </enumValues>
 </mdclass:Enum>

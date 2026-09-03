@@ -49,4 +49,11 @@
       <value>Плати QR</value>
     </synonym>
   </enumValues>
+  <enumValues uuid="bd460dfe-2351-45fd-9632-c91fe4fa599f">
+    <name>ЦифровойРубль</name>
+    <synonym>
+      <key>ru</key>
+      <value>Цифровой рубль</value>
+    </synonym>
+  </enumValues>
 </mdclass:Enum>

@@ -955,7 +955,7 @@
         </userVisible>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:c50c382a-c55f-4f88-93be-faf99358acb8</command>
         <type>Added</type>
         <group>FormNavigationPanelGoTo</group>
         <index>5</index>
@@ -984,17 +984,17 @@
     </navigationPanel>
     <commandBar>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:e45df2c4-a941-47d6-b587-55a8b8a671b8</command>
         <group>FormCommandBarImportant</group>
         <index>0</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:8d5342a1-3ed7-4d5d-967f-efd07254c5aa</command>
         <group>FormCommandBarImportant</group>
         <index>2</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:930f9836-1dcf-472c-8049-c9375c7bfe6c</command>
         <group>FormCommandBarImportant</group>
         <index>1</index>
       </cmiFragmentRecord>

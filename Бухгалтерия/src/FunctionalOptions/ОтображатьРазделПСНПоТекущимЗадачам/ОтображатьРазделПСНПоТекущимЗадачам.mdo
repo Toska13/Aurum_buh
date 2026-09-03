@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:FunctionalOption xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ecee95e4-2bd3-4a82-96b3-acbd7c09408d">
+  <name>ОтображатьРазделПСНПоТекущимЗадачам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отображать раздел ПСН в налогах</value>
+  </synonym>
+  <location>InformationRegister.ИспользованиеФункциональностиПоОрганизациям.Resource.ОтображатьРазделПСНПоТекущимЗадачам</location>
+  <privilegedGetMode>true</privilegedGetMode>
+  <content>DataProcessor.ПанелиПростойИнтерфейс.Command.НалогиПатент</content>
+</mdclass:FunctionalOption>

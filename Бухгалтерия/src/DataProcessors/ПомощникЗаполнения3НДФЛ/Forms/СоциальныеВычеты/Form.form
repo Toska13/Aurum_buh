@@ -695,9 +695,6 @@
         <key>ru</key>
         <value>Вычет уменьшает доход</value>
       </title>
-      <titleTextColor xsi:type="core:ColorRef">
-        <color>Style.ТекстИнформационнойНадписи</color>
-      </titleTextColor>
       <visible>true</visible>
       <enabled>true</enabled>
       <userVisible>
@@ -728,11 +725,7 @@
       <showInFooter>true</showInFooter>
       <extInfo xsi:type="form:LabelFieldExtInfo">
         <maxWidth>61</maxWidth>
-        <height>2</height>
         <autoMaxHeight>true</autoMaxHeight>
-        <textColor xsi:type="core:ColorRef">
-          <color>Style.ТекстИнформационнойНадписи</color>
-        </textColor>
       </extInfo>
     </items>
     <items xsi:type="form:FormGroup">
@@ -769,9 +762,6 @@
         <width>50</width>
         <autoMaxWidth>true</autoMaxWidth>
         <autoMaxHeight>true</autoMaxHeight>
-        <textColor xsi:type="core:ColorRef">
-          <color>Style.ТекстИнформационнойНадписи</color>
-        </textColor>
         <extInfo xsi:type="form:LabelDecorationExtInfo">
           <horizontalAlign>Left</horizontalAlign>
         </extInfo>

@@ -78,6 +78,7 @@
     <types>DocumentRef.ПрекращениеСтандартныхВычетовНДФЛ</types>
     <types>DocumentRef.ВедомостьНаВыплатуЗарплатыВБанк</types>
     <types>DocumentRef.СведенияДляИсчисленияДоплатыКПенсииСЗВ_ДСО</types>
+    <types>DocumentRef.УведомлениеОбОтсутствииОтветаСЭДО</types>
     <types>DocumentRef.ПачкаДокументовСПВ_1</types>
     <types>DocumentRef.РегистрацияСведенийОЗастрахованномЛицеФСС</types>
     <types>DocumentRef.ИзвещениеФСС</types>

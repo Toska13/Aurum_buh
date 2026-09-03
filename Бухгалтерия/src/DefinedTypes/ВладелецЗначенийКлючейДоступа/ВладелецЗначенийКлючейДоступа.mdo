@@ -30,6 +30,7 @@
     <types>DocumentRef.УведомлениеОбОстаткахПрослеживаемыхТоваров</types>
     <types>CatalogRef.НастройкиОтправкиВГосключ</types>
     <types>DocumentRef.ОбесценениеВнеоборотныхАктивов</types>
+    <types>DocumentRef.ЭлектроннаяЭкспедиторскаяРасписка</types>
     <types>DocumentRef.ОтчетОбИмпортеЕГАИС</types>
     <types>BusinessProcessRef.Задание</types>
     <types>CatalogRef.СведенияОСтраховомСтажеЗастрахованныхЛицСЗВ_СТАЖПрисоединенныеФайлы</types>
@@ -109,6 +110,7 @@
     <types>DocumentRef.ТаможеннаяДекларацияЭкспорт</types>
     <types>DocumentRef.УведомлениеОПоступленииМаркированныхТоваровГИСМ</types>
     <types>DocumentRef.ЭлектронноеПисьмоИсходящее</types>
+    <types>DocumentRef.ЭлектронноеПоручениеЭкспедитору</types>
     <types>DocumentRef.ВыплатыСамозанятым</types>
     <types>CatalogRef.ТранспортныйКонтейнерЭДОПрисоединенныеФайлы</types>
     <types>CatalogRef.НастройкиОнлайнОплат</types>
@@ -267,6 +269,7 @@
     <types>DocumentRef.РоялтиКонтролируемойСделки</types>
     <types>DocumentRef.ПереоценкаТоваровВРознице</types>
     <types>CatalogRef.Гостиницы</types>
+    <types>DocumentRef.ЭлектроннаяCкладскаяРасписка</types>
     <types>CatalogRef.ИзмененияСведенийСотрудниковДляВоенкоматаПрисоединенныеФайлы</types>
     <types>DocumentRef.ПрочиеКонтролируемыеСделки</types>
     <types>CatalogRef.УдалитьОтправкиБанкРоссии</types>
@@ -454,6 +457,7 @@
     <types>CatalogRef.ПерерасчетСтраховыхВзносовПрисоединенныеФайлы</types>
     <types>DocumentRef.ЦепочкаСозданияСтоимостиКонтролируемойСделки</types>
     <types>CatalogRef.НастройкиРасчетаРезервовПоОплатеТруда</types>
+    <types>DocumentRef.УведомлениеОбОтсутствииОтветаСЭДО</types>
     <types>DocumentRef.ПачкаДокументовСПВ_1</types>
     <types>DocumentRef.ЗаявлениеОЗачетеВСчетПредстоящейОбязанности</types>
     <types>DocumentRef.РегистрацияСведенийОЗастрахованномЛицеФСС</types>
@@ -509,6 +513,7 @@
     <types>DocumentRef.РегистрУчета</types>
     <types>DocumentRef.ДанныеОКорректировкеСведенийЗастрахованныхЛицСЗВ_КОРР</types>
     <types>DocumentRef.УдалитьНДФЛВозвратНалога</types>
+    <types>CatalogRef.УведомлениеОбОтсутствииОтветаСЭДОПрисоединенныеФайлы</types>
     <types>DocumentRef.ЗаявлениеАбонентаСпецоператораСвязи</types>
     <types>DocumentRef.УдалитьЗаявлениеОПредоставленииСведенийОТрудовойДеятельности</types>
     <types>CatalogRef.ОфлайнОборудование</types>
@@ -630,6 +635,7 @@
     <types>DocumentRef.КассовыйЧекПодотчетногоЛица</types>
     <types>CatalogRef.ОтправкиМинобороны</types>
     <types>DocumentRef.УдалитьСведенияОЗастрахованныхЛицахСЗВ_М</types>
+    <types>DocumentRef.ЧерновикЭлектронногоДокументаЭДО</types>
     <types>DocumentRef.Партия</types>
     <types>DocumentRef.Бюджет</types>
     <types>CatalogRef.ВерсииФайлов</types>

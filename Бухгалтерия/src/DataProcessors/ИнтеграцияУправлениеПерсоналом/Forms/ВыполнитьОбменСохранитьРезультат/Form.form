@@ -34,7 +34,7 @@
       <autoMaxHeight>true</autoMaxHeight>
       <extInfo xsi:type="form:PictureDecorationExtInfo">
         <picture xsi:type="core:PictureRef">
-          <picture>CommonPicture.ДлительнаяОперация48БП</picture>
+          <picture>CommonPicture.ДлительнаяОперация48</picture>
         </picture>
       </extInfo>
     </items>

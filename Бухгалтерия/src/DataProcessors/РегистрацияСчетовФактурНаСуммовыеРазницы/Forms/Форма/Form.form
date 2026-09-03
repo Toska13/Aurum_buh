@@ -616,6 +616,18 @@
         <chooseType>true</chooseType>
         <typeDomainEnabled>true</typeDomainEnabled>
         <textEdit>true</textEdit>
+        <choiceParameterLinks>
+          <name>Отбор.Организация</name>
+          <datapath xsi:type="form:DataPath">
+            <segments>1/0:a6087610-7daa-4a67-9079-86a8ed2c4ed5</segments>
+          </datapath>
+        </choiceParameterLinks>
+        <choiceParameterLinks>
+          <name>Отбор.Владелец</name>
+          <datapath xsi:type="form:DataPath">
+            <segments>7:02023637-7868-4a5f-8576-835a76e0c9ba/0:ccc6d4a1-a58e-4575-99ec-11193ef2b7f1</segments>
+          </datapath>
+        </choiceParameterLinks>
       </extInfo>
     </items>
     <items xsi:type="form:FormField">

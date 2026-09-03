@@ -34,6 +34,13 @@
       <value>Система быстрых платежей</value>
     </synonym>
   </enumValues>
+  <enumValues uuid="75bcdff6-8e38-43ec-9a55-aef9cd538bb9">
+    <name>ЦифровойРубль</name>
+    <synonym>
+      <key>ru</key>
+      <value>Цифровой рубль</value>
+    </synonym>
+  </enumValues>
   <enumValues uuid="82af01d6-590c-45e6-a6ee-9ef40ebbdba8">
     <name>БанковскийКредит</name>
     <synonym>

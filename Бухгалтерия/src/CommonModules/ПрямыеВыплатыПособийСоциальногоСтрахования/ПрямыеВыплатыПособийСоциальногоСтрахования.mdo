@@ -3,7 +3,7 @@
   <name>ПрямыеВыплатыПособийСоциальногоСтрахования</name>
   <synonym>
     <key>ru</key>
-    <value>Прямые выплаты пособий социального страхования за счет ФСС</value>
+    <value>Прямые выплаты пособий социального страхования</value>
   </synonym>
   <server>true</server>
   <externalConnection>true</externalConnection>

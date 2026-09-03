@@ -249,7 +249,7 @@
     </items>
     <items id="b39125e5-43f6-4dec-afa7-05f3557543ea">
       <name>ДрайверAQSIЭлектронныеВесы</name>
-      <description>AQSI:Электронные весы</description>
+      <description>aQsi:Электронные весы</description>
       <code xsi:type="core:NumberValue">
         <value>0</value>
       </code>
@@ -362,6 +362,13 @@
     <items id="14611f43-e542-49f4-ab23-84c00dc2ff52">
       <name>ДрайверISBCСчитывательRFID</name>
       <description>ISBC:Считыватель RFID</description>
+      <code xsi:type="core:NumberValue">
+        <value>0</value>
+      </code>
+    </items>
+    <items id="7d71602a-e88e-4d7d-92b5-ac78f63a639d">
+      <name>ДрайверMERTECHПромСканерШтрихкода</name>
+      <description>MERTECH:Промышленные сканеры штрихкода</description>
       <code xsi:type="core:NumberValue">
         <value>0</value>
       </code>

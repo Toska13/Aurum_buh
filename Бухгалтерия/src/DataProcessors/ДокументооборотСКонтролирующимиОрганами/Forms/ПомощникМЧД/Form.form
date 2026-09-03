@@ -509,7 +509,7 @@
                     <key>ru</key>
                     <value>Федеральная налоговая служба</value>
                   </toolTip>
-                  <toolTipRepresentation>Button</toolTipRepresentation>
+                  <toolTipRepresentation>None</toolTipRepresentation>
                   <extendedTooltip>
                     <name>ЗаголовокФНСРасширеннаяПодсказка</name>
                     <id>105</id>
@@ -528,6 +528,37 @@
                   <type>Label</type>
                   <autoMaxWidth>true</autoMaxWidth>
                   <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </items>
+                <items xsi:type="form:Decoration">
+                  <name>Декорация9</name>
+                  <id>734</id>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <extendedTooltip>
+                    <name>Декорация9РасширеннаяПодсказка</name>
+                    <id>736</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>Декорация9КонтекстноеМеню</name>
+                    <id>735</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <type>Label</type>
+                  <width>1</width>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <horizontalStretch>false</horizontalStretch>
                   <extInfo xsi:type="form:LabelDecorationExtInfo">
                     <horizontalAlign>Left</horizontalAlign>
                   </extInfo>
@@ -692,7 +723,7 @@
                     <key>ru</key>
                     <value>Федеральная служба государственной статистики</value>
                   </toolTip>
-                  <toolTipRepresentation>Button</toolTipRepresentation>
+                  <toolTipRepresentation>None</toolTipRepresentation>
                   <extendedTooltip>
                     <name>ЗаголовокРосстатРасширеннаяПодсказка</name>
                     <id>564</id>
@@ -711,6 +742,37 @@
                   <type>Label</type>
                   <autoMaxWidth>true</autoMaxWidth>
                   <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </items>
+                <items xsi:type="form:Decoration">
+                  <name>Декорация10</name>
+                  <id>737</id>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <extendedTooltip>
+                    <name>Декорация10РасширеннаяПодсказка</name>
+                    <id>739</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>Декорация10КонтекстноеМеню</name>
+                    <id>738</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <type>Label</type>
+                  <width>1</width>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <horizontalStretch>false</horizontalStretch>
                   <extInfo xsi:type="form:LabelDecorationExtInfo">
                     <horizontalAlign>Left</horizontalAlign>
                   </extInfo>
@@ -875,7 +937,7 @@
                     <key>ru</key>
                     <value>Социальный фонд России</value>
                   </toolTip>
-                  <toolTipRepresentation>Button</toolTipRepresentation>
+                  <toolTipRepresentation>None</toolTipRepresentation>
                   <extendedTooltip>
                     <name>ЗаголовокСФРРасширеннаяПодсказка</name>
                     <id>108</id>
@@ -894,6 +956,37 @@
                   <type>Label</type>
                   <autoMaxWidth>true</autoMaxWidth>
                   <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </items>
+                <items xsi:type="form:Decoration">
+                  <name>Декорация11</name>
+                  <id>740</id>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <extendedTooltip>
+                    <name>Декорация11РасширеннаяПодсказка</name>
+                    <id>742</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>Декорация11КонтекстноеМеню</name>
+                    <id>741</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <type>Label</type>
+                  <width>1</width>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <horizontalStretch>false</horizontalStretch>
                   <extInfo xsi:type="form:LabelDecorationExtInfo">
                     <horizontalAlign>Left</horizontalAlign>
                   </extInfo>
@@ -1059,7 +1152,7 @@
                     <key>ru</key>
                     <value>Федеральная таможенная служба</value>
                   </toolTip>
-                  <toolTipRepresentation>Button</toolTipRepresentation>
+                  <toolTipRepresentation>None</toolTipRepresentation>
                   <extendedTooltip>
                     <name>ЗаголовокФТСРасширеннаяПодсказка</name>
                     <id>111</id>
@@ -1078,6 +1171,37 @@
                   <type>Label</type>
                   <autoMaxWidth>true</autoMaxWidth>
                   <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </items>
+                <items xsi:type="form:Decoration">
+                  <name>Декорация12</name>
+                  <id>743</id>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <extendedTooltip>
+                    <name>Декорация12РасширеннаяПодсказка</name>
+                    <id>745</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>Декорация12КонтекстноеМеню</name>
+                    <id>744</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <type>Label</type>
+                  <width>1</width>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <horizontalStretch>false</horizontalStretch>
                   <extInfo xsi:type="form:LabelDecorationExtInfo">
                     <horizontalAlign>Left</horizontalAlign>
                   </extInfo>
@@ -1245,7 +1369,7 @@
 по контролю за алкогольным
 и табачным рынками</value>
                   </toolTip>
-                  <toolTipRepresentation>Button</toolTipRepresentation>
+                  <toolTipRepresentation>None</toolTipRepresentation>
                   <extendedTooltip>
                     <name>ЗаголовокФСРАРРасширеннаяПодсказка</name>
                     <id>114</id>
@@ -1264,6 +1388,37 @@
                   <type>Label</type>
                   <autoMaxWidth>true</autoMaxWidth>
                   <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </items>
+                <items xsi:type="form:Decoration">
+                  <name>Декорация13</name>
+                  <id>746</id>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <extendedTooltip>
+                    <name>Декорация13РасширеннаяПодсказка</name>
+                    <id>748</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>Декорация13КонтекстноеМеню</name>
+                    <id>747</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <type>Label</type>
+                  <width>1</width>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <horizontalStretch>false</horizontalStretch>
                   <extInfo xsi:type="form:LabelDecorationExtInfo">
                     <horizontalAlign>Left</horizontalAlign>
                   </extInfo>
@@ -1429,7 +1584,7 @@
                     <key>ru</key>
                     <value>Росприроднадзор</value>
                   </toolTip>
-                  <toolTipRepresentation>Button</toolTipRepresentation>
+                  <toolTipRepresentation>None</toolTipRepresentation>
                   <extendedTooltip>
                     <name>ЗаголовокРПНРасширеннаяПодсказка</name>
                     <id>723</id>
@@ -1448,6 +1603,37 @@
                   <type>Label</type>
                   <autoMaxWidth>true</autoMaxWidth>
                   <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </items>
+                <items xsi:type="form:Decoration">
+                  <name>Декорация14</name>
+                  <id>749</id>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <extendedTooltip>
+                    <name>Декорация14РасширеннаяПодсказка</name>
+                    <id>751</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>Декорация14КонтекстноеМеню</name>
+                    <id>750</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <type>Label</type>
+                  <width>1</width>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <horizontalStretch>false</horizontalStretch>
                   <extInfo xsi:type="form:LabelDecorationExtInfo">
                     <horizontalAlign>Left</horizontalAlign>
                   </extInfo>
@@ -1613,7 +1799,7 @@
                     <key>ru</key>
                     <value>Банк России: Центральный банк Российской Федерации</value>
                   </toolTip>
-                  <toolTipRepresentation>Button</toolTipRepresentation>
+                  <toolTipRepresentation>None</toolTipRepresentation>
                   <extendedTooltip>
                     <name>ЗаголовокЦБРасширеннаяПодсказка</name>
                     <id>117</id>
@@ -1632,6 +1818,37 @@
                   <type>Label</type>
                   <autoMaxWidth>true</autoMaxWidth>
                   <autoMaxHeight>true</autoMaxHeight>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </items>
+                <items xsi:type="form:Decoration">
+                  <name>Декорация15</name>
+                  <id>752</id>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <extendedTooltip>
+                    <name>Декорация15РасширеннаяПодсказка</name>
+                    <id>754</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>Декорация15КонтекстноеМеню</name>
+                    <id>753</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <type>Label</type>
+                  <width>1</width>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <horizontalStretch>false</horizontalStretch>
                   <extInfo xsi:type="form:LabelDecorationExtInfo">
                     <horizontalAlign>Left</horizontalAlign>
                   </extInfo>

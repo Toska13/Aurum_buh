@@ -3343,6 +3343,23 @@
         <common>true</common>
       </edit>
     </columns>
+    <columns>
+      <name>АбонентНеТребуетПриглашений</name>
+      <title>
+        <key>ru</key>
+        <value>Абонент не требует приглашений</value>
+      </title>
+      <id>38</id>
+      <valueType>
+        <types>Boolean</types>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
   </attributes>
   <attributes>
     <name>ДлительнаяОперация</name>

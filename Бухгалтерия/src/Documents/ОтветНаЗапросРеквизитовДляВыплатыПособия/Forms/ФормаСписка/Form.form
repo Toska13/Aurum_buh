@@ -46,7 +46,7 @@
         <id>621</id>
         <title>
           <key>ru</key>
-          <value>Головная организация:</value>
+          <value>Организация:</value>
         </title>
         <visible>true</visible>
         <enabled>true</enabled>
@@ -149,6 +149,7 @@
       <extInfo xsi:type="form:UsualGroupExtInfo">
         <group>AlwaysHorizontal</group>
         <showLeftMargin>true</showLeftMargin>
+        <united>true</united>
         <throughAlign>Auto</throughAlign>
         <currentRowUse>Auto</currentRowUse>
       </extInfo>
@@ -161,7 +162,7 @@
         <id>629</id>
         <title>
           <key>ru</key>
-          <value>Организация:</value>
+          <value>Филиал:</value>
         </title>
         <visible>true</visible>
         <enabled>true</enabled>
@@ -294,6 +295,7 @@
       <extInfo xsi:type="form:UsualGroupExtInfo">
         <group>AlwaysHorizontal</group>
         <showLeftMargin>true</showLeftMargin>
+        <united>true</united>
         <throughAlign>Auto</throughAlign>
         <currentRowUse>Auto</currentRowUse>
       </extInfo>
@@ -306,7 +308,7 @@
         <id>641</id>
         <title>
           <key>ru</key>
-          <value>Организации:</value>
+          <value>Филиалы:</value>
         </title>
         <visible>true</visible>
         <enabled>true</enabled>
@@ -479,6 +481,7 @@
       <extInfo xsi:type="form:UsualGroupExtInfo">
         <group>AlwaysHorizontal</group>
         <showLeftMargin>true</showLeftMargin>
+        <united>true</united>
         <throughAlign>Auto</throughAlign>
         <currentRowUse>Auto</currentRowUse>
       </extInfo>
@@ -2811,7 +2814,7 @@
     <name>ВернутьсяКВыборуОдногоФилиала</name>
     <title>
       <key>ru</key>
-      <value>Вернуться к выбору одной организации</value>
+      <value>Вернуться к выбору одного филиала</value>
     </title>
     <id>2</id>
     <use>
@@ -2831,12 +2834,12 @@
     <name>ВыбратьНесколькоФилиалов</name>
     <title>
       <key>ru</key>
-      <value>Выбрать несколько организаций</value>
+      <value>Выбрать несколько филиалов</value>
     </title>
     <id>3</id>
     <toolTip>
       <key>ru</key>
-      <value>Выбрать несколько организаций</value>
+      <value>Выбрать несколько филиалов</value>
     </toolTip>
     <use>
       <common>true</common>
@@ -2855,12 +2858,12 @@
     <name>ОчиститьСписокФилиалов</name>
     <title>
       <key>ru</key>
-      <value>Очистить список организаций</value>
+      <value>Очистить список филиалов</value>
     </title>
     <id>4</id>
     <toolTip>
       <key>ru</key>
-      <value>Очистить список организаций</value>
+      <value>Очистить список филиалов</value>
     </toolTip>
     <use>
       <common>true</common>
@@ -2885,17 +2888,17 @@
     <navigationPanel/>
     <commandBar>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:27bd63eb-45dd-48e5-8586-61551235cb37</command>
         <group>FormCommandBarImportant</group>
         <index>0</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:db616251-992b-4829-a2ee-d4d35bf62432</command>
         <group>FormCommandBarImportant</group>
         <index>1</index>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:86609aac-3491-45a3-93c5-b4cf3f203c2d</command>
         <group>FormCommandBarImportant</group>
         <index>2</index>
       </cmiFragmentRecord>

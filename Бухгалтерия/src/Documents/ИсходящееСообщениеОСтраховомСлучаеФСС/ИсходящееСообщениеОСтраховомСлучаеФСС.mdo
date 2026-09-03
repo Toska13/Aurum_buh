@@ -411,7 +411,7 @@
     <name>КодПодчиненностиФСС</name>
     <synonym>
       <key>ru</key>
-      <value>Код подчиненности ФСС</value>
+      <value>Код подчиненности ОСС</value>
     </synonym>
     <type>
       <types>String</types>

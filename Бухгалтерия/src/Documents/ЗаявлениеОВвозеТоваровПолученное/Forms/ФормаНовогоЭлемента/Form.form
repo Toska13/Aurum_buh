@@ -284,6 +284,10 @@
     <horizontalAlign>Left</horizontalAlign>
   </autoCommandBar>
   <handlers>
+    <event>9cc34712-da5f-4faa-a653-343d2085fbe8</event>
+    <name>ПередЗаписью</name>
+  </handlers>
+  <handlers>
     <event>OnCreateAtServer</event>
     <name>ПриСозданииНаСервере</name>
   </handlers>
@@ -401,7 +405,7 @@
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:e7d51ada-f286-4519-bfae-ece95dd4d7b0</command>
         <group>FormNavigationPanelImportant</group>
         <index>1</index>
       </cmiFragmentRecord>

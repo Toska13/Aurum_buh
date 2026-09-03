@@ -111,6 +111,46 @@
     <dataHistory>Use</dataHistory>
     <fillValue xsi:type="core:UndefinedValue"/>
   </resources>
+  <resources uuid="609886f6-646e-4f50-80ea-b7b5feaf38d2">
+    <name>НадбавкаБюджетная</name>
+    <synonym>
+      <key>ru</key>
+      <value>Надбавка к бюдж.тарифу, в %</value>
+    </synonym>
+    <comment>АПК:58</comment>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="8ce0a1d0-2b49-40db-98f2-0a7335e923b8">
+    <name>СкидкаБюджетная</name>
+    <synonym>
+      <key>ru</key>
+      <value>Скидка к бюдж.тарифу, в %</value>
+    </synonym>
+    <comment>АПК:58</comment>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
   <dimensions uuid="6a9db07f-7f2b-4245-aa46-ed3ed3b5a2d7">
     <name>Организация</name>
     <synonym>

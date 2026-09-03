@@ -11,6 +11,8 @@
   <content>Report.РегламентированныйОтчетНДС</content>
   <content>CommonModule.ПроверкаКонтрагентовБРОКлиентСервер</content>
   <content>CommonModule.ПроверкаКонтрагентовБРОВызовСервера</content>
+  <content>3fff194c-4400-422b-9c1a-af0611571a54</content>
+  <content>a6b717b8-7d03-40c7-996e-3d34aa4845d8</content>
   <content>Report.ОтчетПоНекорректнымКонтрагентам</content>
   <parentSubsystem>Subsystem.РегламентированнаяОтчетность</parentSubsystem>
 </mdclass:Subsystem>

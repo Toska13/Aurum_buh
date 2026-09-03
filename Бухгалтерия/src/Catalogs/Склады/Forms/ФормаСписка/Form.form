@@ -893,7 +893,7 @@
   <commandInterface>
     <navigationPanel>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:c50c382a-c55f-4f88-93be-faf99358acb8</command>
         <type>Added</type>
         <group>FormNavigationPanelGoTo</group>
         <index>0</index>
@@ -902,5 +902,7 @@
     </navigationPanel>
     <commandBar/>
   </commandInterface>
-  <extInfo xsi:type="form:DynamicListFormExtInfo"/>
+  <extInfo xsi:type="form:DynamicListFormExtInfo">
+    <groupList>2:02023637-7868-4a5f-8576-835a76e0c9ba</groupList>
+  </extInfo>
 </form:Form>

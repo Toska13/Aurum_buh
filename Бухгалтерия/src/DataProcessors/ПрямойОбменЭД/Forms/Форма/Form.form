@@ -765,6 +765,9 @@
     <edit>
       <common>true</common>
     </edit>
+    <settingsSavedData xsi:type="form:DataPath">
+      <segments>1/0:a698e10c-1196-426b-a6c2-201d423d585e</segments>
+    </settingsSavedData>
     <main>true</main>
     <additionalColumns>
       <tablePath xsi:type="form:DataPath">

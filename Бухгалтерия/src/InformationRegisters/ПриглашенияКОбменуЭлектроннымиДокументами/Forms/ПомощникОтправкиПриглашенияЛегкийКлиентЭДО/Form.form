@@ -578,63 +578,24 @@
           <items xsi:type="form:FormGroup">
             <name>СтраницаПолучательВводИдентификатора</name>
             <id>54</id>
-            <items xsi:type="form:Decoration">
-              <name>НадписьВводУчетнаяЗаписьКонтрагента</name>
-              <id>44</id>
-              <title>
-                <key>ru</key>
-                <value>Идентификатор:</value>
-              </title>
-              <visible>true</visible>
-              <enabled>true</enabled>
-              <userVisible>
-                <common>true</common>
-              </userVisible>
-              <extendedTooltip>
-                <name>НадписьВводУчетнаяЗаписьКонтрагентаРасширеннаяПодсказка</name>
-                <id>46</id>
-                <type>Label</type>
-                <autoMaxWidth>true</autoMaxWidth>
-                <autoMaxHeight>true</autoMaxHeight>
-                <extInfo xsi:type="form:LabelDecorationExtInfo">
-                  <horizontalAlign>Left</horizontalAlign>
-                </extInfo>
-              </extendedTooltip>
-              <contextMenu>
-                <name>НадписьВводУчетнаяЗаписьКонтрагентаКонтекстноеМеню</name>
-                <id>45</id>
-                <autoFill>true</autoFill>
-              </contextMenu>
-              <type>Label</type>
-              <width>11</width>
-              <autoMaxWidth>true</autoMaxWidth>
-              <autoMaxHeight>true</autoMaxHeight>
-              <extInfo xsi:type="form:LabelDecorationExtInfo">
-                <horizontalAlign>Left</horizontalAlign>
-              </extInfo>
-            </items>
             <items xsi:type="form:FormGroup">
-              <name>ГруппаВводИдентификатора</name>
-              <id>232</id>
-              <items xsi:type="form:FormField">
-                <name>ИдентификаторКонтрагентаВвод</name>
-                <id>41</id>
+              <name>ПолучательВводИдентификатора</name>
+              <id>290</id>
+              <items xsi:type="form:Decoration">
+                <name>НадписьВводУчетнаяЗаписьКонтрагента</name>
+                <id>44</id>
+                <title>
+                  <key>ru</key>
+                  <value>Идентификатор:</value>
+                </title>
                 <visible>true</visible>
                 <enabled>true</enabled>
                 <userVisible>
                   <common>true</common>
                 </userVisible>
-                <dataPath xsi:type="form:DataPath">
-                  <segments>ИдентификаторКонтрагента</segments>
-                </dataPath>
-                <titleLocation>None</titleLocation>
-                <handlers>
-                  <event>OnChange</event>
-                  <name>ИдентификаторКонтрагентаВводПриИзменении</name>
-                </handlers>
                 <extendedTooltip>
-                  <name>ИдентификаторКонтрагентаВводРасширеннаяПодсказка</name>
-                  <id>43</id>
+                  <name>НадписьВводУчетнаяЗаписьКонтрагентаРасширеннаяПодсказка</name>
+                  <id>46</id>
                   <type>Label</type>
                   <autoMaxWidth>true</autoMaxWidth>
                   <autoMaxHeight>true</autoMaxHeight>
@@ -643,47 +604,422 @@
                   </extInfo>
                 </extendedTooltip>
                 <contextMenu>
-                  <name>ИдентификаторКонтрагентаВводКонтекстноеМеню</name>
-                  <id>42</id>
+                  <name>НадписьВводУчетнаяЗаписьКонтрагентаКонтекстноеМеню</name>
+                  <id>45</id>
                   <autoFill>true</autoFill>
                 </contextMenu>
-                <type>InputField</type>
-                <editMode>Enter</editMode>
-                <showInHeader>true</showInHeader>
-                <headerHorizontalAlign>Left</headerHorizontalAlign>
-                <showInFooter>true</showInFooter>
-                <extInfo xsi:type="form:InputFieldExtInfo">
+                <type>Label</type>
+                <width>11</width>
+                <autoMaxWidth>true</autoMaxWidth>
+                <autoMaxHeight>true</autoMaxHeight>
+                <extInfo xsi:type="form:LabelDecorationExtInfo">
+                  <horizontalAlign>Left</horizontalAlign>
+                </extInfo>
+              </items>
+              <items xsi:type="form:FormGroup">
+                <name>ГруппаВводИдентификатора</name>
+                <id>232</id>
+                <items xsi:type="form:FormField">
+                  <name>ИдентификаторКонтрагентаВвод</name>
+                  <id>41</id>
+                  <visible>true</visible>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <dataPath xsi:type="form:DataPath">
+                    <segments>ИдентификаторКонтрагента</segments>
+                  </dataPath>
+                  <titleLocation>None</titleLocation>
                   <handlers>
-                    <event>EditTextChange</event>
-                    <name>ИдентификаторКонтрагентаВводИзменениеТекстаРедактирования</name>
+                    <event>OnChange</event>
+                    <name>ИдентификаторКонтрагентаВводПриИзменении</name>
                   </handlers>
-                  <autoMaxHeight>true</autoMaxHeight>
-                  <wrap>true</wrap>
-                  <autoMarkIncomplete>true</autoMarkIncomplete>
-                  <chooseType>true</chooseType>
-                  <typeDomainEnabled>true</typeDomainEnabled>
-                  <textEdit>true</textEdit>
-                  <editTextUpdate>DontUse</editTextUpdate>
-                  <inputHint>
+                  <extendedTooltip>
+                    <name>ИдентификаторКонтрагентаВводРасширеннаяПодсказка</name>
+                    <id>43</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>ИдентификаторКонтрагентаВводКонтекстноеМеню</name>
+                    <id>42</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <type>InputField</type>
+                  <editMode>Enter</editMode>
+                  <showInHeader>true</showInHeader>
+                  <headerHorizontalAlign>Left</headerHorizontalAlign>
+                  <showInFooter>true</showInFooter>
+                  <extInfo xsi:type="form:InputFieldExtInfo">
+                    <handlers>
+                      <event>EditTextChange</event>
+                      <name>ИдентификаторКонтрагентаВводИзменениеТекстаРедактирования</name>
+                    </handlers>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <wrap>true</wrap>
+                    <autoMarkIncomplete>true</autoMarkIncomplete>
+                    <chooseType>true</chooseType>
+                    <typeDomainEnabled>true</typeDomainEnabled>
+                    <textEdit>true</textEdit>
+                    <editTextUpdate>DontUse</editTextUpdate>
+                    <inputHint>
+                      <key>ru</key>
+                      <value>Введите идентификатор участника ЭДО (запросите у контрагента)</value>
+                    </inputHint>
+                  </extInfo>
+                </items>
+                <items xsi:type="form:Decoration">
+                  <name>ИдентификаторКонтрагентаВводНеКорректен</name>
+                  <id>229</id>
+                  <title>
                     <key>ru</key>
-                    <value>Введите идентификатор участника ЭДО (запросите у контрагента)</value>
-                  </inputHint>
-                </extInfo>
-              </items>
-              <items xsi:type="form:Decoration">
-                <name>ИдентификаторКонтрагентаВводНеКорректен</name>
-                <id>229</id>
-                <title>
-                  <key>ru</key>
-                  <value>Идентификатор заполнен неверно</value>
-                </title>
+                    <value>Идентификатор заполнен неверно</value>
+                  </title>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <extendedTooltip>
+                    <name>ИдентификаторКонтрагентаВводНеКорректенРасширеннаяПодсказка</name>
+                    <id>231</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <contextMenu>
+                    <name>ИдентификаторКонтрагентаВводНеКорректенКонтекстноеМеню</name>
+                    <id>230</id>
+                    <autoFill>true</autoFill>
+                  </contextMenu>
+                  <type>Label</type>
+                  <autoMaxWidth>true</autoMaxWidth>
+                  <autoMaxHeight>true</autoMaxHeight>
+                  <textColor xsi:type="core:ColorRef">
+                    <color>Style.ПоясняющийТекст</color>
+                  </textColor>
+                  <extInfo xsi:type="form:LabelDecorationExtInfo">
+                    <horizontalAlign>Left</horizontalAlign>
+                  </extInfo>
+                </items>
+                <items xsi:type="form:FormGroup">
+                  <name>ГруппаИдентификаторКонтрагентаИнформация</name>
+                  <id>322</id>
+                  <items xsi:type="form:FormGroup">
+                    <name>ГруппаИдентификаторКонтрагентаИнформацияЛево</name>
+                    <id>324</id>
+                    <items xsi:type="form:Decoration">
+                      <name>ИдентификаторКонтрагентаИнформацияОператор</name>
+                      <id>328</id>
+                      <title>
+                        <key>ru</key>
+                        <value>Оператор:</value>
+                      </title>
+                      <visible>true</visible>
+                      <enabled>true</enabled>
+                      <userVisible>
+                        <common>true</common>
+                      </userVisible>
+                      <extendedTooltip>
+                        <name>ИдентификаторКонтрагентаИнформацияОператорРасширеннаяПодсказка</name>
+                        <id>330</id>
+                        <type>Label</type>
+                        <autoMaxWidth>true</autoMaxWidth>
+                        <autoMaxHeight>true</autoMaxHeight>
+                        <extInfo xsi:type="form:LabelDecorationExtInfo">
+                          <horizontalAlign>Left</horizontalAlign>
+                        </extInfo>
+                      </extendedTooltip>
+                      <contextMenu>
+                        <name>ИдентификаторКонтрагентаИнформацияОператорКонтекстноеМеню</name>
+                        <id>329</id>
+                        <autoFill>true</autoFill>
+                      </contextMenu>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </items>
+                    <items xsi:type="form:Decoration">
+                      <name>ИдентификаторКонтрагентаИнформацияНазначение</name>
+                      <id>331</id>
+                      <title>
+                        <key>ru</key>
+                        <value>Назначение:</value>
+                      </title>
+                      <visible>true</visible>
+                      <enabled>true</enabled>
+                      <userVisible>
+                        <common>true</common>
+                      </userVisible>
+                      <extendedTooltip>
+                        <name>ИдентификаторКонтрагентаИнформацияНазначениеРасширеннаяПодсказка</name>
+                        <id>333</id>
+                        <type>Label</type>
+                        <autoMaxWidth>true</autoMaxWidth>
+                        <autoMaxHeight>true</autoMaxHeight>
+                        <extInfo xsi:type="form:LabelDecorationExtInfo">
+                          <horizontalAlign>Left</horizontalAlign>
+                        </extInfo>
+                      </extendedTooltip>
+                      <contextMenu>
+                        <name>ИдентификаторКонтрагентаИнформацияНазначениеКонтекстноеМеню</name>
+                        <id>332</id>
+                        <autoFill>true</autoFill>
+                      </contextMenu>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </items>
+                    <items xsi:type="form:Decoration">
+                      <name>ИдентификаторКонтрагентаИнформацияДокументы</name>
+                      <id>334</id>
+                      <title>
+                        <key>ru</key>
+                        <value>Документы:</value>
+                      </title>
+                      <visible>true</visible>
+                      <enabled>true</enabled>
+                      <userVisible>
+                        <common>true</common>
+                      </userVisible>
+                      <extendedTooltip>
+                        <name>ИдентификаторКонтрагентаИнформацияДокументыРасширеннаяПодсказка</name>
+                        <id>336</id>
+                        <type>Label</type>
+                        <autoMaxWidth>true</autoMaxWidth>
+                        <autoMaxHeight>true</autoMaxHeight>
+                        <extInfo xsi:type="form:LabelDecorationExtInfo">
+                          <horizontalAlign>Left</horizontalAlign>
+                        </extInfo>
+                      </extendedTooltip>
+                      <contextMenu>
+                        <name>ИдентификаторКонтрагентаИнформацияДокументыКонтекстноеМеню</name>
+                        <id>335</id>
+                        <autoFill>true</autoFill>
+                      </contextMenu>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </items>
+                    <visible>true</visible>
+                    <enabled>true</enabled>
+                    <userVisible>
+                      <common>true</common>
+                    </userVisible>
+                    <title>
+                      <key>ru</key>
+                      <value>Группа идентификатор контрагента информация лево</value>
+                    </title>
+                    <extendedTooltip>
+                      <name>ГруппаИдентификаторКонтрагентаИнформацияЛевоРасширеннаяПодсказка</name>
+                      <id>325</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <type>UsualGroup</type>
+                    <extInfo xsi:type="form:UsualGroupExtInfo">
+                      <group>Vertical</group>
+                      <behavior>Auto</behavior>
+                      <showLeftMargin>true</showLeftMargin>
+                      <united>true</united>
+                      <throughAlign>Auto</throughAlign>
+                      <currentRowUse>Auto</currentRowUse>
+                    </extInfo>
+                  </items>
+                  <items xsi:type="form:FormGroup">
+                    <name>ГруппаИдентификаторКонтрагентаИнформацияПраво</name>
+                    <id>326</id>
+                    <items xsi:type="form:Decoration">
+                      <name>ОператорКонтрагента</name>
+                      <id>277</id>
+                      <title>
+                        <key>ru</key>
+                        <value>Неизвестно</value>
+                      </title>
+                      <visible>true</visible>
+                      <enabled>true</enabled>
+                      <userVisible>
+                        <common>true</common>
+                      </userVisible>
+                      <extendedTooltip>
+                        <name>ОператорКонтрагентаРасширеннаяПодсказка</name>
+                        <id>279</id>
+                        <type>Label</type>
+                        <autoMaxWidth>true</autoMaxWidth>
+                        <autoMaxHeight>true</autoMaxHeight>
+                        <extInfo xsi:type="form:LabelDecorationExtInfo">
+                          <horizontalAlign>Left</horizontalAlign>
+                        </extInfo>
+                      </extendedTooltip>
+                      <contextMenu>
+                        <name>ОператорКонтрагентаКонтекстноеМеню</name>
+                        <id>278</id>
+                        <autoFill>true</autoFill>
+                      </contextMenu>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </items>
+                    <items xsi:type="form:Decoration">
+                      <name>НазначениеКонтрагента</name>
+                      <id>337</id>
+                      <title>
+                        <key>ru</key>
+                        <value>Назначение контрагента</value>
+                      </title>
+                      <visible>true</visible>
+                      <enabled>true</enabled>
+                      <userVisible>
+                        <common>true</common>
+                      </userVisible>
+                      <extendedTooltip>
+                        <name>НазначениеКонтрагентаРасширеннаяПодсказка</name>
+                        <id>339</id>
+                        <type>Label</type>
+                        <autoMaxWidth>true</autoMaxWidth>
+                        <autoMaxHeight>true</autoMaxHeight>
+                        <extInfo xsi:type="form:LabelDecorationExtInfo">
+                          <horizontalAlign>Left</horizontalAlign>
+                        </extInfo>
+                      </extendedTooltip>
+                      <contextMenu>
+                        <name>НазначениеКонтрагентаКонтекстноеМеню</name>
+                        <id>338</id>
+                        <autoFill>true</autoFill>
+                      </contextMenu>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </items>
+                    <items xsi:type="form:Decoration">
+                      <name>ДокументыКонтрагента</name>
+                      <id>314</id>
+                      <title>
+                        <key>ru</key>
+                        <value>Документы</value>
+                      </title>
+                      <visible>true</visible>
+                      <enabled>true</enabled>
+                      <userVisible>
+                        <common>true</common>
+                      </userVisible>
+                      <extendedTooltip>
+                        <name>ДокументыКонтрагентаРасширеннаяПодсказка</name>
+                        <id>316</id>
+                        <type>Label</type>
+                        <autoMaxWidth>true</autoMaxWidth>
+                        <autoMaxHeight>true</autoMaxHeight>
+                        <extInfo xsi:type="form:LabelDecorationExtInfo">
+                          <horizontalAlign>Left</horizontalAlign>
+                        </extInfo>
+                      </extendedTooltip>
+                      <contextMenu>
+                        <name>ДокументыКонтрагентаКонтекстноеМеню</name>
+                        <id>315</id>
+                        <autoFill>true</autoFill>
+                      </contextMenu>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </items>
+                    <visible>true</visible>
+                    <enabled>true</enabled>
+                    <userVisible>
+                      <common>true</common>
+                    </userVisible>
+                    <title>
+                      <key>ru</key>
+                      <value>Группа идентификатор контрагента информация право</value>
+                    </title>
+                    <extendedTooltip>
+                      <name>ГруппаИдентификаторКонтрагентаИнформацияПравоРасширеннаяПодсказка</name>
+                      <id>327</id>
+                      <type>Label</type>
+                      <autoMaxWidth>true</autoMaxWidth>
+                      <autoMaxHeight>true</autoMaxHeight>
+                      <extInfo xsi:type="form:LabelDecorationExtInfo">
+                        <horizontalAlign>Left</horizontalAlign>
+                      </extInfo>
+                    </extendedTooltip>
+                    <type>UsualGroup</type>
+                    <extInfo xsi:type="form:UsualGroupExtInfo">
+                      <group>Vertical</group>
+                      <behavior>Auto</behavior>
+                      <showLeftMargin>true</showLeftMargin>
+                      <united>true</united>
+                      <throughAlign>Auto</throughAlign>
+                      <currentRowUse>Auto</currentRowUse>
+                    </extInfo>
+                  </items>
+                  <enabled>true</enabled>
+                  <userVisible>
+                    <common>true</common>
+                  </userVisible>
+                  <title>
+                    <key>ru</key>
+                    <value>Группа идентификатор контрагента информация</value>
+                  </title>
+                  <extendedTooltip>
+                    <name>ГруппаИдентификаторКонтрагентаИнформацияРасширеннаяПодсказка</name>
+                    <id>323</id>
+                    <type>Label</type>
+                    <autoMaxWidth>true</autoMaxWidth>
+                    <autoMaxHeight>true</autoMaxHeight>
+                    <extInfo xsi:type="form:LabelDecorationExtInfo">
+                      <horizontalAlign>Left</horizontalAlign>
+                    </extInfo>
+                  </extendedTooltip>
+                  <type>UsualGroup</type>
+                  <extInfo xsi:type="form:UsualGroupExtInfo">
+                    <group>AlwaysHorizontal</group>
+                    <behavior>Auto</behavior>
+                    <showLeftMargin>true</showLeftMargin>
+                    <united>true</united>
+                    <throughAlign>Auto</throughAlign>
+                    <currentRowUse>Auto</currentRowUse>
+                  </extInfo>
+                </items>
+                <visible>true</visible>
                 <enabled>true</enabled>
                 <userVisible>
                   <common>true</common>
                 </userVisible>
+                <title>
+                  <key>ru</key>
+                  <value>Группа1</value>
+                </title>
                 <extendedTooltip>
-                  <name>ИдентификаторКонтрагентаВводНеКорректенРасширеннаяПодсказка</name>
-                  <id>231</id>
+                  <name>ГруппаВводИдентификатораРасширеннаяПодсказка</name>
+                  <id>233</id>
                   <type>Label</type>
                   <autoMaxWidth>true</autoMaxWidth>
                   <autoMaxHeight>true</autoMaxHeight>
@@ -691,52 +1027,14 @@
                     <horizontalAlign>Left</horizontalAlign>
                   </extInfo>
                 </extendedTooltip>
-                <contextMenu>
-                  <name>ИдентификаторКонтрагентаВводНеКорректенКонтекстноеМеню</name>
-                  <id>230</id>
-                  <autoFill>true</autoFill>
-                </contextMenu>
-                <type>Label</type>
-                <autoMaxWidth>true</autoMaxWidth>
-                <autoMaxHeight>true</autoMaxHeight>
-                <textColor xsi:type="core:ColorRef">
-                  <color>Style.ПоясняющийТекст</color>
-                </textColor>
-                <extInfo xsi:type="form:LabelDecorationExtInfo">
-                  <horizontalAlign>Left</horizontalAlign>
-                </extInfo>
-              </items>
-              <items xsi:type="form:Decoration">
-                <name>ОператорКонтрагента</name>
-                <id>277</id>
-                <title>
-                  <key>ru</key>
-                  <value>Неизвестно</value>
-                </title>
-                <enabled>true</enabled>
-                <userVisible>
-                  <common>true</common>
-                </userVisible>
-                <extendedTooltip>
-                  <name>ОператорКонтрагентаРасширеннаяПодсказка</name>
-                  <id>279</id>
-                  <type>Label</type>
-                  <autoMaxWidth>true</autoMaxWidth>
-                  <autoMaxHeight>true</autoMaxHeight>
-                  <extInfo xsi:type="form:LabelDecorationExtInfo">
-                    <horizontalAlign>Left</horizontalAlign>
-                  </extInfo>
-                </extendedTooltip>
-                <contextMenu>
-                  <name>ОператорКонтрагентаКонтекстноеМеню</name>
-                  <id>278</id>
-                  <autoFill>true</autoFill>
-                </contextMenu>
-                <type>Label</type>
-                <autoMaxWidth>true</autoMaxWidth>
-                <autoMaxHeight>true</autoMaxHeight>
-                <extInfo xsi:type="form:LabelDecorationExtInfo">
-                  <horizontalAlign>Left</horizontalAlign>
+                <type>UsualGroup</type>
+                <extInfo xsi:type="form:UsualGroupExtInfo">
+                  <group>Vertical</group>
+                  <behavior>Auto</behavior>
+                  <showLeftMargin>true</showLeftMargin>
+                  <united>true</united>
+                  <throughAlign>Auto</throughAlign>
+                  <currentRowUse>Auto</currentRowUse>
                 </extInfo>
               </items>
               <visible>true</visible>
@@ -746,11 +1044,11 @@
               </userVisible>
               <title>
                 <key>ru</key>
-                <value>Группа1</value>
+                <value>Получатель ввод идентификатора</value>
               </title>
               <extendedTooltip>
-                <name>ГруппаВводИдентификатораРасширеннаяПодсказка</name>
-                <id>233</id>
+                <name>ПолучательВводИдентификатораРасширеннаяПодсказка</name>
+                <id>291</id>
                 <type>Label</type>
                 <autoMaxWidth>true</autoMaxWidth>
                 <autoMaxHeight>true</autoMaxHeight>
@@ -760,7 +1058,7 @@
               </extendedTooltip>
               <type>UsualGroup</type>
               <extInfo xsi:type="form:UsualGroupExtInfo">
-                <group>Vertical</group>
+                <group>AlwaysHorizontal</group>
                 <behavior>Auto</behavior>
                 <showLeftMargin>true</showLeftMargin>
                 <united>true</united>
@@ -789,7 +1087,7 @@
             </extendedTooltip>
             <type>Page</type>
             <extInfo xsi:type="form:PageGroupExtInfo">
-              <group>AlwaysHorizontal</group>
+              <group>Vertical</group>
               <showTitle>true</showTitle>
             </extInfo>
           </items>
@@ -1071,6 +1369,114 @@
                       <type>ColumnGroup</type>
                       <extInfo xsi:type="form:ColumnGroupExtInfo">
                         <group>InCell</group>
+                        <showTitle>true</showTitle>
+                      </extInfo>
+                    </items>
+                    <items xsi:type="form:FormGroup">
+                      <name>УчетныеЗаписиКонтрагентаГруппаДокументы</name>
+                      <id>320</id>
+                      <items xsi:type="form:FormField">
+                        <name>УчетныеЗаписиКонтрагентаСтатусПриглашений</name>
+                        <id>358</id>
+                        <visible>true</visible>
+                        <enabled>true</enabled>
+                        <userVisible>
+                          <common>true</common>
+                        </userVisible>
+                        <dataPath xsi:type="form:DataPath">
+                          <segments>УчетныеЗаписиКонтрагента.СтатусПриглашений</segments>
+                        </dataPath>
+                        <extendedTooltip>
+                          <name>УчетныеЗаписиКонтрагентаСтатусПриглашенийРасширеннаяПодсказка</name>
+                          <id>360</id>
+                          <type>Label</type>
+                          <autoMaxWidth>true</autoMaxWidth>
+                          <autoMaxHeight>true</autoMaxHeight>
+                          <extInfo xsi:type="form:LabelDecorationExtInfo">
+                            <horizontalAlign>Left</horizontalAlign>
+                          </extInfo>
+                        </extendedTooltip>
+                        <contextMenu>
+                          <name>УчетныеЗаписиКонтрагентаСтатусПриглашенийКонтекстноеМеню</name>
+                          <id>359</id>
+                          <autoFill>true</autoFill>
+                        </contextMenu>
+                        <type>InputField</type>
+                        <editMode>Enter</editMode>
+                        <showInHeader>true</showInHeader>
+                        <headerHorizontalAlign>Left</headerHorizontalAlign>
+                        <showInFooter>true</showInFooter>
+                        <extInfo xsi:type="form:InputFieldExtInfo">
+                          <autoMaxWidth>true</autoMaxWidth>
+                          <autoMaxHeight>true</autoMaxHeight>
+                          <wrap>true</wrap>
+                          <chooseType>true</chooseType>
+                          <typeDomainEnabled>true</typeDomainEnabled>
+                          <textEdit>true</textEdit>
+                        </extInfo>
+                      </items>
+                      <items xsi:type="form:FormField">
+                        <name>УчетныеЗаписиКонтрагентаПоддерживаемыеТипыДокументов</name>
+                        <id>311</id>
+                        <visible>true</visible>
+                        <enabled>true</enabled>
+                        <userVisible>
+                          <common>true</common>
+                        </userVisible>
+                        <dataPath xsi:type="form:DataPath">
+                          <segments>УчетныеЗаписиКонтрагента.ПоддерживаемыеТипыДокументов</segments>
+                        </dataPath>
+                        <extendedTooltip>
+                          <name>УчетныеЗаписиКонтрагентаПоддерживаемыеТипыДокументовРасширеннаяПодсказка</name>
+                          <id>313</id>
+                          <type>Label</type>
+                          <autoMaxWidth>true</autoMaxWidth>
+                          <autoMaxHeight>true</autoMaxHeight>
+                          <extInfo xsi:type="form:LabelDecorationExtInfo">
+                            <horizontalAlign>Left</horizontalAlign>
+                          </extInfo>
+                        </extendedTooltip>
+                        <contextMenu>
+                          <name>УчетныеЗаписиКонтрагентаПоддерживаемыеТипыДокументовКонтекстноеМеню</name>
+                          <id>312</id>
+                          <autoFill>true</autoFill>
+                        </contextMenu>
+                        <type>InputField</type>
+                        <editMode>Enter</editMode>
+                        <showInHeader>true</showInHeader>
+                        <headerHorizontalAlign>Left</headerHorizontalAlign>
+                        <showInFooter>true</showInFooter>
+                        <extInfo xsi:type="form:InputFieldExtInfo">
+                          <autoMaxWidth>true</autoMaxWidth>
+                          <autoMaxHeight>true</autoMaxHeight>
+                          <wrap>true</wrap>
+                          <chooseType>true</chooseType>
+                          <typeDomainEnabled>true</typeDomainEnabled>
+                          <textEdit>true</textEdit>
+                        </extInfo>
+                      </items>
+                      <visible>true</visible>
+                      <enabled>true</enabled>
+                      <userVisible>
+                        <common>true</common>
+                      </userVisible>
+                      <title>
+                        <key>ru</key>
+                        <value>Учетные записи контрагента группа документы</value>
+                      </title>
+                      <extendedTooltip>
+                        <name>УчетныеЗаписиКонтрагентаГруппаДокументыРасширеннаяПодсказка</name>
+                        <id>321</id>
+                        <type>Label</type>
+                        <autoMaxWidth>true</autoMaxWidth>
+                        <autoMaxHeight>true</autoMaxHeight>
+                        <extInfo xsi:type="form:LabelDecorationExtInfo">
+                          <horizontalAlign>Left</horizontalAlign>
+                        </extInfo>
+                      </extendedTooltip>
+                      <type>ColumnGroup</type>
+                      <extInfo xsi:type="form:ColumnGroupExtInfo">
+                        <group>Vertical</group>
                         <showTitle>true</showTitle>
                       </extInfo>
                     </items>
@@ -1454,20 +1860,288 @@
                       <horizontalAlign>Left</horizontalAlign>
                     </extInfo>
                   </items>
-                  <items xsi:type="form:Decoration">
-                    <name>ОператорКонтрагентаНаСтраницеВыбора</name>
-                    <id>274</id>
-                    <title>
-                      <key>ru</key>
-                      <value>Неизвестно</value>
-                    </title>
+                  <items xsi:type="form:FormGroup">
+                    <name>ГруппаИдентификаторКонтрагентаИнформацияНаСтраницеВыбора</name>
+                    <id>340</id>
+                    <items xsi:type="form:FormGroup">
+                      <name>ГруппаИдентификаторКонтрагентаИнформацияНаСтраницеВыбораЛево</name>
+                      <id>342</id>
+                      <items xsi:type="form:Decoration">
+                        <name>ИдентификаторКонтрагентаИнформацияНаСтраницеВыбораИнформацияОператор</name>
+                        <id>349</id>
+                        <title>
+                          <key>ru</key>
+                          <value>Оператор:</value>
+                        </title>
+                        <visible>true</visible>
+                        <enabled>true</enabled>
+                        <userVisible>
+                          <common>true</common>
+                        </userVisible>
+                        <extendedTooltip>
+                          <name>ИдентификаторКонтрагентаИнформацияНаСтраницеВыбораИнформацияОператорРасширеннаяПодсказка</name>
+                          <id>351</id>
+                          <type>Label</type>
+                          <autoMaxWidth>true</autoMaxWidth>
+                          <autoMaxHeight>true</autoMaxHeight>
+                          <extInfo xsi:type="form:LabelDecorationExtInfo">
+                            <horizontalAlign>Left</horizontalAlign>
+                          </extInfo>
+                        </extendedTooltip>
+                        <contextMenu>
+                          <name>ИдентификаторКонтрагентаИнформацияНаСтраницеВыбораИнформацияОператорКонтекстноеМеню</name>
+                          <id>350</id>
+                          <autoFill>true</autoFill>
+                        </contextMenu>
+                        <type>Label</type>
+                        <autoMaxWidth>true</autoMaxWidth>
+                        <autoMaxHeight>true</autoMaxHeight>
+                        <extInfo xsi:type="form:LabelDecorationExtInfo">
+                          <horizontalAlign>Left</horizontalAlign>
+                        </extInfo>
+                      </items>
+                      <items xsi:type="form:Decoration">
+                        <name>ИдентификаторКонтрагентаИнформацияНаСтраницеВыбораИнформацияНазначение</name>
+                        <id>352</id>
+                        <title>
+                          <key>ru</key>
+                          <value>Назначение:</value>
+                        </title>
+                        <visible>true</visible>
+                        <enabled>true</enabled>
+                        <userVisible>
+                          <common>true</common>
+                        </userVisible>
+                        <extendedTooltip>
+                          <name>ИдентификаторКонтрагентаИнформацияНаСтраницеВыбораИнформацияНазначениеРасширеннаяПодсказка</name>
+                          <id>354</id>
+                          <type>Label</type>
+                          <autoMaxWidth>true</autoMaxWidth>
+                          <autoMaxHeight>true</autoMaxHeight>
+                          <extInfo xsi:type="form:LabelDecorationExtInfo">
+                            <horizontalAlign>Left</horizontalAlign>
+                          </extInfo>
+                        </extendedTooltip>
+                        <contextMenu>
+                          <name>ИдентификаторКонтрагентаИнформацияНаСтраницеВыбораИнформацияНазначениеКонтекстноеМеню</name>
+                          <id>353</id>
+                          <autoFill>true</autoFill>
+                        </contextMenu>
+                        <type>Label</type>
+                        <autoMaxWidth>true</autoMaxWidth>
+                        <autoMaxHeight>true</autoMaxHeight>
+                        <extInfo xsi:type="form:LabelDecorationExtInfo">
+                          <horizontalAlign>Left</horizontalAlign>
+                        </extInfo>
+                      </items>
+                      <items xsi:type="form:Decoration">
+                        <name>ИдентификаторКонтрагентаИнформацияНаСтраницеВыбораИнформацияДокументы</name>
+                        <id>355</id>
+                        <title>
+                          <key>ru</key>
+                          <value>Документы:</value>
+                        </title>
+                        <visible>true</visible>
+                        <enabled>true</enabled>
+                        <userVisible>
+                          <common>true</common>
+                        </userVisible>
+                        <extendedTooltip>
+                          <name>ИдентификаторКонтрагентаИнформацияНаСтраницеВыбораИнформацияДокументыРасширеннаяПодсказка</name>
+                          <id>357</id>
+                          <type>Label</type>
+                          <autoMaxWidth>true</autoMaxWidth>
+                          <autoMaxHeight>true</autoMaxHeight>
+                          <extInfo xsi:type="form:LabelDecorationExtInfo">
+                            <horizontalAlign>Left</horizontalAlign>
+                          </extInfo>
+                        </extendedTooltip>
+                        <contextMenu>
+                          <name>ИдентификаторКонтрагентаИнформацияНаСтраницеВыбораИнформацияДокументыКонтекстноеМеню</name>
+                          <id>356</id>
+                          <autoFill>true</autoFill>
+                        </contextMenu>
+                        <type>Label</type>
+                        <autoMaxWidth>true</autoMaxWidth>
+                        <autoMaxHeight>true</autoMaxHeight>
+                        <extInfo xsi:type="form:LabelDecorationExtInfo">
+                          <horizontalAlign>Left</horizontalAlign>
+                        </extInfo>
+                      </items>
+                      <visible>true</visible>
+                      <enabled>true</enabled>
+                      <userVisible>
+                        <common>true</common>
+                      </userVisible>
+                      <title>
+                        <key>ru</key>
+                        <value>Группа идентификатор контрагента информация на странице выбора лево</value>
+                      </title>
+                      <extendedTooltip>
+                        <name>ГруппаИдентификаторКонтрагентаИнформацияНаСтраницеВыбораЛевоРасширеннаяПодсказка</name>
+                        <id>343</id>
+                        <type>Label</type>
+                        <autoMaxWidth>true</autoMaxWidth>
+                        <autoMaxHeight>true</autoMaxHeight>
+                        <extInfo xsi:type="form:LabelDecorationExtInfo">
+                          <horizontalAlign>Left</horizontalAlign>
+                        </extInfo>
+                      </extendedTooltip>
+                      <type>UsualGroup</type>
+                      <extInfo xsi:type="form:UsualGroupExtInfo">
+                        <group>Vertical</group>
+                        <behavior>Auto</behavior>
+                        <showLeftMargin>true</showLeftMargin>
+                        <united>true</united>
+                        <throughAlign>Auto</throughAlign>
+                        <currentRowUse>Auto</currentRowUse>
+                      </extInfo>
+                    </items>
+                    <items xsi:type="form:FormGroup">
+                      <name>ГруппаИдентификаторКонтрагентаИнформацияНаСтраницеВыбораПраво</name>
+                      <id>344</id>
+                      <items xsi:type="form:Decoration">
+                        <name>ОператорКонтрагентаНаСтраницеВыбора</name>
+                        <id>274</id>
+                        <title>
+                          <key>ru</key>
+                          <value>Неизвестно</value>
+                        </title>
+                        <visible>true</visible>
+                        <enabled>true</enabled>
+                        <userVisible>
+                          <common>true</common>
+                        </userVisible>
+                        <extendedTooltip>
+                          <name>ОператорКонтрагентаНаСтраницеВыбораРасширеннаяПодсказка</name>
+                          <id>276</id>
+                          <type>Label</type>
+                          <autoMaxWidth>true</autoMaxWidth>
+                          <autoMaxHeight>true</autoMaxHeight>
+                          <extInfo xsi:type="form:LabelDecorationExtInfo">
+                            <horizontalAlign>Left</horizontalAlign>
+                          </extInfo>
+                        </extendedTooltip>
+                        <contextMenu>
+                          <name>ОператорКонтрагентаНаСтраницеВыбораКонтекстноеМеню</name>
+                          <id>275</id>
+                          <autoFill>true</autoFill>
+                        </contextMenu>
+                        <type>Label</type>
+                        <autoMaxWidth>true</autoMaxWidth>
+                        <autoMaxHeight>true</autoMaxHeight>
+                        <extInfo xsi:type="form:LabelDecorationExtInfo">
+                          <horizontalAlign>Left</horizontalAlign>
+                        </extInfo>
+                      </items>
+                      <items xsi:type="form:Decoration">
+                        <name>НазначениеКонтрагентаНаСтраницеВыбора</name>
+                        <id>346</id>
+                        <title>
+                          <key>ru</key>
+                          <value>Назначение контрагента</value>
+                        </title>
+                        <visible>true</visible>
+                        <enabled>true</enabled>
+                        <userVisible>
+                          <common>true</common>
+                        </userVisible>
+                        <extendedTooltip>
+                          <name>НазначениеКонтрагентаНаСтраницеВыбораРасширеннаяПодсказка</name>
+                          <id>348</id>
+                          <type>Label</type>
+                          <autoMaxWidth>true</autoMaxWidth>
+                          <autoMaxHeight>true</autoMaxHeight>
+                          <extInfo xsi:type="form:LabelDecorationExtInfo">
+                            <horizontalAlign>Left</horizontalAlign>
+                          </extInfo>
+                        </extendedTooltip>
+                        <contextMenu>
+                          <name>НазначениеКонтрагентаНаСтраницеВыбораКонтекстноеМеню</name>
+                          <id>347</id>
+                          <autoFill>true</autoFill>
+                        </contextMenu>
+                        <type>Label</type>
+                        <autoMaxWidth>true</autoMaxWidth>
+                        <autoMaxHeight>true</autoMaxHeight>
+                        <extInfo xsi:type="form:LabelDecorationExtInfo">
+                          <horizontalAlign>Left</horizontalAlign>
+                        </extInfo>
+                      </items>
+                      <items xsi:type="form:Decoration">
+                        <name>ДокументыКонтрагентаНаСтраницеВыбора</name>
+                        <id>317</id>
+                        <title>
+                          <key>ru</key>
+                          <value>Неизвестно</value>
+                        </title>
+                        <visible>true</visible>
+                        <enabled>true</enabled>
+                        <userVisible>
+                          <common>true</common>
+                        </userVisible>
+                        <extendedTooltip>
+                          <name>ДокументыКонтрагентаНаСтраницеВыбораРасширеннаяПодсказка</name>
+                          <id>319</id>
+                          <type>Label</type>
+                          <autoMaxWidth>true</autoMaxWidth>
+                          <autoMaxHeight>true</autoMaxHeight>
+                          <extInfo xsi:type="form:LabelDecorationExtInfo">
+                            <horizontalAlign>Left</horizontalAlign>
+                          </extInfo>
+                        </extendedTooltip>
+                        <contextMenu>
+                          <name>ДокументыКонтрагентаНаСтраницеВыбораКонтекстноеМеню</name>
+                          <id>318</id>
+                          <autoFill>true</autoFill>
+                        </contextMenu>
+                        <type>Label</type>
+                        <autoMaxWidth>true</autoMaxWidth>
+                        <autoMaxHeight>true</autoMaxHeight>
+                        <extInfo xsi:type="form:LabelDecorationExtInfo">
+                          <horizontalAlign>Left</horizontalAlign>
+                        </extInfo>
+                      </items>
+                      <visible>true</visible>
+                      <enabled>true</enabled>
+                      <userVisible>
+                        <common>true</common>
+                      </userVisible>
+                      <title>
+                        <key>ru</key>
+                        <value>Группа идентификатор контрагента информация на странице выбора право</value>
+                      </title>
+                      <extendedTooltip>
+                        <name>ГруппаИдентификаторКонтрагентаИнформацияНаСтраницеВыбораПравоРасширеннаяПодсказка</name>
+                        <id>345</id>
+                        <type>Label</type>
+                        <autoMaxWidth>true</autoMaxWidth>
+                        <autoMaxHeight>true</autoMaxHeight>
+                        <extInfo xsi:type="form:LabelDecorationExtInfo">
+                          <horizontalAlign>Left</horizontalAlign>
+                        </extInfo>
+                      </extendedTooltip>
+                      <type>UsualGroup</type>
+                      <extInfo xsi:type="form:UsualGroupExtInfo">
+                        <group>Vertical</group>
+                        <behavior>Auto</behavior>
+                        <showLeftMargin>true</showLeftMargin>
+                        <united>true</united>
+                        <throughAlign>Auto</throughAlign>
+                        <currentRowUse>Auto</currentRowUse>
+                      </extInfo>
+                    </items>
                     <enabled>true</enabled>
                     <userVisible>
                       <common>true</common>
                     </userVisible>
+                    <title>
+                      <key>ru</key>
+                      <value>Группа идентификатор контрагента информация на странице выбора</value>
+                    </title>
                     <extendedTooltip>
-                      <name>ОператорКонтрагентаНаСтраницеВыбораРасширеннаяПодсказка</name>
-                      <id>276</id>
+                      <name>ГруппаИдентификаторКонтрагентаИнформацияНаСтраницеВыбораРасширеннаяПодсказка</name>
+                      <id>341</id>
                       <type>Label</type>
                       <autoMaxWidth>true</autoMaxWidth>
                       <autoMaxHeight>true</autoMaxHeight>
@@ -1475,16 +2149,14 @@
                         <horizontalAlign>Left</horizontalAlign>
                       </extInfo>
                     </extendedTooltip>
-                    <contextMenu>
-                      <name>ОператорКонтрагентаНаСтраницеВыбораКонтекстноеМеню</name>
-                      <id>275</id>
-                      <autoFill>true</autoFill>
-                    </contextMenu>
-                    <type>Label</type>
-                    <autoMaxWidth>true</autoMaxWidth>
-                    <autoMaxHeight>true</autoMaxHeight>
-                    <extInfo xsi:type="form:LabelDecorationExtInfo">
-                      <horizontalAlign>Left</horizontalAlign>
+                    <type>UsualGroup</type>
+                    <extInfo xsi:type="form:UsualGroupExtInfo">
+                      <group>AlwaysHorizontal</group>
+                      <behavior>Auto</behavior>
+                      <showLeftMargin>true</showLeftMargin>
+                      <united>true</united>
+                      <throughAlign>Auto</throughAlign>
+                      <currentRowUse>Auto</currentRowUse>
                     </extInfo>
                   </items>
                   <visible>true</visible>
@@ -3174,6 +3846,77 @@
         <stringQualifiers>
           <length>2</length>
         </stringQualifiers>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
+    <columns>
+      <name>ПоддерживаемыеТипыДокументов</name>
+      <title>
+        <key>ru</key>
+        <value>Поддерживаемые типы документов</value>
+      </title>
+      <id>44</id>
+      <valueType>
+        <types>String</types>
+        <stringQualifiers/>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
+    <columns>
+      <name>СтатусПриглашений</name>
+      <title>
+        <key>ru</key>
+        <value>Статус приглашений</value>
+      </title>
+      <id>45</id>
+      <valueType>
+        <types>String</types>
+        <stringQualifiers/>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
+    <columns>
+      <name>АбонентНеТребуетПриглашений</name>
+      <title>
+        <key>ru</key>
+        <value>Абонент не требует приглашений</value>
+      </title>
+      <id>46</id>
+      <valueType>
+        <types>Boolean</types>
+      </valueType>
+      <view>
+        <common>true</common>
+      </view>
+      <edit>
+        <common>true</common>
+      </edit>
+    </columns>
+    <columns>
+      <name>КодыТиповДокументовКОбмену</name>
+      <title>
+        <key>ru</key>
+        <value>Коды типов документов к обмену</value>
+      </title>
+      <id>48</id>
+      <valueType>
+        <types>String</types>
+        <stringQualifiers/>
       </valueType>
       <view>
         <common>true</common>

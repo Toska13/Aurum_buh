@@ -10,6 +10,8 @@
   </synonym>
   <type>
     <types>CatalogRef.ХранимыеДанныеЭПД</types>
+    <types>CatalogRef.ДоговорыКонтрагентов</types>
+    <types>CatalogRef.СтраныМира</types>
     <types>CatalogRef.Валюты</types>
     <types>CatalogRef.БанковскиеСчета</types>
     <types>CatalogRef.Контрагенты</types>

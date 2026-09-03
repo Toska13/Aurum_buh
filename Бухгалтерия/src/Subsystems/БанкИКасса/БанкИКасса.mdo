@@ -27,6 +27,10 @@
   <content>FunctionalOption.ИспользоватьПлатежиПоРеестрам</content>
   <content>CommonCommand.НастройкиДиректБанкаОбменСБанкамиБП</content>
   <content>Role.ДобавлениеИзменениеОплатаПлатежнойКартой</content>
+  <content>InformationRegister.ЗагруженныеБанковскиеВыписки</content>
+  <content>InformationRegister.ОперацииЗагруженныхБанковскихВыписок</content>
+  <content>Report.СверкаБанковскойВыписки</content>
+  <content>CommonCommand.СверкаБанковскойВыписки</content>
   <subsystems>Банк</subsystems>
   <subsystems>Финансы</subsystems>
   <subsystems>Касса</subsystems>

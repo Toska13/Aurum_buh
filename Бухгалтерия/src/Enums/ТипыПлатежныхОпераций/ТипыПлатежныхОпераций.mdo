@@ -140,4 +140,11 @@
       <value>Предварительное одобрение использования ЭС</value>
     </synonym>
   </enumValues>
+  <enumValues uuid="949c8240-5592-4679-8dc9-ddc01f53c76d">
+    <name>ПолучениеСпискаСкидокЭС</name>
+    <synonym>
+      <key>ru</key>
+      <value>Получение списка скидок по ЭС</value>
+    </synonym>
+  </enumValues>
 </mdclass:Enum>

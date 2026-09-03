@@ -13,6 +13,7 @@
   <content>CommonModule.ЛьготныеКредитыКлиент</content>
   <content>CommonModule.ЛьготныеКредитыГлобальный</content>
   <content>CommonModule.ЛьготныеКредитыВызовСервера</content>
+  <content>b3858b27-3737-4060-9f01-68948650a760</content>
   <content>CommonModule.ЛьготныеКредитыКлиентСервер</content>
   <parentSubsystem>Subsystem.РегламентированнаяОтчетность</parentSubsystem>
 </mdclass:Subsystem>

@@ -3376,6 +3376,7 @@
       <common>true</common>
     </edit>
     <functionalOptions>FunctionalOption.ИндивидуальныйАванс</functionalOptions>
+    <functionalOptions>90b1a582-bf13-40d5-9739-9c186bca36c0</functionalOptions>
   </attributes>
   <attributes>
     <name>ВидЗастрахованногоЛица</name>

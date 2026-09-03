@@ -5,6 +5,6 @@
     <key>ru</key>
     <value>Компонента &quot;Рутокен&quot; мобильного ЭДО</value>
   </synonym>
-  <comment>v4_1</comment>
+  <comment>v20260805</comment>
   <templateType>AddIn</templateType>
 </mdclass:CommonTemplate>

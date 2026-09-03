@@ -469,6 +469,37 @@
     <dataHistory>Use</dataHistory>
     <fillValue xsi:type="core:StringValue"/>
   </resources>
+  <resources uuid="61edcfbd-c044-4716-961f-35dc2e3d272d">
+    <name>УведомлениеОбОтсутствииОтвета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Уведомление об отсутствии ответа</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.УведомлениеОбОтсутствииОтветаСЭДО</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <resources uuid="e154e39c-1598-43d8-bc40-e0e04e91e29c">
+    <name>УведомлениеОбОтсутствииОтветаДата</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дата уведомления об отсутствии ответа</value>
+    </synonym>
+    <type>
+      <types>Date</types>
+      <dateQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
   <attributes uuid="50c7375d-fdf2-4dc6-8b36-ef519c41304c">
     <name>РегистрацияПротокол</name>
     <synonym>

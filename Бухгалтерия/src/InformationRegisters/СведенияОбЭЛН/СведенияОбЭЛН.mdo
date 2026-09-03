@@ -72,7 +72,7 @@
     <name>ИзмененияПринятыФСС</name>
     <synonym>
       <key>ru</key>
-      <value>Изменения приняты ФСС</value>
+      <value>Изменения приняты Фондом</value>
     </synonym>
     <comment>Актуализируется при проведении больничных, включается при отправке реестров.</comment>
     <type>
@@ -179,7 +179,7 @@
     <name>СостояниеФСС</name>
     <synonym>
       <key>ru</key>
-      <value>Статус ЭЛН в ФСС</value>
+      <value>Статус ЭЛН</value>
     </synonym>
     <comment>АПК:58 Обратная совместимость.</comment>
     <type>

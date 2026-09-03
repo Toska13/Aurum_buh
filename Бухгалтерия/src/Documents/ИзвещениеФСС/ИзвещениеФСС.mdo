@@ -233,7 +233,7 @@
     <name>ВидИзвещенияФСС</name>
     <synonym>
       <key>ru</key>
-      <value>Вид извещения ФСС</value>
+      <value>Вид извещения</value>
     </synonym>
     <type>
       <types>EnumRef.ВидыИзвещенийФСС</types>
@@ -442,7 +442,7 @@
     <name>ПодтверждениеПолученоФСС</name>
     <synonym>
       <key>ru</key>
-      <value>Подтверждение получено ФСС</value>
+      <value>Подтверждение получено СФР</value>
     </synonym>
     <type>
       <types>Boolean</types>
@@ -1055,7 +1055,7 @@
     <name>ПовторноПолучитьИзФСС</name>
     <synonym>
       <key>ru</key>
-      <value>Повторно получить из ФСС</value>
+      <value>Повторно получить из СЭДО</value>
     </synonym>
     <group>FormCommandBarImportant</group>
     <commandParameterType>
@@ -1089,7 +1089,7 @@
     <name>ОткрытьИзвещениеФСС</name>
     <synonym>
       <key>ru</key>
-      <value>Открыть извещение ФСС</value>
+      <value>Открыть извещение</value>
     </synonym>
     <group>FormCommandBarImportant</group>
     <commandParameterType>

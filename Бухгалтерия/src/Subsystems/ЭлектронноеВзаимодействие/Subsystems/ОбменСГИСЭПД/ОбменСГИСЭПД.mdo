@@ -105,6 +105,17 @@
   <content>DefinedType.ДокументыОснованияЭЗЗ_ЭПД</content>
   <content>StyleItem.ШрифтСостоянияКурсивНаФормеЭПД</content>
   <content>StyleItem.ШрифтСостоянияКурсивЖирныйНаФормеЭПД</content>
+  <content>Document.ЭлектронноеПоручениеЭкспедитору</content>
+  <content>DefinedType.ДокументыОснованияЭПЭ_ЭПД</content>
+  <content>CommonModule.РегламентыЭПД_ЭПЭ</content>
+  <content>DefinedType.СтранаЭПД</content>
+  <content>Document.ЭлектроннаяЭкспедиторскаяРасписка</content>
+  <content>DefinedType.ДокументыОснованияЭЭР_ЭПД</content>
+  <content>CommonModule.РегламентыЭПД_ЭЭР</content>
+  <content>Document.ЭлектроннаяCкладскаяРасписка</content>
+  <content>DefinedType.ДокументыОснованияЭСР_ЭПД</content>
+  <content>CommonModule.РегламентыЭПД_ЭСР</content>
+  <content>DefinedType.ДоговорЭПД</content>
   <subsystems>СервисВзаимодействияМПЭПД</subsystems>
   <parentSubsystem>Subsystem.ЭлектронноеВзаимодействие</parentSubsystem>
 </mdclass:Subsystem>

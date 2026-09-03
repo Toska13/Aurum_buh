@@ -7,6 +7,7 @@
       <commands>CommonCommand.Интерфейс77ДокументыПоступлениеОборудования</commands>
       <commands>CommonCommand.Интерфейс77ДокументыПередачаОборудованияВМонтаж</commands>
       <commands>CommonCommand.Интерфейс77ДокументыВводВЭксплуатациюОС</commands>
+      <commands>0</commands>
       <commands>CommonCommand.Интерфейс77ДокументыМодернизацияОС</commands>
       <commands>CommonCommand.Интерфейс77ДокументыСписаниеОС</commands>
       <commands>CommonCommand.Интерфейс77ДокументыПодготовкаКПередачеОС</commands>

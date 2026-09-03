@@ -10,5 +10,16 @@
   <content>CommonModule.МенеджерОборудованияТСПИоТ</content>
   <content>CommonTemplate.Драйвер1СТСПИоТ</content>
   <content>Enum.ТипыТСПИоТ</content>
+  <content>Enum.ВерсииAPIТСПИоТ</content>
+  <content>InformationRegister.СобытияЭксплуатацииТСПИоТ</content>
+  <content>CommonModule.МенеджерОборудованияТСПИоТВызовСервера</content>
+  <content>CommonModule.МенеджерОборудованияТСПИоТКлиент</content>
+  <content>CommonModule.МенеджерОборудованияТСПИоТПереопределяемый</content>
+  <content>InformationRegister.АутентификацияПользователяПИоТ</content>
+  <content>Role.ДобавлениеИзменениеТСПИоТ</content>
+  <content>Role.ЧтениеТСПИоТ</content>
+  <content>FunctionalOption.СуществуетВнутреннийТСПИоТ</content>
+  <content>Constant.СуществуетВнутреннийТСПИоТ</content>
+  <content>CommonTemplate.Сертификаты1СТСПИоТ_ru</content>
   <parentSubsystem>Subsystem.ПоддержкаОборудования.Subsystem.ПодключаемоеОборудование</parentSubsystem>
 </mdclass:Subsystem>

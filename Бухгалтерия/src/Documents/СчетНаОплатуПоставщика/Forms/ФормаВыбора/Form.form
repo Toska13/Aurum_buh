@@ -1022,7 +1022,7 @@
         <userVisible/>
       </cmiFragmentRecord>
       <cmiFragmentRecord>
-        <command>0</command>
+        <command>0:153c8b97-13ed-4709-a9b9-27220177b4fa</command>
         <group>FormCommandBarCreateBasedOn</group>
         <index>1</index>
         <userVisible/>
